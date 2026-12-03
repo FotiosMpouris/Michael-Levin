@@ -1,6 +1,6 @@
 # Michael Levin Wiki — Index
 
-Last updated: 2026-11-26
+Last updated: 2026-12-03
 
 ## Start here
 
@@ -13,6 +13,8 @@ Last updated: 2026-11-26
 
 ## Videos (one page each)
 
+- 2026-12-03 — [[2026-12-03-cosmosapience-memo-akten-katie-hofstadter|Cosmosapience]]
+- 2026-11-28 — [[2026-11-28-artificial-experimentalist-marko-cvjetko|The Artificial Experimentalist]]
 - 2026-11-26 — [[2026-11-26-percepia-patricia-craja|Percepia]]
 - 2026-11-25 — [[2026-11-25-solving-rare-at-scale-richard-novak|Solving Rare at Scale]]
 - 2026-11-24 — [[2026-11-24-shaping-dynamics-through-environment-andrea-roli|Shaping dynamics through the environment]]

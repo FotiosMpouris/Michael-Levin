@@ -1,10 +1,10 @@
 ---
 title: "Platonic space and ingressing minds"
 created: 2026-10-15
-updated: 2026-11-26
+updated: 2026-12-03
 type: topic
 tags: [#topic, #platonic-space-and-ingressing-minds]
-sources: [raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-10-20-fpIkuRr4MCQ.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-10-28-t_Yhcd52LHo.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-24-mMspSM9IRVg.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt]
+sources: [raw/transcripts/2026-12-03-eTyAMdqjiro.txt, raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-10-20-fpIkuRr4MCQ.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-10-28-t_Yhcd52LHo.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-24-mMspSM9IRVg.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt]
 ---
 
 # Platonic space and ingressing minds
@@ -13,6 +13,7 @@ Levin's most speculative and most discussed hypothesis: that patterns — from m
 
 ## Videos on this topic (newest first)
 
+- 2026-12-03: [[2026-12-03-cosmosapience-memo-akten-katie-hofstadter|Cosmosapience]] (Memo Akten and Katie Hofstadter (guest talk to the Levin lab), with discussion with Michael Levin)
 - 2026-11-26: [[2026-11-26-percepia-patricia-craja|Percepia]] (Patricia Craja (guest talk to the Levin lab), with discussion with Michael Levin)
 - 2026-11-24: [[2026-11-24-shaping-dynamics-through-environment-andrea-roli|Shaping dynamics through the environment]] (Andrea Roli (guest talk to the Levin lab), with discussion with Michael Levin)
 - 2026-11-18: [[2026-11-18-agency-intelligence-across-scales-friston-chis-ciure|Agency & Intelligence Across Scales]] (Levin with Karl Friston and Robert Chis-Ciure, guest on Wandering Thoughts)

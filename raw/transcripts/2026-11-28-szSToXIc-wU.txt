@@ -1,0 +1,1131 @@
+[0:00:00] Hello everyone. Uh I'm Marco.
+[0:00:03] I'm a PhD student uh in the INRA center
+[0:00:08] in Bordeaux uh in France supervised by P
+[0:00:12] V and Clemo Mulah and I will present a
+[0:00:16] paper that we recently had accepted at
+[0:00:20] this year's a life in collaboration with
+[0:00:22] Benedict and Michael. So I'm super
+[0:00:25] excited to present this in part because
+[0:00:28] uh uh the motivation from for this work
+[0:00:31] came a bit by studying the work of the
+[0:00:33] Levvin lab. So how bioelect electricity
+[0:00:36] is is let's say an interface uh um to
+[0:00:41] manipulate cells. Um so uh yeah super
+[0:00:44] happy to present this here. I will just
+[0:00:47] give a very sneak close sneak peek. Um
+[0:00:52] so basically what we do in this work is
+[0:00:54] that we train reinforcement learning
+[0:00:56] agents uh for for the purpose of uh
+[0:01:00] discovery and control of self-organizing
+[0:01:02] phenomena uh and we uh so it's a kind of
+[0:01:05] a framework uh that can be applied to
+[0:01:07] complex systems. Here we show it uh in
+[0:01:10] the context of continuous cellular
+[0:01:12] automata
+[0:01:14] uh specifically uh for Lenia.
+[0:01:17] uh I will give a very quick introduction
+[0:01:19] uh to cellar automata although I imagine
+[0:01:22] people here are mostly familiar with it.
+[0:01:24] So these are grids of cells that evolve
+[0:01:27] over time and they evolve based on their
+[0:01:31] neighbors states. So there is a local
+[0:01:33] update rule that updates uh each cell's
+[0:01:35] value uh at at every uh time step. And
+[0:01:39] so this can be uh divided uh into two uh
+[0:01:42] stages. There is uh the perception step
+[0:01:46] where basically every cell perceives its
+[0:01:49] neighbors typically with a convolution
+[0:01:51] kernel and then there is the update step
+[0:01:53] which is typically some nonlinear
+[0:01:55] function which is applied uh to every
+[0:01:57] cell element twice and then some portion
+[0:02:00] uh of this resulting grid is added back
+[0:02:03] into the
+[0:02:05] uh uh the last steps state. Um and so
+[0:02:10] with this we can u u describe game of
+[0:02:13] life one of the [clears throat] I guess
+[0:02:15] most famous cellar automata and also uh
+[0:02:19] lenia uh which is considered to be a
+[0:02:22] continuous generalization of game of
+[0:02:23] life in part because lenia is let's say
+[0:02:27] a space of cellular automata and one of
+[0:02:29] its specific uh uh instances is indeed
+[0:02:32] the game of life and lenia was uh
+[0:02:36] invented by birdch almostuh 10 years ago
+[0:02:39] from now. Uh on the right you can see uh
+[0:02:42] the glider which is the let's say the
+[0:02:44] most uh uh iconic pattern for the game
+[0:02:48] of life and below it there is the orbium
+[0:02:50] which is its anal analogous pattern but
+[0:02:54] for for Lenia and so cellular automata
+[0:02:57] they are quite expressive in a sense uh
+[0:03:02] that they can model many kind of
+[0:03:06] phenomena and functions. So for example,
+[0:03:08] game of life is known to be touring
+[0:03:10] complete. Uh and you can have all kinds
+[0:03:13] of constructions uh in it. For example,
+[0:03:16] uh in the top left you have the glider
+[0:03:18] gun which indefinitely shoots uh gliders
+[0:03:22] that are uh that can then be used to
+[0:03:24] construct circuits of all kinds. And
+[0:03:27] then below you see game of life actually
+[0:03:30] implemented within the game of life
+[0:03:33] itself.
+[0:03:34] And then for uh linear we also have uh
+[0:03:38] patterns of all shapes and sizes uh
+[0:03:42] different ways of movement and also uh
+[0:03:46] robustness uh uh uh uh levels. And so
+[0:03:50] originally Bert Chen tried to make a
+[0:03:53] taxonomy of different kinds of patterns
+[0:03:56] that you can see uh in the bottom right.
+[0:04:00] Uh and so cellular automata have been
+[0:04:02] used to model all kinds of real world
+[0:04:05] phenomena and they are also in
+[0:04:07] interesting uh uh for their own sake and
+[0:04:10] so people have been trying to study what
+[0:04:13] kind of behavior can a specific cellular
+[0:04:16] automata produce. Uh but this is quite a
+[0:04:20] hard problem because cellular automata
+[0:04:23] are highly nonlinear.
+[0:04:25] uh meaning that we can have a a vast uh
+[0:04:28] uh
+[0:04:30] a vast space of initial states or update
+[0:04:33] rules that lead to potentially boring uh
+[0:04:36] uh outcomes or completely dead worlds
+[0:04:39] whereas maybe the interesting patterns
+[0:04:42] might reside in a very small part of the
+[0:04:44] parameter space. So then we ask
+[0:04:47] ourselves how do we efficiently
+[0:04:49] uh um maneuver this parameter space to
+[0:04:53] find interesting patterns. [snorts] And
+[0:04:55] so there is this uh quite interesting uh
+[0:04:58] blog post from Steven Walrram uh on the
+[0:05:01] 50 years of uh discovery within the game
+[0:05:05] of life. So game of life is known to
+[0:05:08] have
+[0:05:09] pattern. So game of life has patterns uh
+[0:05:12] of various properties that people are
+[0:05:15] trying to uncover. for example, uh
+[0:05:17] oscillators with a specific period, uh
+[0:05:20] patterns that move in a specific
+[0:05:22] direction with a specific speed. And so
+[0:05:25] people have mostly been trying to
+[0:05:27] uncover these either with uh um manual
+[0:05:30] tuning uh so uh uh shaping the initial
+[0:05:34] state as they uh best see according to
+[0:05:37] their intuition or perhaps using some
+[0:05:39] kind of heruristics uh or random search.
+[0:05:43] Uh more recently uh what has been done
+[0:05:47] is uh people have been starting to use
+[0:05:50] methods uh uh diversity-driven methods
+[0:05:53] such as novelty search quality diversity
+[0:05:56] and similar methods. Uh so these have
+[0:05:59] mostly been applied to these let's say
+[0:06:01] newer generations of cellular automata
+[0:06:03] like lenia uh in order to find patterns
+[0:06:07] of with specific properties. So in the
+[0:06:10] top patterns that are quite robust and
+[0:06:13] resemble sensory motor agents or
+[0:06:16] patterns with various ways of movement
+[0:06:20] of various shapes. And also uh there is
+[0:06:23] some more recent work uh where people
+[0:06:27] are studying how generative AI and
+[0:06:29] foundation models can help us uh map
+[0:06:32] this space. And here um I will just give
+[0:06:35] an example of a prototypical uh um
+[0:06:39] algorithm uh how most of these algorithm
+[0:06:42] work. Um
+[0:06:44] so typically we can um explain our
+[0:06:48] experiments in terms of the parameter
+[0:06:50] space which are the knobs that we can
+[0:06:51] manipulate uh in order to set up the
+[0:06:54] experiment. We can then roll this
+[0:06:56] experiment uh out. So basically run the
+[0:06:59] cellar automata. we get some raw
+[0:07:01] observations and from those we extract
+[0:07:03] features uh that we care about uh which
+[0:07:07] makes up our behavior space. And so this
+[0:07:09] diversity search methods they try to
+[0:07:13] sort of maximize the coverage uh in the
+[0:07:16] behavior space by finding many uh many
+[0:07:19] examples that do so. Um so here I will
+[0:07:23] give just an example of uh intrinsically
+[0:07:25] motivated goal exploration processes. Uh
+[0:07:28] so this is a type of method used in my
+[0:07:32] team uh where basically how it works is
+[0:07:36] that it starts with an initial
+[0:07:38] population of initial archive of
+[0:07:40] examples.
+[0:07:42] Uh it samples a random point in this
+[0:07:45] behavior space. Uh it looks at the
+[0:07:48] nearest uh achieved point in the
+[0:07:50] behavior space. It finds its parameters.
+[0:07:54] it randomly mutates them and then the
+[0:07:57] experimental rollout happens and we get
+[0:07:59] a new point in the behavior space and so
+[0:08:01] this whole loop happens many time uh so
+[0:08:05] these are sort of population-based
+[0:08:07] evolutionary algorithms.
+[0:08:09] Uh the question that we ask ourself uh
+[0:08:12] in this work is can we shift towards
+[0:08:15] more closed loop discovery and
+[0:08:18] potentially control uh in the context of
+[0:08:21] cellular automata here. Uh whereas
+[0:08:24] during the experimental rollout we would
+[0:08:26] like to have some kind of a controller
+[0:08:27] that is able to maybe steer or interact
+[0:08:30] with the evolving uh system
+[0:08:34] uh to drive it towards a desired point
+[0:08:38] in the behavior space. So potentially
+[0:08:40] this controller has some kind of a
+[0:08:42] representation of a goal that it wants
+[0:08:44] to achieve.
+[0:08:47] Um and I will give a motivating example.
+[0:08:50] Uh so consider the orbium. So this is uh
+[0:08:54] this iconic pattern in linear. So we
+[0:08:57] asked oursel uh what happens if we add
+[0:09:00] to it these sort of random perturbations
+[0:09:05] and it's actually quite interesting. uh
+[0:09:08] so they can drive the system into very
+[0:09:10] many different attractors given
+[0:09:13] different initial seeds or different uh
+[0:09:16] random number generators. So for example
+[0:09:18] they can drive the pattern to explode.
+[0:09:22] They can make it disappear. Um they can
+[0:09:26] also simply just slightly change its
+[0:09:28] direction. And maybe oops most
+[0:09:32] interestingly uh they can uh morph uh
+[0:09:35] make it morph into a completely uh new
+[0:09:38] stable pattern. So it shows that there
+[0:09:42] is a um a lot of potential uh uh by
+[0:09:46] interacting with the grid potentially to
+[0:09:48] drive it towards where we want to.
+[0:09:51] >> Can can I ask a good question?
+[0:09:53] >> Yes.
+[0:09:54] >> Uh is this is this [clears throat]
+[0:09:56] perturbation to the state or to the
+[0:09:57] parameters? Yeah, it's it's uh to the
+[0:10:00] state. So I don't know if it's clear,
+[0:10:02] but basically what I do here is that I
+[0:10:05] sum the so on the right side you have
+[0:10:08] the noise that is injected into the
+[0:10:10] grid.
+[0:10:11] >> Uh and on the left side you have the un
+[0:10:14] unperturbed state and so basically we
+[0:10:16] apply this type of noise to the grid on
+[0:10:18] the left and these are the kind of
+[0:10:20] outcomes we can get. So the parameters
+[0:10:22] are not being changed.
+[0:10:24] >> Okay. Thank you.
+[0:10:25] >> Yeah.
+[0:10:27] Um so yeah, can we harness these
+[0:10:30] perturbations
+[0:10:32] um to potentially discover and control
+[0:10:34] patterns in CAS?
+[0:10:38] And so we have some um ideas of how we
+[0:10:41] would like
+[0:10:43] such a system such a controller to look
+[0:10:46] like. So indeed we want it to to to be
+[0:10:49] closed loop and we want the
+[0:10:51] interventions to be uh small and local.
+[0:10:54] So we just want to kind of nudge the
+[0:10:56] system and not overwrite it at every
+[0:10:58] step
+[0:11:00] and we would like the interventions to
+[0:11:01] be sparse in a sense that we do not want
+[0:11:04] to micromanage the system. Uh and I like
+[0:11:08] the I I took a bit of inspiration I
+[0:11:11] guess also from maybe biio medicine
+[0:11:14] where imagine uh yourself going to a
+[0:11:17] doctor. So ideally you you would like
+[0:11:19] just to maybe get a short therapy, a
+[0:11:22] pill that makes you healthy as opposed
+[0:11:24] to finding out that you need to have a
+[0:11:27] therapy every day. So this would be
+[0:11:29] pretty bad news. Um and so because we
+[0:11:32] want to use this system to
+[0:11:35] uh actually discover uh potentially
+[0:11:38] [clears throat]
+[0:11:38] new patterns and learn uh new ways of
+[0:11:41] controlling them for us. Um, we also
+[0:11:44] want this system to uh generate goals
+[0:11:47] and be able to learn to achieve them.
+[0:11:50] And so this uh uh might hint a lot
+[0:11:54] towards uh reinforcement learning. And
+[0:11:57] this is uh indeed what we do um where
+[0:12:01] basically we have a neural network that
+[0:12:03] is able to observe uh the last uh
+[0:12:06] several states of the the grid
+[0:12:10] uh as it evolves. And uh the system also
+[0:12:13] has a goal generator uh that at the
+[0:12:17] beginning of every episode can sample a
+[0:12:19] goal. And so with these two combination
+[0:12:22] uh this system uh which we call KL as in
+[0:12:25] something for standing for cellular
+[0:12:27] automata and reinforcement learning. So
+[0:12:29] this system can uh then uh decide to act
+[0:12:33] and the actions are uh for example
+[0:12:36] adding or removing a small amount of
+[0:12:38] mass uh on top of the grid. Uh the
+[0:12:42] system can also choose to not uh to act.
+[0:12:46] And so after the action is applied uh we
+[0:12:50] um we just apply the linear update step
+[0:12:54] and then ideally uh the the cellular
+[0:12:58] automaton is more aligned with the
+[0:13:00] target goal. And in this specific case
+[0:13:02] uh the goal is make this uh moving
+[0:13:06] pattern go towards a target direction.
+[0:13:09] So here it should go uh northeast but
+[0:13:12] currently it's going northwest.
+[0:13:15] Uh and so yes this whole loop uh is
+[0:13:18] repeated many times and this makes up
+[0:13:20] one uh episode.
+[0:13:23] Okay.
+[0:13:25] Um and so for our first experiment we
+[0:13:28] want to see whether this kind of system
+[0:13:31] uh can uh be used to create new solons.
+[0:13:34] So solons are these spatially localized
+[0:13:37] patterns that you have seen so far in
+[0:13:38] the presentation.
+[0:13:41] Um but it turns out that actually
+[0:13:43] defining what a soliton is is quite hard
+[0:13:46] and especially it's hard to do it in a
+[0:13:48] way that uh provides uh a informative
+[0:13:53] reward uh for the reinforcement learning
+[0:13:56] algorithm. So we um came up with a proxy
+[0:14:01] reward function and so basically it
+[0:14:04] consists of two components. One
+[0:14:07] component is to maintain the sum of the
+[0:14:09] grid at a specific level.
+[0:14:12] Uh and the other one is to uh uh
+[0:14:16] basically penalize the actions of the
+[0:14:18] agent. So whenever the agent acts it
+[0:14:21] receives a negative reward and this goes
+[0:14:24] uh um so this is related to these design
+[0:14:27] principles that we had that we want the
+[0:14:29] actions uh to be sparse and so basically
+[0:14:32] the action costs uh kind of incentivize
+[0:14:37] uh the reinforcement learning agent to
+[0:14:39] kind of cooperate with this uh dynamical
+[0:14:42] system rather than try to uh fight it so
+[0:14:45] to say. And so if the reinforcement
+[0:14:48] learning agent is able to create a
+[0:14:50] pattern that has the right amount of
+[0:14:52] mass
+[0:14:54] uh that it does not need to micromanage
+[0:14:56] later uh this is the way to maximize the
+[0:14:59] reward.
+[0:15:01] Um and so every episode uh we randomly
+[0:15:06] sample several values. So we sample the
+[0:15:08] target sum that the agent needs to
+[0:15:11] achieve. We sample the
+[0:15:15] the coefficient uh of the action cost
+[0:15:19] costs. So how costly are the agents
+[0:15:21] actions?
+[0:15:23] Uh we also sample the update rule from a
+[0:15:25] pre-selected set of rules. And we
+[0:15:28] procedurally generate the initial state
+[0:15:31] by essentially randomly applying the
+[0:15:33] actions the possible actions of the
+[0:15:35] agent uh several times to get a grid
+[0:15:38] like the one you see here.
+[0:15:42] Um and so the update rules that we use
+[0:15:46] um this is this is how the space looks.
+[0:15:49] So we have several uh convolution
+[0:15:52] kernels uh and several uh and then um so
+[0:15:56] yeah we have six possible convolution
+[0:15:58] kernels. So this is the perception step
+[0:16:01] and then we sample in the space of
+[0:16:04] growth functions. So
+[0:16:07] the the update step parameters and so
+[0:16:10] these uh set of update rules can produce
+[0:16:13] the patterns that you see here.
+[0:16:17] So yeah every update rule is kind of
+[0:16:21] known to contain a soliton but the agent
+[0:16:24] never necessarily sees it uh uh before
+[0:16:28] training. So it needs to learn how to
+[0:16:29] build it without necessarily knowing it
+[0:16:32] exists
+[0:16:34] if this makes sense.
+[0:16:36] Um okay and so once we train this kind
+[0:16:40] of system uh so we use uh double deep Q
+[0:16:45] learning
+[0:16:46] we get a behavior like this. So um on
+[0:16:50] the left hand side you can see just a
+[0:16:53] few actions being applied relatively
+[0:16:55] precisely that make a pattern that uh
+[0:16:58] rotates. Uh oops and on the left on the
+[0:17:02] right uh it's a bit more uh
+[0:17:05] sophisticated or a bit more chaotic set
+[0:17:08] of actions that eventually builds uh
+[0:17:11] this pattern that moves forward. And so
+[0:17:14] both of these patterns can uh survive
+[0:17:16] indefinitely uh after the agent has been
+[0:17:19] removed from the scene so to say. Uh how
+[0:17:22] this looks at a scale and how do we
+[0:17:24] actually detect that a persistent
+[0:17:27] pattern has been found. So basically we
+[0:17:30] apply um
+[0:17:32] uh the agent for 150 steps and then we
+[0:17:36] have this phase which is called the
+[0:17:37] solidon filtering phase where we
+[0:17:39] basically just uh unroll the um update
+[0:17:43] rule 5,000 extra more times and then we
+[0:17:47] see whether the pattern has either
+[0:17:49] exploded or disappeared. And so this is
+[0:17:52] a very very good proxy to see to find
+[0:17:56] these patterns that are spatially
+[0:17:58] localized.
+[0:18:01] Um okay
+[0:18:05] when we look a bit uh at the behavior uh
+[0:18:10] of this whole system. So we can uh plot
+[0:18:15] uh what is the
+[0:18:17] success rate of forming a soliton given
+[0:18:20] a sampled action cost and the target
+[0:18:23] mass across all the update rules in the
+[0:18:26] training set.
+[0:18:28] uh and we see that uh solitons are
+[0:18:31] created uh most commonly in this uh
+[0:18:35] region where the target mass is 150. And
+[0:18:38] then when [clears throat] we look at the
+[0:18:42] how the action costs uh and the target
+[0:18:44] mass influence action rate, we see
+[0:18:47] consistently that uh the the agent acts
+[0:18:51] less and less. The costlier are its
+[0:18:53] actions. And so here the red squares
+[0:18:57] they represent training conditions while
+[0:18:59] the other ones uh represent well action
+[0:19:02] costs and target masses that have not
+[0:19:04] been seen during training.
+[0:19:07] Um we also find some curious uh
+[0:19:10] behavior. For example, if the required
+[0:19:13] target mass is quite high, sometimes the
+[0:19:16] best way to do it that the agent
+[0:19:18] discovers is to create multiple small
+[0:19:21] patterns. And generally we can see that
+[0:19:24] the
+[0:19:26] uh resulting mass of of the the grid
+[0:19:31] correlates well with the target mass
+[0:19:33] that has been [clears throat] given to
+[0:19:35] the agent as part of its goal.
+[0:19:39] Uh we also compare our method with some
+[0:19:43] heristic baselines.
+[0:19:45] uh for example the no operation baseline
+[0:19:47] where we just see how likely is the
+[0:19:50] initial state to form uh uh
+[0:19:52] self-organized patterns. Uh there are
+[0:19:55] fully random policies and then some more
+[0:19:58] uh sophisticated ones such as uh add
+[0:20:01] mass if the mass is currently too small
+[0:20:05] and vice versa and also apply uh the
+[0:20:09] action near the existing uh mass on the
+[0:20:12] grid. And uh you can see u in the videos
+[0:20:16] above
+[0:20:18] um how these heristic uh policies look
+[0:20:21] like.
+[0:20:25] Um okay.
+[0:20:30] Uh another generalization test that we
+[0:20:32] do is uh that we investigate how does
+[0:20:36] the trained uh agent
+[0:20:40] uh generalize to modify the uh action
+[0:20:44] hyperparameters. So basically the
+[0:20:46] actions uh can be parameterized by uh
+[0:20:50] one the radius. So the larger the radius
+[0:20:53] the bigger uh the area of uh uh on the
+[0:20:57] grid that is being modified and also the
+[0:21:00] magnitude uh uh which is basically what
+[0:21:03] is the amount uh that is being added or
+[0:21:06] removed uh to each cell. And we see that
+[0:21:10] even though the method was trained only
+[0:21:13] on one value of these action radi and
+[0:21:16] action magnitudes, it seems to
+[0:21:18] generalize quite well whenever the total
+[0:21:22] sum of the changed grid uh uh seems to
+[0:21:26] be uh equivalent to that of the training
+[0:21:28] conditions. So colors here represent the
+[0:21:31] likelihood of creating a soliton given
+[0:21:34] the hyperparameters of the actions.
+[0:21:38] And so you can see how it looks uh uh in
+[0:21:42] videos where on the left we have very
+[0:21:44] weak actions and on the right very hard
+[0:21:46] ones. And uh so for example when the
+[0:21:50] actions are too weak they are not able
+[0:21:53] to kind of kickstart the process of
+[0:21:56] autooesis.
+[0:21:59] Whereas very strong actions are quite
+[0:22:01] hard to control and also the agent was
+[0:22:04] not trained on them. So it is quite
+[0:22:06] uncertain on what it should do.
+[0:22:09] Um the next thing we look at is uh how
+[0:22:13] well can carl generalize when the update
+[0:22:16] rules are rescaled. So basically when
+[0:22:18] the convolution kernels are uh increased
+[0:22:21] or decreased in size and we see that it
+[0:22:23] uh it seems to do quite well or at least
+[0:22:26] it seems to degrade gracefully.
+[0:22:29] So it was only trained on uh one kernel
+[0:22:32] radius uh 10 and then here it's
+[0:22:35] evaluated for values from 4 to 26 and
+[0:22:39] also we compare it with uh the no
+[0:22:41] operation uh uh baseline and the best uh
+[0:22:45] simple baseline from the previous
+[0:22:47] slides.
+[0:22:49] And so this is quite interesting because
+[0:22:51] um modifying the radius uh of the update
+[0:22:56] rule does not just uh rescale um the
+[0:23:01] patterns that are found there. Uh
+[0:23:02] because of discretization effects there
+[0:23:04] is many many changes that happen uh in
+[0:23:07] terms of uh the shapes and sizes of the
+[0:23:10] pattern how they move and uh their
+[0:23:13] robustness properties.
+[0:23:15] So it's quite interesting that uh this
+[0:23:18] method can generalize to this zero shot.
+[0:23:23] Um okay and for the next for the last um
+[0:23:28] so to say generalization experiment
+[0:23:31] uh we want to see how the method can be
+[0:23:34] used to map uh new update rule spaces uh
+[0:23:39] to see whether they contain
+[0:23:41] self-organizing phenomena or not.
+[0:23:45] And uh so we compare uh our method with
+[0:23:48] uh the data set and the algorithm from
+[0:23:52] this paper here from bad hutkova
+[0:23:55] uh where basically they map the linear
+[0:23:59] update rule space uh for its capacity to
+[0:24:04] um
+[0:24:06] either produce these self-organizing
+[0:24:09] local patterns or uh look at where are
+[0:24:12] the regions where nothing can exist or
+[0:24:15] regions where uh no matter what kind of
+[0:24:18] seed uh pattern you give to the uh to
+[0:24:22] the state uh it always explodes. Um and
+[0:24:26] uh so also uh the data set that was
+[0:24:29] generated from this paper was also used
+[0:24:32] to seed the update rules that we use
+[0:24:34] during training. So basically we can uh
+[0:24:38] u apply kl in kind of a grid search uh
+[0:24:42] fashion to see which update rules
+[0:24:45] contain solitons or not. And so this is
+[0:24:47] one such example where we keep the
+[0:24:49] convolution uh uh kernel uh fixed but we
+[0:24:53] modify the values of the update step the
+[0:24:56] growth function and we can get these
+[0:24:59] maps of uh where soliton exists. So the
+[0:25:03] the color here represents the likelihood
+[0:25:05] of dep uh creating a soliton when the
+[0:25:10] agent is deployed on this specific uh
+[0:25:12] growth function. And so we can do this
+[0:25:15] for for many many kernels uh and uh
+[0:25:19] growth functions to get maps like this.
+[0:25:22] And uh we can also this is just a um
+[0:25:27] qualitative uh display of the kinds of
+[0:25:29] patterns that are being uh discovered.
+[0:25:35] Um so when we compare a bit more closely
+[0:25:38] our method with the method of hutkova
+[0:25:41] [snorts] uh so in the black uh we see
+[0:25:45] regions where neither method uh
+[0:25:47] discovers uh self-organizing patterns.
+[0:25:51] In the gray regions we see uh these are
+[0:25:55] the regions where both methods find
+[0:25:56] patterns and then the red regions are
+[0:25:59] those where Carl R method finds one and
+[0:26:03] the blue regions are where only uh the
+[0:26:06] reference method finds one. And um to
+[0:26:09] zoom in a bit uh of what kind of
+[0:26:12] patterns each method finds is so uh here
+[0:26:16] you can see the initial conditions uh of
+[0:26:19] each found pattern. So you can see that
+[0:26:23] um the method of hook hutco is so it
+[0:26:26] works basically by initializing polygons
+[0:26:28] of all shapes and sizes. So oftent times
+[0:26:33] um the regions where Carl does not find
+[0:26:36] solitons are regions where you need a
+[0:26:39] relatively large polygon uh to seed the
+[0:26:42] pattern and you can see uh how these
+[0:26:46] kind of uh uh update rules evolve.
+[0:26:49] Um so this is just to show that both
+[0:26:52] methods have uh some pros and cons.
+[0:27:00] Uh okay. Uh so for the second experiment
+[0:27:06] um we wanted to take a look at whether
+[0:27:09] uh this uh method can also um control
+[0:27:12] self-organizing patterns and not just uh
+[0:27:15] learn how to create them. And so what we
+[0:27:18] do is that we take a very similar setup
+[0:27:21] as in the first experiment
+[0:27:24] and we add this extra component to the
+[0:27:27] reward function which is uh is the
+[0:27:30] current center of mass of uh uh the grid
+[0:27:35] moving uh towards a target direction. So
+[0:27:39] uh in the image on the right you can see
+[0:27:41] the orange arrow is the target direction
+[0:27:43] towards which the pattern should move
+[0:27:46] and the blue one is the current current
+[0:27:48] direction as the carl perceives it and
+[0:27:51] you can see it just does a few targeted
+[0:27:54] interventions uh which eventually leads
+[0:27:57] to the pattern having the right
+[0:28:00] direction
+[0:28:02] and so we test this on uh several
+[0:28:05] solons. So we train it on se several
+[0:28:07] solitons. We test it on some unseen ones
+[0:28:10] and we see that it seems to generalize
+[0:28:13] decently well. And uh this is how it
+[0:28:17] looks for a bunch of trials.
+[0:28:20] So here you can notice that some
+[0:28:21] patterns are much harder and more
+[0:28:24] stubborn uh uh to make them move while
+[0:28:28] others uh are relatively easy.
+[0:28:34] And
+[0:28:37] the last experiment we did is uh we
+[0:28:40] wanted to take the trained policy from
+[0:28:43] the second experiment. So yeah policy
+[0:28:46] from the first and the second experiment
+[0:28:47] are separate ones. So these are two
+[0:28:49] different uh uh reinforcement learning
+[0:28:51] runs. So in the third uh third
+[0:28:54] experiment we take the second policy and
+[0:28:57] then we want to investigate whether
+[0:28:59] actually it can be used as sort of a
+[0:29:02] high level interface uh that lets humans
+[0:29:06] uh control complex systems. And so what
+[0:29:08] I mean by this is that since it's a goal
+[0:29:11] conditioned reinforcement learning
+[0:29:13] policy, we can actually change the goal
+[0:29:16] uh of this policy uh at any time we
+[0:29:20] want. And so here, oops,
+[0:29:23] um I don't have a video, but okay. So
+[0:29:27] you can see here that basically this is
+[0:29:30] uh me changing the goals of the
+[0:29:33] reinforcement learning agent. uh so the
+[0:29:35] orange arrow in order to move these
+[0:29:38] patterns uh through a maze.
+[0:29:41] So I just do four to five high level
+[0:29:45] interventions that are then translated
+[0:29:48] to uh uh lower level interventions by by
+[0:29:51] the RL agent. And on the right side you
+[0:29:54] can see some failure modes such as the
+[0:29:57] pattern becoming too large and exploding
+[0:29:59] not being uh manageable anymore or the
+[0:30:03] opposite uh the pattern uh sort of dying
+[0:30:06] out.
+[0:30:08] Uh and so this works for quite large
+[0:30:11] mazes and is relatively robust for some
+[0:30:14] of the solitons
+[0:30:16] uh not all of them.
+[0:30:20] And uh so actually uh Bert Chen was
+[0:30:23] quite inspired by these experiments and
+[0:30:26] he created uh a game uh well Pac-Man uh
+[0:30:30] where essentially the Pac-Man is Carl uh
+[0:30:33] the reinforcement learning agent
+[0:30:35] manipulated by a human uh and then all
+[0:30:39] of the components of the game are
+[0:30:41] essentially uh
+[0:30:44] simulated within Lineia.
+[0:30:47] Um
+[0:30:50] and so yes, there is a demo
+[0:30:55] uh for both the first uh second and the
+[0:30:58] third experiment where you can uh look
+[0:31:01] into all of these results uh for
+[0:31:04] yourself. And um
+[0:31:08] so looking forward uh I have some here
+[0:31:11] discussion points that could be uh
+[0:31:13] useful uh to drive the questions. Uh
+[0:31:16] something which would be interesting uh
+[0:31:18] is to uh investigate a bit more the role
+[0:31:21] of action costs. Um so I have seen some
+[0:31:25] reinforcement learning experiments um
+[0:31:29] apply action costs specifically in
+[0:31:31] robotics or uh navigating drones. So
+[0:31:36] where there are uh energy constraints.
+[0:31:39] um but I have not seen it generally used
+[0:31:42] uh when uh people are trying to um
+[0:31:47] manipulate uh other kinds of complex
+[0:31:50] systems. So uh cellular automata and and
+[0:31:54] similar. Um
+[0:31:57] something also to mention is that uh the
+[0:32:00] way we select goals here or sample
+[0:32:03] environments for for uh training has
+[0:32:06] been fully random. But um one could
+[0:32:09] consider using uh more sophisticated
+[0:32:12] automated curriculum learning methods to
+[0:32:14] adaptively select goals
+[0:32:17] and potentially use richer goal spaces
+[0:32:20] uh to to
+[0:32:21] um
+[0:32:23] uh construct more complex uh patterns or
+[0:32:27] learn more complex ways of controlling
+[0:32:29] them. Um it would also be interesting to
+[0:32:34] use um
+[0:32:36] model based methods. So basically at
+[0:32:39] least for cellular automata we
+[0:32:41] essentially know what is the update
+[0:32:43] rule. So it might be useful um to use
+[0:32:47] these kind of methods there. Um and then
+[0:32:50] uh these methods um
+[0:32:54] can potentially be um composited uh with
+[0:32:58] hierarchical reinforcement learning
+[0:33:00] where instead of having a human uh
+[0:33:03] navigate these patterns through a maze
+[0:33:05] or doing any kind of task, you could
+[0:33:08] imagine this be another reinforcement
+[0:33:10] learning agent. And uh I would also be
+[0:33:13] interested to discuss uh your thoughts
+[0:33:16] on this being applicable to some uh real
+[0:33:20] world experiments.
+[0:33:22] So I am aware of some of the work done
+[0:33:25] by the Lev lab. So with xenobots and bio
+[0:33:28] electricity uh and also the mambot
+[0:33:31] platform. So I think this mut platform
+[0:33:35] might be an interesting uh thing to
+[0:33:37] consider. So yeah, that's that's it from
+[0:33:40] me and thank you very much for
+[0:33:42] listening.
+[0:33:48] If you have any questions,
+[0:33:51] I'm happy to take them.
+[0:33:55] >> Thank you, Marco. Um, let's start with
+[0:33:58] questions.
+[0:34:02] >> Um, I have a couple of questions. Uh,
+[0:34:04] first of all, great presentation. Um
+[0:34:07] um so uh first question on your steering
+[0:34:10] experiments. Um I presume that the
+[0:34:14] easiest way to
+[0:34:16] turn or steer the solidons is just to
+[0:34:20] spin them or rotate them. So right uh so
+[0:34:24] does it does the the reinforcement
+[0:34:27] learning policy discover just that or
+[0:34:29] something simpler?
+[0:34:32] Um second question, have you tried to
+[0:34:35] learn a policy to get the uh sorry to
+[0:34:39] replicate like the you know lankton's
+[0:34:41] loop the famous example? Uh that may be
+[0:34:44] a great thing to try.
+[0:34:46] >> Yeah. So for the first question um so so
+[0:34:50] the kinds of action um
+[0:34:54] that the policy can do are very
+[0:34:57] primitive in a sense that it can just
+[0:34:59] select a location on the grid and then
+[0:35:03] add or remove mass in a small circle uh
+[0:35:06] around this selected location. So it
+[0:35:09] cannot literally sort of select a
+[0:35:12] pattern and rotate it.
+[0:35:15] Um but it sort of does this uh by
+[0:35:19] placing the circle at the right
+[0:35:21] direction. So the pattern kind of can
+[0:35:24] naturally rotate. So I I had this
+[0:35:26] example
+[0:35:28] um
+[0:35:30] here.
+[0:35:31] um you can see that it's just a few
+[0:35:35] small small actions that eventually sort
+[0:35:38] of naturally converge to this pattern
+[0:35:41] going in the right direction. So this is
+[0:35:43] let's say the optimal scenario but
+[0:35:44] sometimes it happens that um you really
+[0:35:48] need to just spam spam actions in the
+[0:35:50] direction you want because the pattern
+[0:35:53] is sort of very stubborn and does not
+[0:35:55] want to be moved. Um and for the second
+[0:35:58] one
+[0:36:00] I have considered this but um I I I did
+[0:36:06] not do any experiment in this direction.
+[0:36:09] um I would need to think a bit closer of
+[0:36:11] uh what would the reward function need
+[0:36:15] to be and at least for the kind of
+[0:36:18] update rules and and the kind of systems
+[0:36:21] that I have applied the current
+[0:36:23] framework I imagine uh some kind of
+[0:36:26] openloop evolutionary method might have
+[0:36:29] an easier time finding uh the solution
+[0:36:33] to this in a sense that what might not
+[0:36:37] be so hard. I I don't think it's so hard
+[0:36:41] to
+[0:36:43] so so I think the hardest part in this
+[0:36:45] question is actually to find an update
+[0:36:47] rule that can uh replicate that has a
+[0:36:52] pattern that can replicate
+[0:36:54] whereas uh here I am already kind of
+[0:36:57] pre-selecting the update rules that I
+[0:36:59] want to work with. Um so I don't know if
+[0:37:02] this answers your question.
+[0:37:05] >> Yeah, it makes sense. Yeah, thank you.
+[0:37:15] Yeah, Marco, super super cool. Just a
+[0:37:17] quick question. I apologize. In a few
+[0:37:18] minutes I'm going have to hop off and
+[0:37:20] have to go give a talk, but um do you
+[0:37:22] have a feeling for in the in the spaces
+[0:37:25] of update rules and this like like in
+[0:37:28] all of the different parameter spaces
+[0:37:30] that you deal with here? what percentage
+[0:37:33] and I'm not talking about a number but
+[0:37:34] like you know big big picture roughly.
+[0:37:36] Um and what percentage of them do you
+[0:37:38] think do something interesting? In other
+[0:37:40] words, is it a is it a sea of uh of of
+[0:37:43] junk and then there's a needle in a
+[0:37:44] haststack thing you have to look for or
+[0:37:46] are these spaces more you know sort of
+[0:37:50] primed for interesting behaviors? How do
+[0:37:52] you think about that?
+[0:37:54] >> Yeah. So many many sub questions here to
+[0:37:58] answer. first what do we think is an
+[0:38:00] interesting behavior and also how do we
+[0:38:03] restrict ourself in terms of what is the
+[0:38:06] update rule space we consider but if I
+[0:38:08] go back to
+[0:38:11] yeah so I guess these maps are quite
+[0:38:13] interesting uh in a sense that you see
+[0:38:15] that at least for the region that I
+[0:38:17] consider there is a relatively large one
+[0:38:20] that contains self-organizing patterns
+[0:38:23] so not grids that immediately die out or
+[0:38:26] uh just explode Um but so maybe you can
+[0:38:32] kind of uh extrapolate how this kind of
+[0:38:35] cone would keep growing as you keep
+[0:38:38] increasing the mu and the sigma
+[0:38:40] parameters.
+[0:38:41] Um so
+[0:38:44] but also the thing is that even though
+[0:38:47] there are diff each point here is a
+[0:38:50] different update rule many of the update
+[0:38:52] rules just have the same patterns within
+[0:38:55] them. So,
+[0:38:57] um, yeah, it's it's a bit it's a bit
+[0:39:00] hard to say. Yeah,
+[0:39:06] I I if if I would need to compare it
+[0:39:08] with like I know that there are these
+[0:39:11] kind of um thoughts about the
+[0:39:16] physical constants of our universe being
+[0:39:19] very very very precise. Uh I would say
+[0:39:23] the ratio for Lenia is not so small in a
+[0:39:26] sense that there is more linear update
+[0:39:28] rules that give something rather than
+[0:39:29] nothing. [snorts]
+[0:39:32] >> Okay. Yeah. Yeah. That's that's pretty
+[0:39:34] much exactly where I was going.
+[0:39:38] >> I I guess game game of life is notorious
+[0:39:41] for sort of falling apart if you change
+[0:39:43] the rules just a little bit, right? So
+[0:39:45] mania being a a sort of uh a
+[0:39:49] generalization of that might be expected
+[0:39:52] to behave in similar ways I would say
+[0:39:54] but I don't know.
+[0:40:00] >> Yeah. Yeah. I guess yeah it's it's a
+[0:40:03] it's it's indeed true that game of life
+[0:40:05] was created um
+[0:40:08] with an inspir having game so sorry
+[0:40:10] Lennia was created having game of life
+[0:40:12] as an inspiration. [snorts] So maybe
+[0:40:15] looking at the lifelike rules that give
+[0:40:18] something rather than nothing shed some
+[0:40:20] light on this. And then maybe if you go
+[0:40:22] even simpler looking at the ratios for
+[0:40:24] ECA
+[0:40:26] elementary cellar automata which you can
+[0:40:29] enumerate very easily might also
+[0:40:32] uh shed some light on this. Yeah.
+[0:40:35] But you know, even even Senth even with
+[0:40:37] a game of life, it can't be too bad
+[0:40:39] because Conway found it, right? Like he
+[0:40:41] you know, he he didn't have a some
+[0:40:43] supercomput that was cranking through
+[0:40:44] all the rules and eventually, my god, he
+[0:40:46] found the one needle in a, you know, in
+[0:40:47] a haststack. Like as as I understand,
+[0:40:49] and I I didn't talk to him about it, but
+[0:40:51] as I recall, like it wasn't that hard to
+[0:40:52] find. So
+[0:40:55] >> he was a supercomputer, I guess.
+[0:40:57] >> That's that's another way of looking at
+[0:40:59] it. But yeah, so so so one thought on
+[0:41:02] this, I think maybe we we discussed this
+[0:41:04] at some point. Um
+[0:41:07] given that we have game of life already.
+[0:41:10] Um Bertchan did not start looking into
+[0:41:14] Lennia from nothing in a sense that he
+[0:41:17] was already kind of working with some
+[0:41:19] lifelike rules that he knew gave
+[0:41:21] something and then he just sort of
+[0:41:23] broadened the space of update rules that
+[0:41:26] some formalism allows for.
+[0:41:30] Um, so yeah, Bertchen also did not I I
+[0:41:35] guess it was not finding a needle in a
+[0:41:37] haststack so to say. He was building on
+[0:41:39] the shoulder of a game of life. [snorts]
+[0:41:51] I wanted to ask different uh angle of
+[0:41:55] that questions. Uh you mentioned that
+[0:41:57] the intervention is a some sort of a
+[0:42:01] external system. How do you see it in
+[0:42:05] biology sense? What you think or what
+[0:42:08] you can imagine that external system is
+[0:42:14] um
+[0:42:17] yes. So I guess
+[0:42:21] how I envision this framework uh being
+[0:42:26] instantiated somewhere in real life or
+[0:42:29] well in some real world experiments is
+[0:42:32] that uh you sort of have a some kind of
+[0:42:36] a petry dish and then some kind of a
+[0:42:38] robot arm that can um manipulate the
+[0:42:42] petetro dish with many different kinds
+[0:42:43] of actions. Um so so yeah I don't know
+[0:42:47] if it answers your question though
+[0:42:50] >> you know just just for you guys to think
+[0:42:52] about I I have to run but um there's a
+[0:42:55] lot of interesting things here that
+[0:42:56] wouldn't necessarily be in physical
+[0:42:58] space so you can do it in a petri dish
+[0:43:00] in terms of like physical location but
+[0:43:02] we should be thinking about this stuff
+[0:43:03] in gene expression space and biological
+[0:43:05] state space and so on. I think there's
+[0:43:06] some really interesting stuff here.
+[0:43:10] >> Yeah. So I think some kind of
+[0:43:15] so I think this can be kind of
+[0:43:17] generalized to modifying indeed the gene
+[0:43:20] regulatory networks to drive them
+[0:43:22] towards specific attractors.
+[0:43:24] I don't see why not. Yeah.
+[0:43:27] >> Right. But you can you envision a a
+[0:43:30] closed loop system where that system
+[0:43:33] getting an input from the linear and
+[0:43:36] then the linear getting an input from
+[0:43:38] that system. So it drive them both of
+[0:43:41] them to
+[0:43:43] to some direct directed goal.
+[0:43:49] So yeah I have not been thinking so much
+[0:43:56] in this direction. So for me the the the
+[0:43:59] way I the way I envision this the most
+[0:44:02] is that there is some kind of a complex
+[0:44:05] system that can be uh perturbed by some
+[0:44:08] external force and it's not necessarily
+[0:44:12] that they drive each other towards
+[0:44:15] mutual goals so to say but yeah maybe
+[0:44:18] some some other people have more
+[0:44:19] thoughts on this Right.
+[0:44:28] >> But so okay, maybe to add to this a bit,
+[0:44:31] I mean,
+[0:44:33] if you have a reinforcement learning
+[0:44:35] agent that is able to, I don't know,
+[0:44:37] choose the direction in which it wants
+[0:44:39] to um move a pattern and it can update
+[0:44:42] this direction. Suddenly this pattern
+[0:44:45] looks a lot more uh I don't know
+[0:44:49] sophisticated in terms of its behavior.
+[0:44:52] Um so maybe it's some kind of a way to
+[0:44:56] to model agents in this like more
+[0:44:59] sophisticated agents in in this kind of
+[0:45:01] settings. Yeah. like
+[0:45:04] in in a sense that you could have I
+[0:45:06] don't know a glider that can be
+[0:45:08] manipulated uh uh with some sort of an
+[0:45:11] external uh reinforcement learning agent
+[0:45:15] and then this glider needs to go around
+[0:45:17] the world and do all kinds of tasks.
+[0:45:20] Maybe it's a way to to to to model to
+[0:45:23] model this.
+[0:45:26] >> Interesting.
+[0:45:30] >> Um
+[0:45:32] a uh sort of a technical question. So uh
+[0:45:35] from what I understood uh you allowed
+[0:45:37] just two types of actions uh add and
+[0:45:41] delete or delete mass, right? I wonder
+[0:45:44] if you could expand this vocabulary a
+[0:45:47] little bit uh more and say
+[0:45:51] include things like freeze pixels, you
+[0:45:55] know, in place and then allow the rest
+[0:45:57] to propel forward because I I I have a
+[0:46:00] feeling that maybe something like that
+[0:46:03] may allow your orbience to replicate and
+[0:46:07] one of the ways by which lang actually
+[0:46:09] replicates itself is you know it forms
+[0:46:11] this you know uh this loop loops and
+[0:46:13] then part of the of of the entity
+[0:46:16] freezes and then it extends out a sort
+[0:46:18] of a a tentacle so to speak and then
+[0:46:21] that becomes the the
+[0:46:24] uh the whole uh loop and then it it
+[0:46:27] propels. So maybe if you allow your
+[0:46:31] orbiums to to to sort of temporarily
+[0:46:37] turn into an orb gun. And so it bas it
+[0:46:40] basically propels tries to propel but
+[0:46:43] you freeze certain pixels in place and
+[0:46:46] that sort of forces it to uh to shoot
+[0:46:49] another RBM and then keep repelling and
+[0:46:53] then you freeze it and then some
+[0:46:56] something like that. Um so may maybe if
+[0:46:58] you if you expand your action space a
+[0:47:00] little bit maybe that's uh a step
+[0:47:03] towards uh allowing your RPMs to to
+[0:47:05] replicate. Just a thought.
+[0:47:08] >> So
+[0:47:10] in in as part of this project we
+[0:47:13] experimented with action spaces um just
+[0:47:17] in terms of modifying the radius and the
+[0:47:20] magnitude of the actions. um we did not
+[0:47:23] consider uh so for example the the kinds
+[0:47:26] of actions you mentioned another one uh
+[0:47:29] that it could be very naturally applied
+[0:47:31] is modifying the update rule so that
+[0:47:33] different uh periods of the rollout have
+[0:47:35] different update rules and I'm sure you
+[0:47:37] can do very very many interesting things
+[0:47:39] with that
+[0:47:41] um so so yeah the the kind of things you
+[0:47:45] can do depends very very heavily on the
+[0:47:48] kind of actions you choose this system
+[0:47:50] to have. We were just
+[0:47:54] kind of wanting to create a prototype of
+[0:47:58] let's say a goal condition reinforcement
+[0:48:00] learning method being applied for some
+[0:48:03] kind of discovery and control in complex
+[0:48:06] systems. And for these purposes it was
+[0:48:10] quite sufficient to have very simple uh
+[0:48:13] simple actions. But even then we needed
+[0:48:15] to kind of tune the radius and the
+[0:48:17] magnitude a bit for for the experiments
+[0:48:19] to make sense because the magnitude is
+[0:48:23] too too small. No matter what you do,
+[0:48:25] you can never create patterns that can
+[0:48:28] sustain themselves.
+[0:48:29] Um
+[0:48:31] so so yeah I think there is a lot of
+[0:48:33] interesting things to be done by
+[0:48:35] considering uh more was a action spaces.
+[0:48:38] Yeah.
+[0:48:43] >> Um, thanks for the talk, Marco. Um, I
+[0:48:46] had to step away for like 15 minutes in
+[0:48:48] the middle of this, so I don't know if
+[0:48:50] my question will actually uh you might
+[0:48:53] have already answered it, but um, I was
+[0:48:55] wanting I was wondering about the the
+[0:48:57] self-generation of of goals and then the
+[0:49:00] learning to achieve those self-generated
+[0:49:02] goals. Um do you uh you might have
+[0:49:07] already talked about this but how how do
+[0:49:09] you think about the sample efficiency of
+[0:49:10] the um the learning to achieve one's own
+[0:49:14] self-generated
+[0:49:17] goals? Um cuz sample efficiency is one
+[0:49:21] thing in in mombot we have to think and
+[0:49:25] biology more generally we have to think
+[0:49:27] very hard about uh like every single
+[0:49:31] sample and intervention we carry out
+[0:49:34] because it's expensive to run
+[0:49:36] experiments in the real world whereas in
+[0:49:38] simulation it's it's totally not uh as
+[0:49:42] expensive.
+[0:49:44] >> Yeah, I think that's an amazing
+[0:49:46] question. Um so in the experiment so far
+[0:49:50] we didn't so we have some results in
+[0:49:54] terms of sample efficiency
+[0:49:57] um in several let's say axis uh so in so
+[0:50:02] already the reinforcement learning
+[0:50:04] method we use is is
+[0:50:06] of policy reinforcement learning so it
+[0:50:09] can reuse older samples to learn from
+[0:50:11] them
+[0:50:13] where we are not so efficient is uh
+[0:50:17] given that we randomly sample goals uh
+[0:50:20] in a sense that we might sample goals
+[0:50:22] that are impossible or have zero
+[0:50:25] learning progress in a sense that there
+[0:50:27] is no information to be extracted from
+[0:50:29] them. But something you can do is you
+[0:50:31] can be a bit more selective that you
+[0:50:33] select goals where um you know that your
+[0:50:38] method will improve as it's trained on
+[0:50:40] this goal. uh and so this is something
+[0:50:43] that is standardly used in reinforcement
+[0:50:45] learning and that this method and I mean
+[0:50:48] any RL method can be uh uh used uh on so
+[0:50:52] it's basically automated curriculum
+[0:50:54] learning so these are some thoughts I
+[0:50:57] had um and then
+[0:51:01] so there are other ways to to become
+[0:51:03] more sample efficient for example um um
+[0:51:08] if you kind of pre-train your method on
+[0:51:11] existing data. Uh uh this can also help
+[0:51:16] you uh or it's a bit like having I don't
+[0:51:18] know a pre-trained computer vision
+[0:51:21] backbone and just fine-tuning it on some
+[0:51:23] examples. I think that's another way to
+[0:51:26] get squeeze some more sample efficiency
+[0:51:28] and then already in the the results that
+[0:51:30] I showed um actually on the slide that
+[0:51:34] is being shown now. Um so the the
+[0:51:39] reference method uh uh the the blue
+[0:51:43] region method uh so this one uses I
+[0:51:45] don't know
+[0:51:47] like 5,000 or so initial conditions that
+[0:51:50] then converge into a self-organizing
+[0:51:53] pattern whereas in our cases we just
+[0:51:56] apply the reinforcement learning agent
+[0:51:58] 50 or 60 times. Uh so it's much less
+[0:52:02] linear simulation steps that are being
+[0:52:04] used uh to still cover relatively large
+[0:52:07] spaces and like show that they have
+[0:52:10] patterns within them.
+[0:52:12] Um
+[0:52:14] and yes, I feel like
+[0:52:19] with reinforcement learning, you have a
+[0:52:20] lot of potential for transfer in a sense
+[0:52:22] that learning uh to solve some goals
+[0:52:26] will probably help you s solve other
+[0:52:28] goals. And so I think this was not so
+[0:52:31] much the case with population- based
+[0:52:33] evolutionary algorithms. Maybe this is
+[0:52:35] changing a bit now with Hades and some
+[0:52:38] of the methods that
+[0:52:41] people here are working on, [snorts] but
+[0:52:43] uh yeah, that's that's my thoughts.
+[0:52:48] >> Cool. Thank you.
+[0:52:58] >> Yes, a very cool talk. Mh. I I had one
+[0:53:02] question. Um did you ever look into
+[0:53:06] um interpretability
+[0:53:07] of the actions? So um do you have or do
+[0:53:11] you have an intuition what what the
+[0:53:13] agent might look at when it's choosing
+[0:53:15] what to what to inject into linear? So
+[0:53:18] the basically I guess the what I I want
+[0:53:21] to target is if we ever apply this to
+[0:53:23] your biological system can we learn
+[0:53:25] something about the the biology or about
+[0:53:27] the system itself from what the agent
+[0:53:29] would do or make use of what the agent
+[0:53:32] actually is predicting as an action in
+[0:53:34] terms of um understanding the dynamical
+[0:53:36] system better.
+[0:53:39] >> Yeah, I think that's also an amazing
+[0:53:41] question. Um, [snorts] so some something
+[0:53:44] that I don't have here. I don't know if
+[0:53:48] I can go back to this.
+[0:53:53] Um,
+[0:53:55] sorry.
+[0:53:58] Okay. Do you see this slide? Um,
+[0:54:02] so basically the policy is uh is
+[0:54:05] producing uh dense Q values. So for
+[0:54:08] every pixel uh and for every action type
+[0:54:11] there is a Q value. So you can really
+[0:54:14] kind of see
+[0:54:17] how much does the policy want to act on
+[0:54:21] specific regions and and with what like
+[0:54:24] action type.
+[0:54:26] So maybe this kind of information could
+[0:54:28] be useful for for for to answer the
+[0:54:31] question you asked. I have not looked so
+[0:54:33] much into this um and unfortunately I
+[0:54:36] don't have by hand data of how these Q
+[0:54:39] maps look like but um yeah that would be
+[0:54:43] the first step I would take. Yeah that's
+[0:54:45] a great question.
+[0:54:47] Yeah, that's actually really cool. Um
+[0:54:52] because if you if you used some form of
+[0:54:54] um I think equariant network or or
+[0:54:58] physics informed network, I don't know
+[0:55:00] how to call this in biological terms
+[0:55:02] actually. These um Q values might
+[0:55:06] actually hold some relevant information.
+[0:55:08] That's that's really interesting.
+[0:55:11] >> Yeah. Cool.
+[0:55:16] >> Yeah. Thanks.
+[0:55:18] >> Thank you.
+[0:55:25] >> Last questions.

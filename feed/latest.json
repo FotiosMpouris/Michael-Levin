@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-26",
- "checked_at": "2026-11-26 9:29 AM ET",
+ "updated": "2026-12-03",
+ "checked_at": "2026-12-03 9:25 AM ET",
  "sources": {
   "video": "yt-dlp flat playlist of youtube.com/@drmichaellevin/videos + per-video upload_date; guest interviews and talks on other channels found by YouTube search and checked by hand (item has appearance: guest)",
   "paper": "Crossref works filtered by ORCID 0000-0001-7292-8084 (only works where his ORCID is attached)",
@@ -8,6 +8,56 @@
   "blog": "thoughtforms.life RSS feed"
  },
  "items": [
+  {
+   "kind": "video",
+   "date": "2026-12-03",
+   "title": "\"Cosmosapience\" by Memo Akten and Katie Hofstadter",
+   "url": "https://www.youtube.com/watch?v=eTyAMdqjiro",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 1:24:30",
+   "page": "2026-12-03-cosmosapience-memo-akten-katie-hofstadter"
+  },
+  {
+   "kind": "post",
+   "date": "2026-11-29",
+   "title": "Shares his blog post \"Cancer and Cellular Voltage: the amazing slide I never show anymore\" (a link only, no words of his own)",
+   "url": "https://x.com/drmichaellevin/status/2127016114030858704",
+   "source": "X @drmichaellevin",
+   "note": "Link in the post: https://thoughtforms.life/cancer-and-cellular-voltage-the-amazing-slide-i-never-show-anymore/"
+  },
+  {
+   "kind": "video",
+   "date": "2026-11-28",
+   "title": "\"The Artificial Experimentalist\" by Marko Cvjetko",
+   "url": "https://www.youtube.com/watch?v=szSToXIc-wU",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 55:31",
+   "page": "2026-11-28-artificial-experimentalist-marko-cvjetko"
+  },
+  {
+   "kind": "post",
+   "date": "2026-11-28",
+   "title": "\"If you're wondering where to start with our work:\" (links his blog post \"Starter Pack: introductory materials to my lab's academic work\")",
+   "url": "https://x.com/drmichaellevin/status/2126672961104994575",
+   "source": "X @drmichaellevin",
+   "note": "Link in the post: https://thoughtforms.life/starter-pack-introductory-materials-to-my-labs-academic-work/"
+  },
+  {
+   "kind": "post",
+   "date": "2026-11-27",
+   "title": "\"Some very interesting talks here!\" (links the YouTube playlist \"CCS 2026: The 2026 Conference on Complex Systems\", tagging @HirokiSayama)",
+   "url": "https://x.com/drmichaellevin/status/2126484774747336751",
+   "source": "X @drmichaellevin",
+   "note": "Link in the post: https://www.youtube.com/playlist?list=PLUx7aVEGoz7g (six keynote talks, including his own \"Colleagues All the Way Down: Diverse Intelligence Tools for Complex Systems Science\")"
+  },
+  {
+   "kind": "post",
+   "date": "2026-11-27",
+   "title": "\"Want to download the Endnote library of references I've found useful over the last few decades? or a list of hard-to-find papers on bioelectromagnetics, field effects, etc. (from when I worked on external field effects)? Here:\"",
+   "url": "https://x.com/drmichaellevin/status/2126309297998999561",
+   "source": "X @drmichaellevin",
+   "note": "Link in the post: https://thoughtforms.life/my-reference-lists-whole-endnote-library-and-bibliography-on-bioelectromagnetics/"
+  },
   {
    "kind": "video",
    "date": "2026-11-26",
@@ -740,6 +790,30 @@
    "title": "Biophysical Intelligence Between Genotype and Phenotype",
    "url": "https://thoughtforms.life/biophysical-intelligence-between-genotype-and-phenotype/",
    "source": "thoughtforms.life"
+  },
+  {
+   "kind": "blog",
+   "date": "2023-11-16",
+   "title": "Starter Pack: introductory materials to my lab’s academic work",
+   "url": "https://thoughtforms.life/starter-pack-introductory-materials-to-my-labs-academic-work/",
+   "source": "thoughtforms.life",
+   "note": "First published 2023-11-16 (last updated 2024-06-15); he shared it on X on 2026-11-28."
+  },
+  {
+   "kind": "blog",
+   "date": "2023-11-14",
+   "title": "Cancer and Cellular Voltage: the amazing slide I never show anymore",
+   "url": "https://thoughtforms.life/cancer-and-cellular-voltage-the-amazing-slide-i-never-show-anymore/",
+   "source": "thoughtforms.life",
+   "note": "First published 2023-11-14; he shared it on X on 2026-11-29."
+  },
+  {
+   "kind": "blog",
+   "date": "2023-10-29",
+   "title": "My Reference lists: whole Endnote library and bibliography on bioelectromagnetics",
+   "url": "https://thoughtforms.life/my-reference-lists-whole-endnote-library-and-bibliography-on-bioelectromagnetics/",
+   "source": "thoughtforms.life",
+   "note": "First published 2023-10-29; he shared it on X on 2026-11-27."
   },
   {
    "kind": "blog",

@@ -1,7 +1,7 @@
 ---
 title: What's new
 created: 2026-10-15
-updated: 2026-11-26
+updated: 2026-12-03
 type: hub
 tags: [#whats-new]
 sources: []
@@ -9,7 +9,22 @@ sources: []
 
 # What's new
 
-Latest from the [Levin lab YouTube channel](https://www.youtube.com/@drmichaellevin), plus interviews and talks where Levin is a guest on other channels, newest first. Updated 2026-11-26.
+Latest from the [Levin lab YouTube channel](https://www.youtube.com/@drmichaellevin), plus interviews and talks where Levin is a guest on other channels, newest first. Updated 2026-12-03.
+
+## Week of 2026-12-03: new in the feed
+
+Two new videos on the Levin lab channel, both guest talks, each with a summary page. YouTube had not yet made captions for "Cosmosapience" (published the same morning), so its page is based on a machine transcription of the audio, with every quote checked by a second model. No new papers this week.
+
+| Published | Video | Who | In brief |
+|---|---|---|---|
+| 2026-12-03 | [[2026-12-03-cosmosapience-memo-akten-katie-hofstadter|Cosmosapience]] | Memo Akten and Katie Hofstadter (guest talk to the Levin lab), with discussion with Michael Levin | Two artists argue that intelligence is spread across cells, colonies, oceans and the planet, that language models are limited by living "inside language", and that life is not machinery. Levin replies that machine metaphors fail for machines too, describes an early, not peer-reviewed project on the "microbiome" of patterns inside language models, and calls a recent finding on coupled equations "a free gift from math". |
+| 2026-11-28 | [[2026-11-28-artificial-experimentalist-marko-cvjetko|The Artificial Experimentalist]] | Marko Cvjetko (guest talk to the Levin lab), with Q&A | A reinforcement learning agent, charged for every action, learns to nudge a Lenia simulation so that self-sustaining patterns form, then to steer them, then lets a person guide a pattern through a maze with a few commands. From a paper he says was accepted at this year's ALife conference; the Q&A turns to gene expression space and the cost of real experiments. |
+
+Posts and blog:
+- 2026-11-29, X: [a link to his blog post](https://x.com/drmichaellevin/status/2127016114030858704) [Cancer and Cellular Voltage: the amazing slide I never show anymore](https://thoughtforms.life/cancer-and-cellular-voltage-the-amazing-slide-i-never-show-anymore/) (first published 2023-11-14), with no words of his own.
+- 2026-11-28, X: ["If you're wondering where to start with our work:"](https://x.com/drmichaellevin/status/2126672961104994575), linking his blog post [Starter Pack: introductory materials to my lab's academic work](https://thoughtforms.life/starter-pack-introductory-materials-to-my-labs-academic-work/) (first published 2023-11-16).
+- 2026-11-27, X: ["Some very interesting talks here!"](https://x.com/drmichaellevin/status/2126484774747336751), tagging @HirokiSayama and linking the YouTube playlist [CCS 2026: The 2026 Conference on Complex Systems](https://www.youtube.com/playlist?list=PLUx7aVEGoz7g), six keynotes that include his own, "Colleagues All the Way Down: Diverse Intelligence Tools for Complex Systems Science".
+- 2026-11-27, X: ["Want to download the Endnote library of references I've found useful over the last few decades? or a list of hard-to-find papers on bioelectromagnetics, field effects, etc. (from when I worked on external field effects)? Here:"](https://x.com/drmichaellevin/status/2126309297998999561), linking his blog post [My Reference lists: whole Endnote library and bibliography on bioelectromagnetics](https://thoughtforms.life/my-reference-lists-whole-endnote-library-and-bibliography-on-bioelectromagnetics/) (first published 2023-10-29).
 
 ## Week of 2026-11-26: new in the feed
 

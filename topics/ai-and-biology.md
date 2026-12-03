@@ -1,10 +1,10 @@
 ---
 title: "AI and biology"
 created: 2026-10-15
-updated: 2026-11-26
+updated: 2026-12-03
 type: topic
 tags: [#topic, #ai-and-biology]
-sources: [raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-11-25-xTVa-wsEf5I.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-15-S-seCBLDFsw.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt, raw/transcripts/2026-09-20-A8ro2GUU_UU.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
+sources: [raw/transcripts/2026-12-03-eTyAMdqjiro.txt, raw/transcripts/2026-11-28-szSToXIc-wU.txt, raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-11-25-xTVa-wsEf5I.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-15-S-seCBLDFsw.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt, raw/transcripts/2026-09-20-A8ro2GUU_UU.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
 ---
 
 # AI and biology
@@ -13,6 +13,8 @@ Two directions: AI as a tool for biology (protein-to-text models, Mombot, a lang
 
 ## Videos on this topic (newest first)
 
+- 2026-12-03: [[2026-12-03-cosmosapience-memo-akten-katie-hofstadter|Cosmosapience]] (Memo Akten and Katie Hofstadter (guest talk to the Levin lab), with discussion with Michael Levin)
+- 2026-11-28: [[2026-11-28-artificial-experimentalist-marko-cvjetko|The Artificial Experimentalist]] (Marko Cvjetko (guest talk to the Levin lab), with Q&A)
 - 2026-11-26: [[2026-11-26-percepia-patricia-craja|Percepia]] (Patricia Craja (guest talk to the Levin lab), with discussion with Michael Levin)
 - 2026-11-25: [[2026-11-25-solving-rare-at-scale-richard-novak|Solving Rare at Scale]] (Richard Novak (guest talk to the Levin lab), with discussion with Michael Levin)
 - 2026-11-24: [[2026-11-24-shaping-dynamics-through-environment-andrea-roli|Shaping dynamics through the environment]] (Andrea Roli (guest talk to the Levin lab), with discussion with Michael Levin)
