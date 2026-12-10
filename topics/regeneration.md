@@ -1,10 +1,10 @@
 ---
 title: "Regeneration and anatomical memory"
 created: 2026-10-15
-updated: 2026-11-22
+updated: 2026-12-10
 type: topic
 tags: [#topic, #regeneration]
-sources: [raw/transcripts/2026-09-21-BWgJPmeW5g0.txt, raw/transcripts/2026-10-28-t_Yhcd52LHo.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt]
+sources: [raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-05-zsK5KFoQv1Y.txt, raw/transcripts/2026-12-05-IgigYVV01wo.txt, raw/transcripts/2026-09-21-BWgJPmeW5g0.txt, raw/transcripts/2026-10-28-t_Yhcd52LHo.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt]
 ---
 
 # Regeneration and anatomical memory
@@ -13,6 +13,9 @@ Planaria, axolotls and frogs show that bodies know their target shape and work b
 
 ## Videos on this topic (newest first)
 
+- 2026-12-05: [[2026-12-05-new-living-beings-mirrors-periscopes|New Living Beings as Mirrors and Periscopes]] (Michael Levin, symposium talk)
+- 2026-12-05: [[2026-12-05-transcriptional-solutions-planaria-stefania-kapsetaki|Transcriptional solutions of planaria regenerating in a chemical stressor]] (Stefania Kapsetaki, symposium talk)
+- 2026-12-05: [[2026-12-05-misalignment-in-aging-leo-pio-lopez|Misalignment in aging]] (Léo Pio Lopez, symposium talk)
 - 2026-11-12: [[2026-11-12-building-your-compass-era-minicon|Building Your Compass: a path through idea space and academia]] (Michael Levin, career talk at the ERA MiniCon)
 - 2026-10-28: [[2026-10-28-does-a-town-have-goals-science-conversations|Does a town have goals of its own?]] (Michael Levin, guest on Science Conversations)
 - 2026-10-11: [[2026-10-11-mind-body-interface-levin-kofman|Mind-Body Interface: an Experimental and Clinical Perspective]] (Michael Levin and Karina Kofman)

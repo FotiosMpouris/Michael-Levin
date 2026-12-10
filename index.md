@@ -1,6 +1,6 @@
 # Michael Levin Wiki — Index
 
-Last updated: 2026-12-03
+Last updated: 2026-12-10
 
 ## Start here
 
@@ -13,6 +13,14 @@ Last updated: 2026-12-03
 
 ## Videos (one page each)
 
+- 2026-12-08 — [[2026-12-08-hearts-signal-brain-reads-it-mena-abdelsayed|The Heart's Signal and the Brain that Reads It]]
+- 2026-12-05 — [[2026-12-05-group-discussion-1-biological-goals|Group Discussion #1 on biological goals]]
+- 2026-12-05 — [[2026-12-05-new-living-beings-mirrors-periscopes|New Living Beings as Mirrors and Periscopes]]
+- 2026-12-05 — [[2026-12-05-movement-ecology-xenobots-vaibhav-pai|Movement Ecology of Xenobots]]
+- 2026-12-05 — [[2026-12-05-neurobots-haleh-fotowat|Neurobots: Living Cellular Robots with a Nervous System]]
+- 2026-12-05 — [[2026-12-05-transcriptional-solutions-planaria-stefania-kapsetaki|Transcriptional solutions of planaria regenerating in a chemical stressor]]
+- 2026-12-05 — [[2026-12-05-misalignment-in-aging-leo-pio-lopez|Misalignment in aging]]
+- 2026-12-05 — [[2026-12-05-introduction-symposium-biological-goals|Introduction to symposium: new model systems, mechanisms, origins, and disorders of biological goals]]
 - 2026-12-03 — [[2026-12-03-cosmosapience-memo-akten-katie-hofstadter|Cosmosapience]]
 - 2026-11-28 — [[2026-11-28-artificial-experimentalist-marko-cvjetko|The Artificial Experimentalist]]
 - 2026-11-26 — [[2026-11-26-percepia-patricia-craja|Percepia]]

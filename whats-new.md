@@ -1,7 +1,7 @@
 ---
 title: What's new
 created: 2026-10-15
-updated: 2026-12-03
+updated: 2026-12-10
 type: hub
 tags: [#whats-new]
 sources: []
@@ -9,7 +9,29 @@ sources: []
 
 # What's new
 
-Latest from the [Levin lab YouTube channel](https://www.youtube.com/@drmichaellevin), plus interviews and talks where Levin is a guest on other channels, newest first. Updated 2026-12-03.
+Latest from the [Levin lab YouTube channel](https://www.youtube.com/@drmichaellevin), plus interviews and talks where Levin is a guest on other channels, newest first. Updated 2026-12-10.
+
+## Week of 2026-12-10: new in the feed
+
+Eight new videos on the Levin lab channel, each with a summary page. Seven are day 1 of the lab's symposium closing out a multi-year John Templeton Foundation grant on biological goals (Levin's opening, five talks, Levin's own overview and a group discussion); the eighth is a guest talk on the heart and the brain. Captions came through for all eight. One new peer-reviewed paper.
+
+| Published | Video | Who | In brief |
+|---|---|---|---|
+| 2026-12-08 | [[2026-12-08-hearts-signal-brain-reads-it-mena-abdelsayed|The Heart's Signal and the Brain that Reads It]] | Mena F. Abdelsayed (guest talk to the Levin lab), with discussion with Michael Levin | The brain reads a mechanical pulse with every heartbeat, not the ECG spike. A proposed (not yet running) program would change that pulse on purpose with heart drugs and test whether atrial fibrillation's toll on thinking comes from losing a predictable beat. Levin suggests heart-brain systems built in a dish and asks whether other organs listen too. |
+| 2026-12-05 | [[2026-12-05-new-living-beings-mirrors-periscopes|New Living Beings as Mirrors and Periscopes]] | Michael Levin (symposium talk) | His overview of the goals program: explaining everything as chemistry is an assumption; cancer as cells with "smaller selves"; voltage prompts that build eyes; anthrobots younger than their source cells; when was the cost of a good xenobot paid?; Mombot; and goals research as "a two way IQ test". |
+| 2026-12-05 | [[2026-12-05-group-discussion-1-biological-goals|Group Discussion #1]] | Michael Levin with day-1 speakers and attendees | Are xenobots like children on a desert island? Levin shares not-peer-reviewed "counterfactual ecology" results suggesting the bots prepare for a future world, ranks goals by how rewritable they are, and says critics fear widening the circle of compassion. |
+| 2026-12-05 | [[2026-12-05-movement-ecology-xenobots-vaibhav-pai|Movement Ecology of Xenobots]] | Vaibhav Pai (symposium talk) | Plain xenobots respond to sound, speed up for embryo extract and nearly stop for ATP, by changing how their cilia coordinate, and the change still shows in their genes, calcium signals and turning a day later. |
+| 2026-12-05 | [[2026-12-05-neurobots-haleh-fotowat|Neurobots]] | Haleh Fotowat (symposium talk) | Xenobot-style bots with neurons inside are larger, longer and move in more complex ways; the neurons wire up, fire and switch on a vision gene program, though a causal link to behavior is not yet shown. |
+| 2026-12-05 | [[2026-12-05-transcriptional-solutions-planaria-stefania-kapsetaki|Transcriptional solutions of planaria]] | Stefania Kapsetaki (symposium talk) | Worm by worm, planaria that adapt to barium mostly find one genetic solution, and living in a group barely matters. From a bioRxiv preprint. |
+| 2026-12-05 | [[2026-12-05-misalignment-in-aging-leo-pio-lopez|Misalignment in aging]] | Léo Pio Lopez (symposium talk) | Aging as cells losing a shared goal after development: a model where a digital face decays with no damage, voltage links to senescence and fly lifespan, and the oldest genes shifting most in aging cells. |
+| 2026-12-05 | [[2026-12-05-introduction-symposium-biological-goals|Introduction to symposium]] | Michael Levin (symposium opening) | The grant's aims, its working definition of a goal, about 92 publications from about 46 people, and a stand against "teleophobia". |
+
+Papers, posts and blog:
+- 2026-12-08, paper (peer reviewed): [Bootstrapping Life-Inspired Machine Intelligence: The Biological Route from Chemistry to Cognition and Creativity](https://doi.org/10.1016/j.plrev.2026.12.002), Pezzulo and Levin, *Physics of Life Reviews* (date is when the DOI was registered).
+- 2026-12-09, X: [a link to his blog post](https://x.com/drmichaellevin/status/2130739782300901817) [Book suggestions](https://thoughtforms.life/book-suggestions/) (first published 2023-12-13), with no words of his own.
+- 2026-12-08, X: [a link to his blog post](https://x.com/drmichaellevin/status/2130261312437457147) [But Where is the Memory?! A Discussion of Training Gene-regulatory Networks and its Implications](https://thoughtforms.life/but-where-is-the-memory-a-discussion-of-training-gene-regulatory-networks-and-its-implications/) (first published 2023-10-31), with no words of his own.
+- 2026-12-05, X: ["Fun project for the evening. My kid and I cranked up Greaseweazle with a specially-modified old 5.25" floppy drive and managed to get perfect data reads off my old Dec Pro 350 floppies from 1984-1986. Amazing that medium lasted for 40 years!  I'm just starting to dig through the contents (GPT figured out how to read the DEC Prose files), but one of the files is "planaria.exp" which I believe is a list of planarian experiments 15-year-old me was planning for the deep future. I wonder how many of them my lab has done by now.  I'll know soon.  Tons more projects from back in the day - code, plans, writing, etc. are showing up."](https://x.com/drmichaellevin/status/2129395553263816921)
+- 2026-12-05, X: ["I've been flat out with deadlines for a couple of weeks. Looks like a couple of new science writing pieces have come out meanwhile. I'll try to catch up and scan backward in the comments a bit. Meanwhile, the first day of our symposium is uploaded:"](https://x.com/drmichaellevin/status/2129345727859917311), linking the YouTube playlist [JTF Project Workshop 2026](https://www.youtube.com/playlist?list=PLbQqfNtutDjY) (the day-1 videos above).
 
 ## Week of 2026-12-03: new in the feed
 

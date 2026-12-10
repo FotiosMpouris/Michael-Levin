@@ -1,10 +1,10 @@
 ---
 title: "Xenobots and anthrobots"
 created: 2026-10-15
-updated: 2026-12-03
+updated: 2026-12-10
 type: topic
 tags: [#topic, #xenobots-and-anthrobots]
-sources: [raw/transcripts/2026-11-28-szSToXIc-wU.txt, raw/transcripts/2026-11-25-xTVa-wsEf5I.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt]
+sources: [raw/transcripts/2026-12-05-EmFuAAFRFt0.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-05-cjd8T38HkuU.txt, raw/transcripts/2026-12-05-jenXIqUE4vA.txt, raw/transcripts/2026-11-28-szSToXIc-wU.txt, raw/transcripts/2026-11-25-xTVa-wsEf5I.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt]
 ---
 
 # Xenobots and anthrobots
@@ -13,6 +13,10 @@ Xenobots are self-assembling living constructs from frog cells; anthrobots form 
 
 ## Videos on this topic (newest first)
 
+- 2026-12-05: [[2026-12-05-group-discussion-1-biological-goals|Group Discussion #1 on biological goals]] (Michael Levin with day-1 symposium speakers and attendees)
+- 2026-12-05: [[2026-12-05-new-living-beings-mirrors-periscopes|New Living Beings as Mirrors and Periscopes]] (Michael Levin, symposium talk)
+- 2026-12-05: [[2026-12-05-movement-ecology-xenobots-vaibhav-pai|Movement Ecology of Xenobots]] (Vaibhav Pai, symposium talk)
+- 2026-12-05: [[2026-12-05-neurobots-haleh-fotowat|Neurobots: Living Cellular Robots with a Nervous System]] (Haleh Fotowat, symposium talk)
 - 2026-11-28: [[2026-11-28-artificial-experimentalist-marko-cvjetko|The Artificial Experimentalist]] (Marko Cvjetko (guest talk to the Levin lab), with Q&A)
 - 2026-11-26: [[2026-11-26-percepia-patricia-craja|Percepia]] (Patricia Craja (guest talk to the Levin lab), with discussion with Michael Levin)
 - 2026-11-25: [[2026-11-25-solving-rare-at-scale-richard-novak|Solving Rare at Scale]] (Richard Novak (guest talk to the Levin lab), with discussion with Michael Levin)

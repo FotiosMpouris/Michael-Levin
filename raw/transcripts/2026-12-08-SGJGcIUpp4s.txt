@@ -1,0 +1,1172 @@
+[0:00:00] Um,
+[0:00:00] thank you so much, Mike, for hosting me.
+[0:00:02] My name is Mina Abdul-Sayed. I'm a
+[0:00:04] research associate professor from the
+[0:00:06] Lankenau Institute for Medical Research,
+[0:00:08] um,
+[0:00:10] in the greater Philadelphia area. Um, I
+[0:00:12] started my journey in electrophysiology
+[0:00:15] back when I was doing my training as a
+[0:00:18] masters and a PhD student in the Rubin
+[0:00:20] Lab. This was in Vancouver, Canada at
+[0:00:22] Simon Fraser University,
+[0:00:24] uh, where we studied an isolated
+[0:00:26] systems, uh, the protein ion channels
+[0:00:28] that underlie the, um, action potential
+[0:00:32] upstroke. In my case, it was Nav 1.5 and
+[0:00:34] Nav 1.1 and uh, a few of the neuronal
+[0:00:38] and the the cardiac isoform
+[0:00:40] types. Um, and basically for my PhD, I
+[0:00:45] uh, studied the uh,
+[0:00:49] the uh,
+[0:00:50] uh, genetic underpinnings of
+[0:00:52] electrophysiological
+[0:00:54] uh, diseases like um,
+[0:00:57] Brugada syndrome and and Long QT
+[0:00:59] syndrome, also known as mixed syndromes,
+[0:01:02] um, in the highly prevalent um, E1784K
+[0:01:06] [clears throat]
+[0:01:08] mutation in Nav 1.5. Um, and then, you
+[0:01:11] know, took that further. Obviously, you
+[0:01:14] know, did the the the functional
+[0:01:16] characterization under different
+[0:01:17] environmental variables or triggers uh,
+[0:01:21] that you would see, um, you know,
+[0:01:23] manifest or uh, parameterize in
+[0:01:26] different ways in the clinical setting
+[0:01:28] when you're trying to basically,
+[0:01:30] um, uh,
+[0:01:32] manifest the underlying mixed syndrome
+[0:01:35] condition.
+[0:01:36] Um, and then studied the pharmacological
+[0:01:39] combos that would potentially um,
+[0:01:43] come together and uh, affect the
+[0:01:46] electrophysiological properties of these
+[0:01:49] ion channels
+[0:01:50] um, in different states. And
+[0:01:53] [clears throat] um,
+[0:01:54] took that afterward, top notch, to um,
+[0:01:58] the Stanford Cardiovascular Institute
+[0:02:01] where I studied action potentials
+[0:02:03] more deeply using iPSC cardiomyocytes
+[0:02:09] that were raised in metabolic maturation
+[0:02:11] media, the very famous recipe of the
+[0:02:13] Mark Mercola laboratory,
+[0:02:16] and developed a few models and deep
+[0:02:20] learning systems to be able to visualize
+[0:02:22] and characterize these action potentials
+[0:02:24] and understand their anomalies and
+[0:02:26] different categories and whatnot. And
+[0:02:28] you know, try to really epitomize the
+[0:02:31] fact that it's not as
+[0:02:33] straightforward as just, you know, "this
+[0:02:35] is action potential prolongation or
+[0:02:37] shortening or
+[0:02:40] the
+[0:02:41] action potential dome or strike." You
+[0:02:44] know, there's there's way more
+[0:02:47] different nuances per plate, per
+[0:02:52] disease type, and genetic
+[0:02:56] signature that contributes to, I would
+[0:02:59] say, an array of action potential
+[0:03:01] morphologies that one needs to assess
+[0:03:06] before you can
+[0:03:08] conclusively
+[0:03:11] come to a conclusion about the, you
+[0:03:14] know, the the the the
+[0:03:17] phenotypic signature of whatever disease
+[0:03:20] it is in my case, it was hypertrophic
+[0:03:22] cardiomyopathy or dilated
+[0:03:24] cardiomyopathy.
+[0:03:25] [snorts] So did that for a little bit,
+[0:03:27] and now expanding my lab at the Lenken
+[0:03:31] Institute for Medical Research into more
+[0:03:32] of the computational aspects of
+[0:03:34] understanding action potentials, and,
+[0:03:37] you know, relating them to other,
+[0:03:41] you know, clinical signatures like ECGs,
+[0:03:44] EEGs, and cognition,
+[0:03:47] and hence my interest in the work that
+[0:03:49] you've done thus far; and yeah, that's
+[0:03:52] that's that in a nutshell. I have
+[0:03:55] a 20 minute presentation or so. So
+[0:03:59] thank you again for having me. The
+[0:04:01] question I want to put in front of
+[0:04:04] today's topic is, how does the heart
+[0:04:06] signal shape cognition?
+[0:04:08] Um, and I don't mean really heart rate
+[0:04:10] as like a crude marker of like arousal.
+[0:04:14] I mean like the actual content of the
+[0:04:17] afferent signal the brain gets from
+[0:04:19] every beat, how that signal is written,
+[0:04:22] how we might control it, and
+[0:04:23] [clears throat] what that control uh
+[0:04:25] would mean for perception for disease.
+[0:04:28] Um, as you can see and this uh kind of
+[0:04:30] emanates from my background here of,
+[0:04:33] you know, I start off at the ion channel
+[0:04:36] and then progress to to you know the
+[0:04:38] tissue level action potential or the
+[0:04:40] cellular level action potential, calcium
+[0:04:42] propagating between cells and causing
+[0:04:45] the contraction,
+[0:04:46] um uh generating force. You have the
+[0:04:50] pulse that is uh generated from the
+[0:04:53] heartbeat and then that is uh the
+[0:04:57] what what triggers the afferent signal
+[0:04:59] which the brain um is responding to.
+[0:05:04] Okay.
+[0:05:05] So let me start with
+[0:05:08] uh you know the the the the topic of in
+[0:05:11] interest. Um,
+[0:05:15] so here, you know, in in in Mike Levin's
+[0:05:17] center,
+[0:05:18] your your work treats bioelectric state,
+[0:05:21] the voltage pattern across, you know, a
+[0:05:24] cell collective as information.
+[0:05:27] Um, cells measure it, they model it,
+[0:05:30] they act on it. Now cognition in that
+[0:05:32] frame is scale-free.
+[0:05:35] Uh, a cell, so to say, is bounded by
+[0:05:38] what you've called, you know, a
+[0:05:39] computational light cone, uh as I
+[0:05:42] understand correctly, the events and
+[0:05:44] agents can sense, model, and affect. So
+[0:05:47] that's a powerful way of thinking about
+[0:05:50] biology
+[0:05:51] uh and it's not just like, you know, a
+[0:05:53] metaphor. Now where where I would, you
+[0:05:56] know,
+[0:05:56] my my claim or what I would be um
+[0:06:00] adding to the mix is that the heart is a
+[0:06:02] natural case of the same idea.
+[0:06:05] The heart is a tissue whose bioelectric
+[0:06:07] state gets converted into a mechanical
+[0:06:10] message.
+[0:06:12] That message is continuously read by the
+[0:06:14] brain and uniquely among tissues, and we
+[0:06:18] can rewrite it on purpose at the ion
+[0:06:21] channel level. So here's the line I I
+[0:06:24] you know I I want us to ponder upon for
+[0:06:27] a few seconds.
+[0:06:30] And and I guess this is what's going to
+[0:06:31] set the basis of the talk. You guys, you
+[0:06:33] know, in the Level Lab, you guys study
+[0:06:35] how cells compute shape.
+[0:06:38] I study how the heart writes a message
+[0:06:41] the brain reads and both
+[0:06:45] are the body using electricity as
+[0:06:47] information.
+[0:06:49] Okay? So it's basically
+[0:06:53] you know, think of it as like two
+[0:06:55] different inputs or two different modes
+[0:06:58] of messaging
+[0:07:00] that then gets
+[0:07:02] encoded in this
+[0:07:05] binary uh um code called information
+[0:07:09] that
+[0:07:11] um the heart makes sense of.
+[0:07:16] Okay.
+[0:07:19] So first, what the field already knows
+[0:07:22] that's very important for us to to
+[0:07:25] quickly relay here.
+[0:07:29] Interoception is the brain's sensing of
+[0:07:32] the body's internal state. That could be
+[0:07:35] heartbeat, breath, gut. Psychologists
+[0:07:38] usually split it into accuracy,
+[0:07:40] sensibility, and awareness. That
+[0:07:42] literature is very big now.
+[0:07:44] Now two findings matter for what comes,
+[0:07:47] you know, in the next few slides. First,
+[0:07:49] detection of a faint sensory stimulus
+[0:07:52] depends on where in the heartbeat that
+[0:07:55] stimulus lands.
+[0:07:57] Okay? So nowadays, you know,
+[0:07:59] um and you know, in a recent publication
+[0:08:02] in [clears throat] PNAS in 2020 um Alan
+[0:08:05] colleagues showed that this for, you
+[0:08:08] know,
+[0:08:09] applies for somatosensory detection.
+[0:08:12] Now, secondly, the heartbeat evoked
+[0:08:14] potential, that small EEG or MEG
+[0:08:17] response locked to each beat predicts
+[0:08:19] whether a near threshold visual stimulus
+[0:08:23] will be seen. And that's Park,
+[0:08:25] Tallon-Baudry and colleagues publication
+[0:08:28] in Nature Neuroscience in 2014.
+[0:08:31] So,
+[0:08:32] around those results sits like a broader
+[0:08:35] predictive processing account
+[0:08:37] um emanated or inspired by Barrett and
+[0:08:40] Simmons and and the rest of their
+[0:08:42] colleagues where cardiac afferents are
+[0:08:45] treated as evidence the brain uses for
+[0:08:48] emotion, craving and the sense of self.
+[0:08:51] So, the field
+[0:08:53] that's, you know, it it's not empty,
+[0:08:55] it's rich, but there's a gap, okay? And
+[0:08:58] this is what we're going to be
+[0:08:59] addressing in the next slide.
+[0:09:04] So,
+[0:09:06] um
+[0:09:08] slide four here, the gap, the R peak.
+[0:09:12] In almost
+[0:09:14] all the literature, uh the heart shows
+[0:09:17] up as a timing marker or, you know, that
+[0:09:21] marker that the heart is, you know, that
+[0:09:23] could be gauged with is the R peak in
+[0:09:26] the ECG, the electrocardiographic
+[0:09:28] measurement. The R peak is that sharp
+[0:09:30] electrical spike, you know, of
+[0:09:32] ventricular activation. It's great for
+[0:09:34] saying when a beat happened. It tells
+[0:09:36] you almost nothing about what the beat
+[0:09:38] delivered, you know, in in our case the
+[0:09:41] afferent signaling.
+[0:09:43] What the brain actually receives is
+[0:09:45] mechanical.
+[0:09:46] Okay? It's not that R, it's the
+[0:09:50] aftermath of the R. What the brain
+[0:09:52] actually receives, the ventricular
+[0:09:54] contraction makes a pressure pulse. That
+[0:09:57] pulse stretches the baroreceptors
+[0:10:00] or the stretch, you know, sensitive
+[0:10:02] nerve endings in the aortic arch and the
+[0:10:05] carotid sinus, and those receptors fire
+[0:10:08] into the brainstem. From there the
+[0:10:10] signal reaches the cortex, and that's
+[0:10:12] what the heartbeat evoked potential
+[0:10:15] tracks.
+[0:10:17] So, the field has excellent
+[0:10:19] instrumentation for characterizing what
+[0:10:21] the brain does with cardiac input, and
+[0:10:24] almost none for controlling what the
+[0:10:26] input is.
+[0:10:28] So, that's that's that's the gap here,
+[0:10:30] and that's not a dig at, you know, at at
+[0:10:33] the cognition literature. They're doing
+[0:10:34] their half really well. It's just a a
+[0:10:37] statement about the expertise to change
+[0:10:39] the input currently lives in cardiac
+[0:10:42] electrophysiology and about that fact
+[0:10:43] that it hasn't been applied to this
+[0:10:46] question yet.
+[0:10:47] So,
+[0:10:50] through the slide, what I put what I
+[0:10:51] really want to put in front of you here
+[0:10:54] is a program to supply that missing
+[0:10:56] half, a way to specify, measure, and
+[0:10:59] deliberately change the afferent signal
+[0:11:02] itself. And keep in mind, I mean, this
+[0:11:04] is still a fresh new body of research
+[0:11:08] trajectory in my lab. So, you know,
+[0:11:10] we're talking about the specific aims
+[0:11:12] and the very first few aims of a grant
+[0:11:14] here. So, it's still,
+[0:11:16] you know, under development, so to say.
+[0:11:19] But we've been making very good
+[0:11:22] strides this far. Okay.
+[0:11:25] So, I know there's a lot of diagrams
+[0:11:27] here and text boxes, but we'll go
+[0:11:30] through it
+[0:11:31] bit by bit. So, ion channels, think of
+[0:11:35] it as like setting the currents, okay?
+[0:11:37] They're the underlying pacemaker of all
+[0:11:40] this. Currents set the action potential,
+[0:11:43] the voltage waveform of a single heart
+[0:11:45] cell, which as you can see here in the
+[0:11:47] slide.
+[0:11:48] The action potential opens calcium
+[0:11:50] release. Then calcium rises and decays,
+[0:11:53] which sets the force and timing of
+[0:11:55] contraction.
+[0:11:57] So, remember how I told you that the
+[0:11:58] brain actually like the afferent to the
+[0:12:01] brain is that elicited by the mechanical
+[0:12:04] pulse. So, what actually is underlying
+[0:12:07] the mechanical pulse? It's the calcium.
+[0:12:10] Now, contraction due to calcium makes
+[0:12:14] the pressure pulse that stretches the
+[0:12:16] baroreceptors and that's what the brain
+[0:12:17] stem and cortex see. Every published
+[0:12:20] cardiac cycle study samples this chain
+[0:12:23] at one point known as the electrical
+[0:12:25] spike.
+[0:12:27] The content of the message is set three
+[0:12:30] steps later by action potential
+[0:12:32] morphology, by what we call the
+[0:12:34] repolarization reserve and by calcium
+[0:12:37] handling.
+[0:12:38] So think of the repolarization reserve
+[0:12:41] as like that repository or that uh uh
+[0:12:44] fuel for the next action potential.
+[0:12:47] Without it, you can't have the next
+[0:12:49] action potential. So it's very important
+[0:12:51] to sustain it and maintain it.
+[0:12:54] The red half of this chain is where I
+[0:12:57] currently work. Okay? If um
+[0:13:02] Everything that follows like the three
+[0:13:04] aims,
+[0:13:05] the sensing platform, the five-year arc,
+[0:13:08] that's about treating
+[0:13:10] the half of the chain as an experimental
+[0:13:13] variable, not currently as a fixed
+[0:13:16] um you know background.
+[0:13:20] So three quick definitions because you
+[0:13:22] know this this room, this gathering I'm
+[0:13:25] assuming is interdisciplinary and I want
+[0:13:27] to make sure that jargon, you know the
+[0:13:29] differences in the jargons between us is
+[0:13:32] just out of the way. Again, as an
+[0:13:34] academic we always start with definition
+[0:13:37] of terms.
+[0:13:38] So action potential morphology is the
+[0:13:40] shape of the voltage waveform, a fast
+[0:13:43] upstroke, a plateau, then back to rest.
+[0:13:46] The shape sets when and how hard the
+[0:13:48] cell contracts. The repolarization
+[0:13:51] reserve as you can see in this middle
+[0:13:52] figure is the redundancy in the
+[0:13:55] potassium currents that bring the cell
+[0:13:57] back to rest.
+[0:13:58] Large reserve means stable timing. Small
+[0:14:01] reserve means beat-to-beat variability
+[0:14:04] and arrhythmia risk.
+[0:14:08] Calcium handling is how voltage gets
+[0:14:10] coupled to force
+[0:14:12] and its reuptake of the calcium
+[0:14:15] basically, sets the relaxation,
+[0:14:18] okay, or diastole in the heart, okay.
+[0:14:21] The rise time
+[0:14:23] and decay time decide how sharp and how
+[0:14:26] forceful the mechanical pulse is.
+[0:14:28] So so these are the variables basically
+[0:14:32] I've been, you know, concerned with
+[0:14:34] during my career measuring and
+[0:14:36] manipulating.
+[0:14:37] Um
+[0:14:39] and if you remember earlier I said the
+[0:14:41] brain doesn't see the ECG. It sees the
+[0:14:44] mechanical consequences of these three
+[0:14:47] variables here. So it's very important
+[0:14:49] in our study of, you know, um what is
+[0:14:52] that interface between cardiac and neuro
+[0:14:55] in terms of cognition to set these three
+[0:14:58] as more or less the underlying factors
+[0:15:01] that we ought to focus on.
+[0:15:06] K.
+[0:15:09] So a little bit more on my work. I work
+[0:15:12] more on the voltage gated sodium channel
+[0:15:15] Nav 1.5, the channel that fires the
+[0:15:17] upstroke of the cardiac action potential
+[0:15:19] including its mutants, calcium
+[0:15:22] sensitivity, temperature and drug
+[0:15:25] action. So most of my work has been
+[0:15:27] published in Journal of Physiology and
+[0:15:29] Scientific Reports in that regard.
+[0:15:32] The second axis is human induced
+[0:15:35] pluripotent stem cells, which as you can
+[0:15:37] see here in this beautiful plate,
+[0:15:39] um adult skin or blood cells that get
+[0:15:42] reprogrammed to stem cells uh then
+[0:15:44] differentiated into beating heart cells
+[0:15:46] that carry the donor's genome on a 384
+[0:15:49] well optical platform. You can resolve
+[0:15:52] action potential duration, how long the
+[0:15:55] action potential lasts, upstroke
+[0:15:57] velocity, a lot of metrics at screening,
+[0:16:01] you know, drug screening at scale.
+[0:16:03] The third is we can shift depolarization
+[0:16:06] reserve or calcium handling one axis at
+[0:16:09] a time by drug or by genotype. So a
+[0:16:12] cellular change can be attributed rather
+[0:16:14] than, you you assumed in this case.
+[0:16:20] Um,
+[0:16:24] so
+[0:16:25] given the background, the molecular
+[0:16:27] physiology background and my background,
+[0:16:30] now let's formulate the three aims and
+[0:16:33] one question.
+[0:16:36] [snorts]
+[0:16:37] Aim one is to dissociate the rate,
+[0:16:40] timing and force as inputs,
+[0:16:43] separable inputs to cognition.
+[0:16:47] Aim two is to go from a single genotype
+[0:16:51] to a percept inside one person.
+[0:16:56] And then aim three is to ask whether the
+[0:16:58] cognitive cost of atrial fibrillation
+[0:17:01] is a cost of degraded interoceptive
+[0:17:04] precision.
+[0:17:05] And the reason why I focus on uh uh
+[0:17:08] AFib, there's a lot of cognitive
+[0:17:10] impairment
+[0:17:12] uh in AFib patients.
+[0:17:15] A lot that has been reported in the
+[0:17:17] literature. So everything that involves
+[0:17:19] dosing people, recruiting patients or
+[0:17:21] running clinical cohorts is proposed,
+[0:17:23] you know, it's forward looking in that
+[0:17:25] regard. Um,
+[0:17:27] just as a disclosure, there's no, you
+[0:17:29] know, clinical trials, you know, at the
+[0:17:32] moment of any compounds of mine. So this
+[0:17:35] is very fresh.
+[0:17:39] So aim one starts from something simple.
+[0:17:42] Okay. Um, as you can see here,
+[0:17:48] as you can see here, there's three
+[0:17:50] separable variables, okay, that the
+[0:17:54] cardiac cycle delivers to the nervous
+[0:17:56] system. How often a beat arrives, that's
+[0:17:58] the rate. How hard it arrives, that's
+[0:18:01] the force.
+[0:18:03] And when it arrives, that's the timing.
+[0:18:06] Existing manipulations can't separate
+[0:18:08] them.
+[0:18:09] Exercise, posture, emotional arousal,
+[0:18:13] beta blockade, they all move several
+[0:18:15] variables at once and several of those
+[0:18:19] act directly on the central nervous
+[0:18:21] system.
+[0:18:22] So you can't tell which variable the
+[0:18:24] brain is actually reading.
+[0:18:26] Okay? However, selective cardiac
+[0:18:29] pharmacology can separate them, and
+[0:18:31] that's why I've been talking about the
+[0:18:33] all these systems and isolated systems
+[0:18:35] that we use to separate these variables
+[0:18:38] using pharmacology.
+[0:18:40] Um
+[0:18:41] one one pharmacological
+[0:18:45] agent is ivabradine, which slows the
+[0:18:48] pacemaker's funny current or IF with no
+[0:18:50] effect on contractility or action
+[0:18:53] potential.
+[0:18:54] Okay? So that's rate. Mavacamten reduces
+[0:18:57] contractility by damping the myosin
+[0:18:59] motor, leaving rate intact.
+[0:19:02] So that's force.
+[0:19:04] Now late sodium current and transient
+[0:19:05] outward current modulators
+[0:19:08] alter repolarization and notch
+[0:19:10] morphology, and that's timing, and
+[0:19:12] that's where repolarization reserve
+[0:19:14] comes into place, you know, setting
+[0:19:17] so-called the the the pace
+[0:19:20] of the subsequent action potentials.
+[0:19:24] Both ivabradine and mavacamten are
+[0:19:27] approved cardiac medicines. Here they'd
+[0:19:30] be you know, proposed research tools
+[0:19:33] used under, you know, cardiology
+[0:19:35] supervision, healthy volunteers. That's,
+[0:19:37] you know, that study isn't running, but
+[0:19:39] we've submitted for IRB
+[0:19:43] ethics committee approval for for for
+[0:19:45] this in the near future.
+[0:19:51] Okay. What makes this design credible is
+[0:19:55] the calibration step. So for each
+[0:19:57] volunteer, we derive their human-induced
+[0:20:00] pluripotent stem cell cardiomyocytes
+[0:20:02] again via, you know,
+[0:20:05] we work with collaborators and CROs in
+[0:20:08] this case
+[0:20:09] and measure that individual cellular
+[0:20:11] response to the drug.
+[0:20:13] APD90, upstroke velocity, calcium rise
+[0:20:16] and decay are all other
+[0:20:18] parameters that are measured. Only then
+[0:20:21] do we dose the volunteer with cardiology
+[0:20:23] colleagues under supervision and only
+[0:20:26] then do we read the cognition.
+[0:20:28] Cardiac cycle effects on detection,
+[0:20:30] heartbeat, evoked potential amplitude
+[0:20:35] sorry, and topography and performance on
+[0:20:37] temporal attention tasks.
+[0:20:41] So
+[0:20:42] our participants dose maps
+[0:20:44] to a measured change in action potential
+[0:20:47] shape
+[0:20:48] um is what we're seeking here and not
+[0:20:51] just assuming one, okay? My like the the
+[0:20:55] working prediction is that temporal
+[0:20:57] predictability, not heart rate, carries
+[0:20:59] the cognitive effect.
+[0:21:01] The temporal predictability.
+[0:21:03] Slowing [snorts]
+[0:21:04] a regular heart should potentially
+[0:21:07] change a little, but making an equally
+[0:21:10] [clears throat] faster heart irregular
+[0:21:13] should cost a great deal. That's my
+[0:21:16] that's where I'm coming with the AFib
+[0:21:17] patient um hypothesis.
+[0:21:22] So um
+[0:21:27] if you know if the prediction fails, we
+[0:21:29] learn basically that rate or force was
+[0:21:32] doing more work than the predictive
+[0:21:34] account suggest and that itself would
+[0:21:36] reshape how the heart brain literature
+[0:21:39] gets interpreted. But again, still
+[0:21:41] haven't tested
+[0:21:43] that claim, so
+[0:21:45] it's still you know um
+[0:21:48] a long way to not too long, but to to to
+[0:21:51] be confirmed in the near future.
+[0:21:55] Okay, four natural experiments here. Uh
+[0:21:58] aim two uses inherited channel opathies
+[0:22:01] and cardiomyopathies as natural
+[0:22:03] experiments. So these conditions alter
+[0:22:05] the heart the heart's electromechanical
+[0:22:07] output in a specified mechanistically
+[0:22:09] understood way while leaving the brain
+[0:22:12] structurally intact.
+[0:22:14] That's what makes you know these
+[0:22:16] experiments
+[0:22:18] experiments rather than you know
+[0:22:20] confounds. So for example, long QT
+[0:22:23] syndrome prolongs repolarization. The
+[0:22:25] electrical event of beat is stretched in
+[0:22:28] time. Brugada syndrome reduces sodium
+[0:22:30] current and increases what we call the
+[0:22:32] transmural dispersion of repolarization.
+[0:22:36] Activation becomes less uniform across
+[0:22:38] the wall.
+[0:22:40] Phospholamban R14del
+[0:22:43] uh impairs calcium reuptake, so
+[0:22:45] relaxation slows
+[0:22:47] and the mechanical pulse changes shape.
+[0:22:51] MYPPC3 hypertrophic cardiomyopathy
+[0:22:54] produces hypercontractility.
+[0:22:57] Uh so same timing but with delivered uh
+[0:23:01] sorry the the the heart pumping now um
+[0:23:04] delivers the blood at a at a much higher
+[0:23:07] force, okay?
+[0:23:09] So a lot of these emanate from my
+[0:23:12] publications recently in Frontiers in
+[0:23:14] Pharmacology, JMCC,
+[0:23:16] Circulation, Arrhythmia and
+[0:23:17] Electrophysiology all this year, so
+[0:23:19] please check them out.
+[0:23:21] Um
+[0:23:23] as mentioned uh prior to this call with
+[0:23:25] Mike, I've worked on you know mixed
+[0:23:28] syndrome mutants and on contraction
+[0:23:30] duration as a predictor of events and
+[0:23:32] longevity.
+[0:23:34] So
+[0:23:36] this is so far that part of my research
+[0:23:38] that still hasn't been done yet um and
+[0:23:41] its effects on
+[0:23:42] cognition.
+[0:23:44] Okay, closing the loop inside one
+[0:23:47] person.
+[0:23:49] So here's the design. So for each
+[0:23:51] participant, you derive again
+[0:23:54] hiPSC or human-induced pluripotent stem
+[0:23:57] cell cardiomyocytes and where
+[0:23:59] tissue-level mechanics matter,
+[0:24:01] three-dimensional cardioids of the kind
+[0:24:04] that my group have collaborated on for
+[0:24:08] Brugada. They characterize the action
+[0:24:10] potential and the calcium transient
+[0:24:12] phenotype on the optical platform.
+[0:24:14] Separately in that same person, you
+[0:24:16] measure your interoceptive accuracy,
+[0:24:20] cardiac cycle modulation of perception,
+[0:24:23] and heartbeat evoked potential
+[0:24:25] topography by EEG and MEG.
+[0:24:29] And [snorts] there's there's a lot of
+[0:24:30] cool things that could be done in that
+[0:24:32] regard, you know, such as trying to
+[0:24:34] understand is there you know, some form
+[0:24:37] of a synchrony between the timings in
+[0:24:40] the EEG and the ECG, fluctuations, uh
+[0:24:44] variabilities. Uh there's just a lot
+[0:24:46] that could go into these studies and and
+[0:24:49] and metrics uh that we're trying to
+[0:24:51] solve here.
+[0:24:52] [snorts]
+[0:24:53] AFib, so aim three that turns to
+[0:24:56] irregularity. Um
+[0:24:59] and the heart is this fascinating
+[0:25:01] pumping organ that could, you know, have
+[0:25:04] regular shapes that are
+[0:25:07] that are, you know,
+[0:25:08] still tachycardic or fast or slow but
+[0:25:11] regular uh or it could get really out of
+[0:25:15] uh synchronized
+[0:25:17] um regularity into irregularity and
+[0:25:21] therefore increase the arrhythmia risk,
+[0:25:24] which is what we see
+[0:25:25] uh with atrial fibrillation. This is the
+[0:25:27] most common sustained heart rhythm
+[0:25:29] disorder in the United States and in the
+[0:25:31] world.
+[0:25:33] In this um
+[0:25:36] in this condition of atrial
+[0:25:38] fibrillation, there's basically like a
+[0:25:39] quivering heart instead of like a
+[0:25:41] contracting in order type of rhythm. So
+[0:25:45] the ventricles fire basically at
+[0:25:47] irregular intervals. Now the mean rate
+[0:25:50] and the resting cardiac output can stay
+[0:25:52] broadly preserved but what gets
+[0:25:55] destroyed is the beat-to-beat
+[0:25:58] predictability.
+[0:26:00] And that's what I'm tying to the um
+[0:26:03] synchrony with EEGs and MEGs in that
+[0:26:06] regard and therefore cognitive
+[0:26:08] impairment.
+[0:26:09] Cohort studies
+[0:26:12] uh have repeatedly linked
+[0:26:15] uh AFib to dementia independently of a
+[0:26:18] clinical stroke.
+[0:26:20] And the mechanism is still unexplained.
+[0:26:23] Meanwhile, predictive accounts of
+[0:26:25] interoception need the cardiac signal to
+[0:26:28] be temporally predictable, which is, you
+[0:26:30] know, what atrial fibrillation removes.
+[0:26:33] So,
+[0:26:35] here's my sharp, you know, falsifiable
+[0:26:38] hypothesis. I think that cognitive cost
+[0:26:41] of atrial fibrillation is a cost of
+[0:26:42] degraded interoceptive precision.
+[0:26:45] Not what this hypothesis does not
+[0:26:48] require. It doesn't require a change in
+[0:26:49] mean rate. It doesn't require a stroke.
+[0:26:51] It only requires
+[0:26:53] that the brain loses its temporally
+[0:26:55] predictable visceral signal
+[0:26:58] and that something cognitive follows. Um
+[0:27:01] and you know, as I again explained, the
+[0:27:04] the afferent visceral
+[0:27:06] um
+[0:27:08] input in this case, which serves as the
+[0:27:10] signal.
+[0:27:13] So, how would we test this first between
+[0:27:15] groups? Uh you know, do atrial
+[0:27:18] fibrillation patients show reduced heart
+[0:27:20] rate, evoked potential amplitude, and
+[0:27:22] weaker cardiac cycle modulation of
+[0:27:24] perception relative to match controls?
+[0:27:27] Then the decisive, you know, within
+[0:27:29] subject test, take the same patients
+[0:27:31] before and after restoration of sinus
+[0:27:33] rhythm by cardioversion or catheter
+[0:27:35] ablation and ask whether these, you
+[0:27:38] know,
+[0:27:41] you know,
+[0:27:42] measure, recover when the rhythm does or
+[0:27:45] not.
+[0:27:46] Okay, so that's one other thing to ask.
+[0:27:49] You know, if they do recover, if the
+[0:27:51] answer to that is yes, then great. We've
+[0:27:54] got a mechanism for a major unexplained
+[0:27:57] epidemiological association.
+[0:28:00] Um and if the answer is no, then you
+[0:28:02] know, the leading hypothesis in this
+[0:28:04] case is eliminated.
+[0:28:06] I mean, which is a result still worth
+[0:28:08] having. So,
+[0:28:11] uh in this case, you know, since this is
+[0:28:13] still an aim that's proposed and we're
+[0:28:15] preparing for it needs recruitment
+[0:28:17] through electrophysiology clinics and
+[0:28:18] competent interpretation
+[0:28:20] of cardiac data, so cardiologists on
+[0:28:23] board knowing, you know, which patients
+[0:28:25] are truly an AF, which cardioversions
+[0:28:27] have restored sinus rhythm, and how to
+[0:28:30] read the electromechanical phenotype
+[0:28:32] alongside the EEG.
+[0:28:36] Okay.
+[0:28:39] Um,
+[0:28:41] something that I didn't really introduce
+[0:28:44] as of yet is my segue in science so far
+[0:28:48] into dabbling with magnetism. I think
+[0:28:51] magnetism is very important
+[0:28:53] um because
+[0:28:55] if you think about it, I mean, yes, it's
+[0:28:57] hard to measure, but the heart is the
+[0:28:59] biggest, you know, beating magnetic
+[0:29:01] field of our bodies. So
+[0:29:05] um
+[0:29:06] you know, if if if our brain is a globe
+[0:29:09] with a north and a south pole, our heart
+[0:29:12] is even a bigger globe in that regard
+[0:29:14] and I think it would you know,
+[0:29:16] contribute to the overall
+[0:29:18] human global
+[0:29:21] north and south pole magnetisms
+[0:29:24] that
+[0:29:25] still need to be
+[0:29:28] um studied.
+[0:29:31] So
+[0:29:32] in MEG,
+[0:29:34] okay,
+[0:29:35] in MEG studies of interoception, the
+[0:29:38] heart's own magnetic field contaminates
+[0:29:41] the cortical recording the experiment
+[0:29:44] exists to measure. Okay?
+[0:29:47] Um, as you know, it gets removed as
+[0:29:49] cardiac field artifact, which means the
+[0:29:51] signal of interest
+[0:29:53] in this regard, unfortunately, is thrown
+[0:29:56] away.
+[0:29:57] So
+[0:29:58] I've studied this or I've I began this
+[0:30:00] collaboration last year at Helmholtz
+[0:30:02] Institute
+[0:30:04] where I've contributed to demonstrating
+[0:30:06] human cardiac magnetocardiography using
+[0:30:09] nitrogen vacancy centers and diamond.
+[0:30:12] And
+[0:30:14] um
+[0:30:16] you know, atomic scale defects basically
+[0:30:18] that sense magnetic field optically. Um,
+[0:30:22] sensing volumes below half a cubic
+[0:30:25] milliliter shielded and unshielded and
+[0:30:28] that manuscript is currently
+[0:30:30] published.
+[0:30:32] Now,
+[0:30:33] the good thing about MEGs is they rest
+[0:30:35] on the same biophysics,
+[0:30:37] um so to say.
+[0:30:39] So the proposed aspirational prototype
+[0:30:42] stage here with collaborators, and it
+[0:30:43] would be wonderful if we can
+[0:30:45] collaborate on a project together at
+[0:30:47] some point,
+[0:30:48] is a co-registered sensor array that
+[0:30:51] records the cardiac magnetic single
+[0:30:54] signal as its source and the cortical
+[0:30:56] response in one instrument.
+[0:30:59] You know, the
+[0:31:00] contaminant becomes a simultaneously
+[0:31:03] measured
+[0:31:05] you know,
+[0:31:06] [laughter] input variable in this case,
+[0:31:08] which actually is useful.
+[0:31:10] It doesn't get thrown away.
+[0:31:15] So here's the five-year arc. I'm not
+[0:31:17] really going to spend too much time on
+[0:31:20] this, but
+[0:31:22] what you know, what bridges our two
+[0:31:24] fields which you know, I think brings me
+[0:31:27] here in today's discussion is
+[0:31:30] again,
+[0:31:31] you guys read and write bioelectric
+[0:31:33] pattern in morphospace.
+[0:31:36] The pattern a cell collective uses to
+[0:31:39] decide what anatomy to build basically,
+[0:31:41] which is beyond fascinating.
+[0:31:46] In my case, I read and write the cardiac
+[0:31:48] electromagnetic signal that brain
+[0:31:50] decodes
+[0:31:53] into perception. The signal in your case
+[0:31:56] is you know, a voltage pattern across a
+[0:31:58] collective. In mine, it's an
+[0:32:00] electromechanical pattern of a beat.
+[0:32:03] The receiver in your case is the
+[0:32:05] collective itself. In mine, it's the
+[0:32:07] brain stem and cortex by the
+[0:32:09] baroreceptors.
+[0:32:12] The redo
+[0:32:13] in your case is morphogenesis and
+[0:32:16] regeneration.
+[0:32:18] For me, it's interoceptive precision and
+[0:32:20] cognition.
+[0:32:23] The right axis in both cases,
+[0:32:27] what's beautiful is it all trickles down
+[0:32:29] to the level of the ion channel really,
+[0:32:32] which is you know,
+[0:32:35] why both of us treat the body's
+[0:32:37] electrical life as a controllable
+[0:32:39] informational channel rather than just,
+[0:32:42] you know, a background physiology. The
+[0:32:45] heart is the one case where that channel
+[0:32:47] is mechanical as well as electrical and
+[0:32:49] where its shape can be, you know, set
+[0:32:52] deliberately in this case.
+[0:32:57] All righty. Um
+[0:33:00] this brings me to the last
+[0:33:03] uh uh slide here where the proposal
+[0:33:06] ends.
+[0:33:07] Um
+[0:33:09] hopefully uh
+[0:33:11] you know, the the the the three specific
+[0:33:13] aims that I went through um currently
+[0:33:16] were were focusing on aim one and also
+[0:33:20] developing aim two as we speak.
+[0:33:22] But yes, uh a lot of fascination on this
+[0:33:25] topic. Here are my references from my
+[0:33:27] own work and from the literature
+[0:33:29] and happy to um
+[0:33:33] yeah, answer any questions, comments or
+[0:33:35] concerns if I'm not really sure if
+[0:33:37] any are afforded through this platform.
+[0:33:40] >> Sure, sure. Yeah.
+[0:33:41] Uh fantastic. First of all, thank you so
+[0:33:43] much. I'm going to thank Mark
+[0:33:45] separately. Boy, he hit the bullseye on
+[0:33:47] this one. This is fascinating stuff.
+[0:33:49] Uh really really really interesting and
+[0:33:52] and relevant. Um
+[0:33:54] I wonder if I think we have tons of
+[0:33:57] stuff to collaborate on here. This is
+[0:33:58] this is like very very rich area.
+[0:34:01] You know, I wonder if, um, there's a
+[0:34:03] complementary, uh, side to this, uh,
+[0:34:07] which is some kind of a synthetic system
+[0:34:10] where we can put together,
+[0:34:12] uh,
+[0:34:12] either either a cardiac kind of organoid
+[0:34:15] or something or or just a, you know,
+[0:34:17] mechanical pumps and so on and explanted
+[0:34:20] brain so so we can grow brains in a dish
+[0:34:23] of
+[0:34:24] frogs.
+[0:34:25] You know, my collaborator David Kaplan
+[0:34:27] does these um human brain cell, you
+[0:34:30] know, puck things that live for for for
+[0:34:32] years in some cases.
+[0:34:34] Um,
+[0:34:35] you know, there's there's a... like
+[0:34:36] like, I can imagine putting together a,
+[0:34:38] you know, a kind of... kind of a like a
+[0:34:39] synthetic bioengineer construct that
+[0:34:41] would help us,
+[0:34:43] a... uh...
+[0:34:44] uh... really, really understand. I mean,
+[0:34:47] what what you... what you propose is
+[0:34:48] extremely clear, and I think you'll
+[0:34:49] get... you'll get a lot of great
+[0:34:50] information.
+[0:34:51] I might wonder if we can if we can add a
+[0:34:53] synthetic component that would go beyond
+[0:34:56] what naturally goes on, you know? Um
+[0:34:59] like here are the here is the set of
+[0:35:01] things the heart can communicate to the
+[0:35:02] brain naturally, but here's the bigger
+[0:35:04] space of things we could build, you
+[0:35:06] know, that would that would
+[0:35:07] >> dissecting the cardiac neuro system and
+[0:35:10] putting it in a dish basically.
+[0:35:12] >> basically we can compose right I mean
+[0:35:14] there's ways we we can dissect it so so
+[0:35:16] we you know you can make some kind of a
+[0:35:18] mouse without the mouse preparation,
+[0:35:20] right, that just has the pieces you
+[0:35:21] want, but you can also go the other way
+[0:35:23] and and and put things together that are
+[0:35:25] they don't even necessarily have to be
+[0:35:27] from the same species. Like you know
+[0:35:29] this is there's a very wide range of of
+[0:35:31] things we could put together and you
+[0:35:32] could have the electromechanical optical
+[0:35:35] readouts right there as well. I'm just
+[0:35:38] trying to think of what you know um
+[0:35:40] because because a huge part of what
+[0:35:42] we're doing now is is we're making
+[0:35:44] various interfaces to try to communicate
+[0:35:47] with all kinds of strange things so so
+[0:35:49] you know organs and cells and then
+[0:35:51] that's a no brainer we definitely want
+[0:35:52] to talk to those and then even some
+[0:35:54] really some some some weirder things
+[0:35:55] than that.
+[0:35:57] Uh
+[0:35:57] but I think we can deploy some of that
+[0:35:59] to really try to understand a what are
+[0:36:02] they saying to each other, b can we
+[0:36:04] create translator interfaces to listen
+[0:36:07] in to
+[0:36:09] decode it to
+[0:36:11] you know sort of um
+[0:36:13] uh inject messages into that ultimately
+[0:36:16] inject messages
+[0:36:18] you know?
+[0:36:19] >> And yes no agree 1,000% love the idea
+[0:36:23] and I would say that transduction step
+[0:36:25] of barorecepting
+[0:36:28] you know the stretch sensing afferent
+[0:36:31] that converts the the
+[0:36:32] the the the the pulse pressure into
+[0:36:35] neural firing
+[0:36:36] that we we'd need to find a way to
+[0:36:38] integrate that um
+[0:36:41] between the
+[0:36:43] synthetic heart.
+[0:36:46] Um,
+[0:36:47] and the brain. But yes, no, sounds
+[0:36:49] fascinating.
+[0:36:51] >> I mean, one thing we do know already in
+[0:36:53] the that may be related is um we we use
+[0:36:56] vibration. We put speakers underneath
+[0:36:58] various things. And so there's all
+[0:37:01] [clears throat] sorts of amazing things
+[0:37:02] you can do with with fairly simple kinds
+[0:37:05] of vibration phenomena. So maybe that's
+[0:37:07] a that that's transduced in a similar
+[0:37:10] [clears throat] in a similar way. Maybe
+[0:37:11] we're faking the kind of system that you
+[0:37:13] found.
+[0:37:14] It it makes me think of you know like
+[0:37:16] the can have you ever tried like a blood
+[0:37:19] pressure cuff?
+[0:37:20] But instead of instead of measuring it
+[0:37:24] using it to as a as a as a and as an
+[0:37:26] effector. So so triggering the blood
+[0:37:29] pressure cuff, sending information you
+[0:37:31] know down through I don't know if doing
+[0:37:32] it on the arm is sufficient or you got
+[0:37:34] to do some kind of a you know torso
+[0:37:35] thing. I I don't know. But like you you
+[0:37:37] know using that to to inject
+[0:37:41] signals into the system.
+[0:37:42] >> Mhm.
+[0:37:43] >> I wonder if that I wonder if that would
+[0:37:45] work. I wonder if there's a
+[0:37:46] complementary you know they they sell
+[0:37:47] these with you know 30 40 bucks to for
+[0:37:50] for these home blood pressure monitors.
+[0:37:52] I wonder if there's a
+[0:37:53] >> I'm I'm not aware. My my my reading of
+[0:37:56] the literature
+[0:37:57] um I have ran into a few excerpts here
+[0:38:01] or there on TMS and heart rate
+[0:38:05] variability.
+[0:38:06] And that you know that makes perfect
+[0:38:09] sense with the blood pressure cuff as
+[0:38:12] the delivery
+[0:38:13] signal in that regard where it could
+[0:38:15] potentially you know
+[0:38:17] modify the afferent signal to induce
+[0:38:23] a fluctuation in the interoception
+[0:38:26] which is very
+[0:38:30] you know an alliance with what you would
+[0:38:32] see in that regard with the TMS study.
+[0:38:36] >> Yeah.
+[0:38:37] So I think so I think that could be
+[0:38:38] interesting that kind of [clears throat]
+[0:38:39] that as an effector. There's another
+[0:38:41] thing which may be interesting which is
+[0:38:45] there is a whole new well new, probably
+[0:38:48] you know, somewhere between 15 years now
+[0:38:50] and and but but certainly heating up
+[0:38:53] now. Um, field of information theory
+[0:38:55] that has to do with causal information.
+[0:38:58] So this is like you know, Tononi's phi
+[0:39:00] and and all the related sort of this you
+[0:39:02] know, probably two dozen metrics like
+[0:39:04] that by now. But it might be interesting
+[0:39:06] to look at um to use those kind of
+[0:39:09] metrics on the signals that you're
+[0:39:10] already getting
+[0:39:11] >> Mhm.
+[0:39:12] >> because because
+[0:39:13] some of those metrics are good
+[0:39:16] indicators of different levels of
+[0:39:19] causation, meaning hierarchies of
+[0:39:21] control
+[0:39:22] um
+[0:39:24] boundaries of
+[0:39:26] this the selfhood of various systems and
+[0:39:28] so on. Like there's there's all kinds of
+[0:39:30] math that can be applied now to these
+[0:39:31] these these sorts of signals.
+[0:39:33] So I think that might be interesting. We
+[0:39:34] can we can do that. We have we have all
+[0:39:36] of that running if you if you
+[0:39:37] >> let let's talk more. I mean, these are
+[0:39:39] great ideas that we would have to you
+[0:39:42] know, I would have to catch up and and
+[0:39:45] understand how to integrate all you know
+[0:39:47] in them all in in all the systems, but
+[0:39:50] sounds fascinating and really looking
+[0:39:52] forward to
+[0:39:54] um follow up calls or meetings.
+[0:39:57] >> Yeah.
+[0:39:58] Um,
+[0:39:59] one other question I guess
+[0:40:02] so brain for sure. What about what about
+[0:40:04] other organs? Do we know has anything
+[0:40:07] been done about you know I mean liver,
+[0:40:10] kidneys?
+[0:40:11] Are they are they interpreting this
+[0:40:13] stuff too?
+[0:40:18] >> Not in the cognitive [snorts]
+[0:40:22] um dimension of I would say the brain
+[0:40:26] and the heart. Like
+[0:40:28] ever
+[0:40:32] ever since
+[0:40:34] digging deeper into the cardiac magnetic
+[0:40:38] field, I am ever more convinced that the
+[0:40:41] heart is I don't want to say a brain of
+[0:40:43] its own, but it it it it it is it is is
+[0:40:48] wiring of some kind.
+[0:40:50] I would assume that every organ
+[0:40:54] um and you might beautifully have
+[0:40:56] proposed this through your your
+[0:40:58] suggestion is its own brain given the
+[0:41:01] afferent efferent neural um
+[0:41:05] um
+[0:41:07] bed that
+[0:41:09] sandwiches it and is around it. However,
+[0:41:14] they are electrically inert.
+[0:41:17] So therefore,
+[0:41:19] sorry, go ahead.
+[0:41:20] >> Well, go ahead. You finish and then
+[0:41:21] we'll
+[0:41:22] >> Yeah. So therefore, I would say that
+[0:41:25] their effect in terms of
+[0:41:28] um dictating how a person's cognitive
+[0:41:33] state is at the time at real time,
+[0:41:38] I would say is less than that of the
+[0:41:41] heart and the brain synergy. I would say
+[0:41:43] the heart and brain synergy
+[0:41:46] and not to be biased and say more of the
+[0:41:48] heart because the heart's magnetic field
+[0:41:52] um I would say contributes immensely to
+[0:41:57] um potentially how the
+[0:42:00] electrical remodeling of the brain uh
+[0:42:04] you know over time. Obviously, this has
+[0:42:06] not been
+[0:42:07] you know measured in a study, but I I
+[0:42:10] you know
+[0:42:12] reading more about interception and um
+[0:42:15] cognition, it seems like
+[0:42:18] the heart has
+[0:42:20] a bigger dictation on the overall
+[0:42:23] emotional psychological state of the
+[0:42:26] brain and hence cognition.
+[0:42:32] >> So
+[0:42:33] yeah, so a couple of things. Um, first
+[0:42:35] of all, just on that last thing, it
+[0:42:36] would be really easy to set up in a dish
+[0:42:40] a a brain that we can record from, a
+[0:42:42] heart nearby that we can pace with a
+[0:42:46] optical, you know, an optogenetic kind
+[0:42:48] of setup,
+[0:42:49] pace the heart and see what the brain
+[0:42:51] knows about the heart in its vicinity,
+[0:42:53] somewhere at a distance, you know, close
+[0:42:55] to far. Right? That that, you know, we
+[0:42:57] could we could set up a set up a thing
+[0:42:58] like that for sure and and check that
+[0:43:00] check directly, you know, the magnetic
+[0:43:02] aspects of it.
+[0:43:03] The the other issue so so I so I want to
+[0:43:05] take this into the weirder direction
+[0:43:08] where where we normally work. So
+[0:43:10] cognition, yes, but not of the patient.
+[0:43:13] In other words,
+[0:43:15] not the language user with the brain
+[0:43:18] that is sort of the human cognitive
+[0:43:21] system. We look at memory, decision
+[0:43:23] making,
+[0:43:24] priors, preferences, and all that in all
+[0:43:27] of the body organs. Not neural, doesn't
+[0:43:29] need to be neural.
+[0:43:30] Now it could it could and and and these
+[0:43:32] things are not electrically inert. We
+[0:43:34] have all kinds of data now on electrical
+[0:43:36] activity in in various other organs.
+[0:43:38] It's entirely possible that they're too
+[0:43:40] slow and that the coupling between the
+[0:43:42] heart and those things is such that
+[0:43:44] they're just too slow to to read what
+[0:43:45] the heart is doing. That that's entirely
+[0:43:47] possible because the bio electrics of
+[0:43:49] the rest of the body tends to be slower
+[0:43:50] than the heart and the nervous system.
+[0:43:52] So it's possible that that
+[0:43:54] the heart and the brain are sort of
+[0:43:56] operating at a higher frame rate than
+[0:43:58] everybody else and they have their own,
+[0:44:00] you know, high bandwidth channel that
+[0:44:01] they're talking on and nobody else can
+[0:44:02] keep up with it. That's that's possible.
+[0:44:04] However,
+[0:44:05] however, I wouldn't bet on it. I I I
+[0:44:07] have a feeling that
+[0:44:09] the other the other organs A we we we
+[0:44:12] know there are all kinds of cognitive
+[0:44:14] like processes going on in these other
+[0:44:16] organs
+[0:44:17] and B I I suspect that they would be
+[0:44:20] they would be able to to to at least to
+[0:44:22] some extent keep up with with
+[0:44:24] information from the heart.
+[0:44:25] So I think that's pretty that's that's
+[0:44:27] quite interesting.
+[0:44:29] I'm going to think about that some more
+[0:44:31] and I'll send you I'll send you some
+[0:44:32] stuff that you can take a look at. I
+[0:44:34] think, you know, basically basically
+[0:44:36] part of my stick for years has been that
+[0:44:39] the the body is an or any any
+[0:44:42] a biological body is a massive ecosystem
+[0:44:44] of cognitive agents that operate in
+[0:44:46] different spaces. So they navigate
+[0:44:48] transcriptional space, physiological
+[0:44:50] state space, metabolic spaces, um in
+[0:44:52] addition to the behavioral and
+[0:44:54] linguistic spaces that the human, you
+[0:44:57] know, the human navigates in in his in
+[0:44:59] their cognition, right? So, there's
+[0:45:01] there's tons of that stuff going around
+[0:45:03] and
+[0:45:04] you can
+[0:45:05] In fact, we have a tool. We have a we
+[0:45:07] have a website with a tool on it where
+[0:45:08] you you copy paste um
+[0:45:11] an abstract from a neuroscience paper.
+[0:45:13] And what it does is it goes in says
+[0:45:15] every time it sees neuron, it replaces
+[0:45:16] that with cell. Every time it sees
+[0:45:18] millisecond, it says minutes or hours.
+[0:45:20] And then it just does a
+[0:45:22] you know, a quick word replace and you
+[0:45:23] got yourself a developmental biology
+[0:45:24] paper. If you're if you know, if you if
+[0:45:26] you
+[0:45:27] if you sort of pivot the time scale and
+[0:45:30] the space you're working in,
+[0:45:32] neuroscience applies to
+[0:45:34] basically the entire body as far as we
+[0:45:36] can tell. So, there's plenty of that
+[0:45:37] going on. Whether it can whether it's
+[0:45:39] fast enough to keep up with that with
+[0:45:41] the hard bandwidth, that that we don't
+[0:45:43] know. So, I think that would also that
+[0:45:45] would also be interesting. I mean, we
+[0:45:46] could literally set up side by side. We
+[0:45:48] could have a heart and then a bunch of
+[0:45:50] organs set up next to it. And we could
+[0:45:52] see what does the brain think of what
+[0:45:54] the heart is doing? What does the liver
+[0:45:56] spheroids
+[0:45:57] We could have a We could have tumor
+[0:45:59] spheroids nearby. That's a whole other
+[0:46:01] thing, right?
+[0:46:02] Um what are the what are the various uh
+[0:46:05] you know, so so so we work on on cancer
+[0:46:07] as a kind of dissociative identity
+[0:46:08] disorder of the somatic intelligence.
+[0:46:11] And they go off and they form these
+[0:46:13] little
+[0:46:14] little islands of selfhood. And and what
+[0:46:16] do they think about what the heart's
+[0:46:17] doing? You know,
+[0:46:18] they might be they might be hijacking
+[0:46:20] it. They might be Well, they might be
+[0:46:21] ignoring it. And we we don't know.
+[0:46:23] So,
+[0:46:24] >> Just based on what you're you're you're
+[0:46:26] explaining, now I'm just interested in
+[0:46:29] like
+[0:46:30] that model in disease.
+[0:46:32] You know, and cancer and you know, all
+[0:46:35] these different
+[0:46:39] states that the body goes through.
+[0:46:42] And so this is
+[0:46:43] >> Yeah.

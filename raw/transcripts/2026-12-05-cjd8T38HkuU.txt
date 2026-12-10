@@ -1,0 +1,810 @@
+[0:00:00] Today, I am going to talk about
+[0:00:02] movement ecology of xenobots, which
+[0:00:04] Halle just introduced to you,
+[0:00:07] and talk about tools for
+[0:00:10] uncovering physiology and ecology of
+[0:00:12] these
+[0:00:13] novel entities and try to how we are
+[0:00:16] going about trying to understand where
+[0:00:17] their properties
+[0:00:19] are coming from.
+[0:00:21] So, just to give you a little
+[0:00:22] background,
+[0:00:23] generally when we think about form and
+[0:00:26] function, this is how we generally
+[0:00:29] think: in terms of, like,
+[0:00:31] ecological
+[0:00:32] or environmental factors that
+[0:00:35] select certain forms that had certain
+[0:00:37] functions, and then, over a long
+[0:00:40] evolutionary period of time, that
+[0:00:41] becomes the evolutionary history of that
+[0:00:43] form or that function.
+[0:00:46] But
+[0:00:47] in our case, what we are trying to ask
+[0:00:49] is what happens to forms that are not on
+[0:00:51] this evolutionary trajectory. And what I
+[0:00:53] mean by that is that when we make these
+[0:00:57] synthetic morphologies, they are not
+[0:00:59] evolutionary selected in terms of their
+[0:01:01] morphology, right? So where do their
+[0:01:04] functions come from
+[0:01:07] if not by evolutionary selection?
+[0:01:10] So when you look at synthetic
+[0:01:12] morphologies,
+[0:01:15] we are we are very familiar with the
+[0:01:16] with the three-dimensional space in
+[0:01:19] which we move,
+[0:01:21] but you can also take a
+[0:01:23] multi-dimensional approach to morphology
+[0:01:26] and create this morphospace. And as
+[0:01:30] Halle also showed,
+[0:01:32] if you if you put
+[0:01:33] a bunch of
+[0:01:35] currently existing forms in this
+[0:01:37] morphospace, they actually occupy a very
+[0:01:39] small portion of this morphospace.
+[0:01:41] Majority of this morphospace remains
+[0:01:44] largely unexplored. And this is
+[0:01:47] in hindsight, it kind of makes sense
+[0:01:49] because
+[0:01:51] these morphologies are occupying small
+[0:01:53] niches and areas that are governed by
+[0:01:55] whatever the evolutionary history was,
+[0:01:57] right?
+[0:01:58] But what is happening now is that with
+[0:02:01] more and more research we are starting
+[0:02:03] to explore this unexplored morphospace.
+[0:02:06] So here it is just an example. Are you
+[0:02:09] guys able to see my cursor?
+[0:02:11] Okay, great.
+[0:02:12] So
+[0:02:13] so the the first three here are the only
+[0:02:17] naturally derived morphologies.
+[0:02:19] Everything else is synthetically derived
+[0:02:21] morphologies in the lab. So you can you
+[0:02:24] can start to see that how how
+[0:02:28] and and this is not just from our lab,
+[0:02:29] this is from multiple other labs. So so
+[0:02:32] you can see how this
+[0:02:34] morphospace is beginning to be explored.
+[0:02:38] And and
+[0:02:40] as we go on, what we are going to see
+[0:02:42] more and more is a combination of these
+[0:02:47] new morphologies that are a combination
+[0:02:49] of evolved life forms, engineered
+[0:02:51] machines, artificial intelligences, and
+[0:02:53] ingressing patterns all the way from
+[0:02:55] cellular levels to ecosystem levels. So
+[0:02:58] the new questions that we have in front
+[0:03:00] of us that we are trying to answer are
+[0:03:03] can we discover some of the very
+[0:03:05] fundamental principles of form function
+[0:03:07] relationships? What are the behaviors of
+[0:03:09] these novel morphologies which don't
+[0:03:12] have
+[0:03:14] an evolutionary selection history?
+[0:03:16] Explore these new form function
+[0:03:18] relationships and develop some
+[0:03:19] biorobotic platforms that can be used
+[0:03:21] for practical applications in
+[0:03:23] engineering and biomedicine.
+[0:03:25] So today I'm going to talk about
+[0:03:27] xenobots which Halle just introduced. So
+[0:03:31] xenobots is like a large platform of
+[0:03:34] autonomously motile entities that are
+[0:03:36] formed from
+[0:03:37] Xenopus or frog cells. And they can come
+[0:03:39] in all different kinds of shapes, forms,
+[0:03:41] mixture of tissues, and so on. But for
+[0:03:43] today's talk, I'm going to focus on the
+[0:03:46] most basal one which has no engineering,
+[0:03:48] no sculpting, no carving, no scaffolds,
+[0:03:52] no mixture of tissues. And there is a
+[0:03:53] reason for this because we are trying to
+[0:03:55] understand the fundamental pairing
+[0:03:57] between form and function. So we want to
+[0:03:59] keep the cells as quote unquote pure as
+[0:04:02] possible, right?
+[0:04:04] And the way that these are formed is as
+[0:04:07] Holly described, we take
+[0:04:09] a Xenopus embryo at a particular stage.
+[0:04:12] So this is a cross section of an embryo.
+[0:04:13] We take this top cap
+[0:04:15] of this cells, which is part of an
+[0:04:18] ectoderm which eventually will become
+[0:04:20] the skin of the tadpole or the frog, and
+[0:04:23] we put it in a high salt solution and.
+[0:04:25] Over a period of days, it becomes an
+[0:04:27] autonomously moving atypical entity, and
+[0:04:30] they move kind of like this which is
+[0:04:32] also what Holly showed
+[0:04:34] and they are covered with
+[0:04:36] multiciliated cells that have the cilia
+[0:04:38] with which they move.
+[0:04:40] So the motion is at least in case of
+[0:04:42] basal xenobots is is
+[0:04:45] based upon the presence of cilia and
+[0:04:47] their distribution along the surface and
+[0:04:49] all of this work was Doug Blackiston's
+[0:04:51] work was part of the lab
+[0:04:54] and and the last thing is
+[0:04:56] this is sort of the life or longevity of
+[0:04:59] the
+[0:05:00] xenobot. So generally from day zero to
+[0:05:03] day four or five they are undergoing
+[0:05:05] differentiation where they don't move
+[0:05:07] and then for three to four days from day
+[0:05:10] five to day eight they are quote-unquote
+[0:05:12] fully mature and moving and then after
+[0:05:15] day eight they disintegrate and fall
+[0:05:16] apart.
+[0:05:18] So so
+[0:05:20] the first question that we were trying
+[0:05:21] to answer is what
+[0:05:23] happens to the transcriptome or genome
+[0:05:25] of these xenobots. So conventionally
+[0:05:28] this is how
+[0:05:30] we look at evolutionary connection
+[0:05:31] between evolutionary history, genetic
+[0:05:33] expression and morphology and we plot
+[0:05:35] these and connect connect these
+[0:05:36] morphologies. But
+[0:05:40] when we take these new morphologies
+[0:05:43] that have no evolutionary selection
+[0:05:44] history, how does their transcriptome
+[0:05:46] change or does it change at all? There
+[0:05:48] is no is there a connection between
+[0:05:50] transcriptome and these new morphologies
+[0:05:52] or there is no none?
+[0:05:54] So in order to address that we looked at
+[0:05:57] the
+[0:05:58] transcriptome of xenobots and compared
+[0:06:00] it to the transcriptome of the skin
+[0:06:02] cells of the tadpole. So basically the
+[0:06:04] cells that make the xenobots if they
+[0:06:06] were not removed from the embryo and
+[0:06:08] remained part of the embryo, what would
+[0:06:10] their transcriptome be? And compare that
+[0:06:12] to the xenobot transcriptome.
+[0:06:14] And the analysis of this was done by
+[0:06:17] Patrick Erikson, Megan and Leo.
+[0:06:20] So first and foremost, there is a
+[0:06:22] massive change in the gene expression.
+[0:06:24] So all the so each individual dot in
+[0:06:27] this volcano plot is a gene and all the
+[0:06:29] red ones are the changed genes. The one
+[0:06:31] on the left are
+[0:06:33] significantly down regulated. One on the
+[0:06:34] right are significantly up regulated.
+[0:06:37] One of the things that we did find here
+[0:06:40] is that it seems that the xenobots are
+[0:06:42] searching their genome to try to up
+[0:06:44] regulate all different kinds of modules.
+[0:06:47] Even there was quite a bit of difference
+[0:06:49] between different batches. So they seem
+[0:06:51] to be doing quote unquote a random
+[0:06:53] search if you will.
+[0:06:54] But what was really interesting is that
+[0:06:56] when Leo did his
+[0:06:58] phylostratigraphic analysis, so
+[0:07:00] basically taking
+[0:07:02] the genes and that were up regulated. So
+[0:07:04] we found about
+[0:07:06] 550 genes that were uniquely up
+[0:07:08] regulated in xenobots. And he plotted he
+[0:07:11] did this phylostratigraphic analysis and
+[0:07:13] he found that majority of these up
+[0:07:16] regulated genes were up regulation of
+[0:07:19] very old evolutionarily old modules. So
+[0:07:22] it seems that
+[0:07:24] what the xenobots are doing is that they
+[0:07:26] are up regulating these old
+[0:07:29] evolutionary programs in order to adapt
+[0:07:32] to their new environment and new
+[0:07:33] embodiment.
+[0:07:35] So we wanted to dig a little deeper. I
+[0:07:38] probably won't go too much into detail
+[0:07:40] with all the cool things that we found,
+[0:07:41] but I want to focus on one particular
+[0:07:43] thing which was really surprising to us.
+[0:07:46] So we found a cluster of about 45 to 50
+[0:07:49] genes that were part of a
+[0:07:53] cluster for sensory perception of sound
+[0:07:56] and mechanical stimuli. And when we saw
+[0:07:58] this, we were like, what the heck does
+[0:07:59] this even mean? They don't have any
+[0:08:00] neurons, they don't have any perceptive
+[0:08:03] sensors. So what does
+[0:08:05] sensory perception of sound and
+[0:08:06] mechanical stimuli mean? And doing some
+[0:08:08] literature search, we found that
+[0:08:10] actually there is some precedence for us
+[0:08:12] because if you look at coral larvae,
+[0:08:15] coral larvae are kind of similar to what
+[0:08:17] xenobots are. They are a mass of cells
+[0:08:19] with cilia on the top and that's how
+[0:08:20] they move around in the ocean. And there
+[0:08:23] have been recent reports in the past 10
+[0:08:25] years or so where folks have shown that
+[0:08:28] these coral larvae don't passively just
+[0:08:30] move. They actually actively move in
+[0:08:32] relation to the soundscape of the coral
+[0:08:34] reef. So they preferentially move
+[0:08:35] towards a healthy coral reef
+[0:08:38] based upon the sound that they hear and
+[0:08:40] [clears throat]
+[0:08:40] also a healthy mother coral reef based
+[0:08:42] upon the sounds that they hear. So this
+[0:08:44] was really cool. So we followed up with
+[0:08:46] some actual experiments to see if
+[0:08:49] xenobots will actually show
+[0:08:53] changes in motion behavior in respect to
+[0:08:55] sound. So Ferrande helped me set up this
+[0:08:59] make make this setup which was very
+[0:09:01] simple.
+[0:09:02] We just took a speaker, put the xenobots
+[0:09:05] on top of the speaker, had a camera
+[0:09:06] watching it, and then we applied a bunch
+[0:09:09] of different frequencies.
+[0:09:11] And we did a sweep and it looks like
+[0:09:14] they generally are able to respond in
+[0:09:16] terms of their change in motion behavior
+[0:09:18] between about 50 Hz to 400 Hz. We picked
+[0:09:21] 300 because that seemed to be the
+[0:09:24] spot where they were giving the most
+[0:09:28] most
+[0:09:30] robust response. And in this in this
+[0:09:33] in this picture or in this video, you're
+[0:09:35] going to see this xenobot right here.
+[0:09:37] I know it's a little hard to see, so I'm
+[0:09:39] also going to show you the track of it
+[0:09:42] right besides it. And you will see what
+[0:09:44] happens
+[0:09:45] when
+[0:09:47] when we apply the acoustic vibration. So
+[0:09:49] this is its normal behavior. It goes
+[0:09:51] along this spinning motion, but as soon
+[0:09:53] as we apply the 300 Hz vibrational
+[0:09:56] stimuli, its motion
+[0:09:58] dramatically changes. And what you'll
+[0:10:00] also see that when we shut it off, it
+[0:10:02] kind of goes back
+[0:10:04] to its somewhat normal pre-stimulus
+[0:10:07] motion.
+[0:10:10] So this is not a so just to show that
+[0:10:13] this is this is
+[0:10:15] very specific to the xenobots and not
+[0:10:17] just a common property. We did a bunch
+[0:10:18] of controls. So, the xenobots that don't
+[0:10:21] move if you apply these vibration same
+[0:10:24] same parameters they there is no effect.
+[0:10:26] Also, tadpoles age matched tadpoles if
+[0:10:29] you apply these vibration there is no
+[0:10:30] effect. And then what what we saw is
+[0:10:32] that there are differences in
+[0:10:35] the actual peak velocities of these
+[0:10:36] xenobots during during this
+[0:10:40] stimulus period.
+[0:10:41] Which was very cool. So so just to
+[0:10:43] quickly summarize what I've shown you so
+[0:10:45] far
+[0:10:46] is that xenobots can become a really
+[0:10:48] nice platform for studying these
+[0:10:50] fundamental principles of form function
+[0:10:51] relationships.
+[0:10:53] These
+[0:10:55] novel novel morphologies seem to be
+[0:10:57] exploring their
+[0:11:00] transcriptomic space or genome
+[0:11:02] like genomic repertoire as a
+[0:11:04] kind of like a resource book to try and
+[0:11:05] figure out which programs might best
+[0:11:08] help them adopt to their new
+[0:11:10] morphologies the new environment.
+[0:11:13] And and and that once we release these
+[0:11:15] group of cells from the constraints of
+[0:11:18] being part of a bigger
+[0:11:20] organism
+[0:11:22] they show some very interesting
+[0:11:24] properties both in terms of morphology
+[0:11:25] and in terms of behavior. So so that was
+[0:11:29] really cool to see. But the next
+[0:11:31] question that we had was
+[0:11:33] does the xenobot motion
+[0:11:36] response extend to something beyond the
+[0:11:39] acoustic stimuli?
+[0:11:40] So, we tested a bunch of different
+[0:11:42] chemical stimuli and we narrowed it down
+[0:11:45] to two which were of really interest to
+[0:11:49] us.
+[0:11:50] So, the two responses that we looked at
+[0:11:52] first was embryo extract literally just
+[0:11:54] grinding up an embryo and exposing it to
+[0:11:57] them. This is part of a danger response
+[0:12:00] or a fear response in most species where
+[0:12:03] if a con specific is getting injured or
+[0:12:05] eaten or predated upon they release you
+[0:12:08] know their guts if you will
+[0:12:10] and that alerts or alarms uh
+[0:12:12] else around them. And also a part of
+[0:12:15] this release is release of ATP.
+[0:12:18] And so we wanted to look at that. So we
+[0:12:20] use a very simple setup which is
+[0:12:22] basically a dish with a little channel
+[0:12:24] in here. So the xenobot sits in the
+[0:12:27] middle of the channel and it doesn't
+[0:12:29] have enough power or energy to come out
+[0:12:31] of this channel. So it kind of motion is
+[0:12:32] somewhat limit restricted but not
+[0:12:34] completely restricted.
+[0:12:36] And there is no
+[0:12:38] there is no flow or anything in this
+[0:12:40] dish. It's basically everything is
+[0:12:42] static. We add the stimulus far away
+[0:12:44] about three to four centimeters away
+[0:12:46] from the xenobot. So it just diffuses
+[0:12:48] towards it and then we look at the
+[0:12:50] response of what happens. So what you're
+[0:12:52] going to see in this first video is I'm
+[0:12:54] going to add food coloring which is an
+[0:12:56] inert stimulus on the bottom and this is
+[0:12:58] just the quantification. We don't really
+[0:13:00] see much of a change in their motion
+[0:13:02] behavior in response to
+[0:13:04] food coloring. But as soon as we add
+[0:13:07] embryo extract, we see a major increase
+[0:13:10] in their motion pattern.
+[0:13:12] And
+[0:13:14] surprisingly what we found is that when
+[0:13:16] we do this with ATP, as soon as we add
+[0:13:18] ATP, we see almost a near complete
+[0:13:21] inhibition of motion or a dramatic
+[0:13:23] slowdown of their motion. And you might
+[0:13:26] think that this xenobot is just stuck on
+[0:13:28] something but no you will see me
+[0:13:30] manually shake the dish and it it it
+[0:13:32] moves. So so it's it's not like it is
+[0:13:35] stuck on something it's just has stopped
+[0:13:37] moving because whatever the ciliary flow
+[0:13:40] might be it has maybe stopped. So so
+[0:13:44] just to
+[0:13:47] give the main point is that xenobots
+[0:13:49] move faster in response to embryo
+[0:13:51] extract stimulus and are inhibited or
+[0:13:53] moved slower in response to ATP.
+[0:13:56] Now the the the the immediate thought
+[0:13:59] was oh it could be just a simple direct
+[0:14:01] response where the stimuli are directly
+[0:14:04] acting on the cilia and one is
+[0:14:05] inhibiting the cilia and other is
+[0:14:07] speeding up the cilia motion and maybe
+[0:14:08] that's why we see this see these motion
+[0:14:11] differences and that would explain all
+[0:14:13] of that. So we looked at actually
+[0:14:18] cilia motion pattern. So, what you're
+[0:14:19] seeing here is individual cells on
+[0:14:22] Xenobots, and we looked at multiple
+[0:14:24] cells on the same Xenobot and multiple
+[0:14:26] Xenobots. And this is with extract,
+[0:14:28] without extract. This is without
+[0:14:31] sorry, this is without extract, with
+[0:14:32] extract. This is without ATP and with
+[0:14:35] ATP, the same Xenobot. And what we found
+[0:14:37] is that basically there is no change in
+[0:14:40] cilia motion, which was really
+[0:14:42] surprising.
+[0:14:43] So, Patrick Macmillan helped me take
+[0:14:45] these images, but basically what this
+[0:14:47] means is that especially in terms of the
+[0:14:50] ATP signal, even though they have
+[0:14:52] stopped moving, the cilia are still
+[0:14:55] beating. So,
+[0:14:56] so what's happening? How is their how is
+[0:14:58] their motion being stopped even though
+[0:15:01] the cilia are still beating? So,
+[0:15:03] we then looked at actually the fluid
+[0:15:05] flow motions around the Xenobot. So,
+[0:15:07] this was done
+[0:15:09] using a
+[0:15:11] software pipeline called Flow Tracer.
+[0:15:13] So, this was work by Eugene who was an
+[0:15:15] undergrad working with me over
+[0:15:18] over over that semester. So, first thing
+[0:15:21] is
+[0:15:22] we basically spread some
+[0:15:24] very fine particles in the in the media
+[0:15:27] in which the Xenobots are moving, and
+[0:15:29] that allows us to track how the fluid is
+[0:15:32] moving around there.
+[0:15:33] And so in this case, you're seeing that
+[0:15:36] this is the exact same Xenobot before we
+[0:15:39] add the extract stimulus and after we
+[0:15:40] add the extract stimulus. And you can
+[0:15:42] appreciate that that the flow pattern is
+[0:15:45] quite different between the two
+[0:15:47] situations, even though the Xenobot is
+[0:15:49] the same. And we can quantify it using
+[0:15:52] certain analysis method called PIV
+[0:15:55] and actually see how the flow pattern is
+[0:15:58] changing. And long story short, what we
+[0:16:01] find is that actually there is a
+[0:16:02] dramatic increase in the number of
+[0:16:05] thrusts. And by thrusts, I mean regions
+[0:16:07] where there is a major fluid flow that
+[0:16:09] is propelling the Xenobot in some way.
+[0:16:11] So, what we see is that there is a major
+[0:16:14] increase in the thrust
+[0:16:15] number or intensity which result and
+[0:16:18] also the orientation around the xenobot
+[0:16:20] which results in the change in both the
+[0:16:23] speed of motion and the direction of
+[0:16:24] motion of the xenobots when they are
+[0:16:26] exposed to extract.
+[0:16:28] In case of ATP
+[0:16:30] what we see you can again appreciate the
+[0:16:33] difference in the flow patterns around.
+[0:16:35] So here you see it has a black hole
+[0:16:37] because the bot is not moving at all.
+[0:16:40] But you can see that there are still
+[0:16:41] motion patterns happening. The fluid is
+[0:16:43] moving but when we actually quantify the
+[0:16:47] the thrusts what we see is that when we
+[0:16:49] add ATP the thrusts are basically
+[0:16:52] dissipated.
+[0:16:54] And so so so what we get in case of ATP
+[0:16:58] is that there is a major decrease or
+[0:17:00] almost complete evolution of the thrusts
+[0:17:03] and or their intensities and what both
+[0:17:06] of these suggest is that it is not
+[0:17:08] necessarily a change in the beating of
+[0:17:11] the cilia but change in the coordination
+[0:17:14] of cilia beating across the surface of
+[0:17:16] the xenobot.
+[0:17:17] So so so it is it is not an individual
+[0:17:19] cell response. It is a integrated
+[0:17:21] response across the entire
+[0:17:25] xenobot in response to these to stimuli.
+[0:17:28] So so yeah so so what we what we think
+[0:17:31] is that these chemical stimuli are
+[0:17:32] changing the coordination of cilia
+[0:17:35] around the xenobot and in turn changing
+[0:17:37] the fluid flow patterns and the
+[0:17:38] trajectory of the xenobots.
+[0:17:40] So the question then becomes what could
+[0:17:41] be the mechanisms that are mediating
+[0:17:44] these responses to chemical stimuli and
+[0:17:46] is there a long-term effect or a memory
+[0:17:49] of this acute chemical stimuli? And here
+[0:17:52] I use the word memory in a very
+[0:17:54] substrate agnostic manner as in
+[0:17:57] any long-term change that is induced in
+[0:17:59] the system's baseline behavior in
+[0:18:01] response to a stimuli.
+[0:18:03] So
+[0:18:05] first what we did was we looked at the
+[0:18:07] transcriptome of these xenobots
+[0:18:09] and the analysis here was done by Megan.
+[0:18:12] So for brevity of time I am only going
+[0:18:15] to show you two instead of all the
+[0:18:18] results. So I'm going to show
+[0:18:20] comparison between
+[0:18:22] the transcriptome of xenobot before they
+[0:18:24] were extract exposed to the stimuli and
+[0:18:27] then four hours after the stimuli wash
+[0:18:30] was washed away, right? So, similar
+[0:18:32] exposure was only for 15 minutes and
+[0:18:34] then we washed the stimuli away and then
+[0:18:36] we looked at the exposure and looked at
+[0:18:38] exposure four hours after.
+[0:18:40] So, in case of extract what we find is
+[0:18:43] that there is a very subtle change in
+[0:18:45] the transcriptome. There were 31
+[0:18:47] transcripts that were changed in total.
+[0:18:49] 20 were down regulated, 11 were up
+[0:18:51] regulated.
+[0:18:52] Interestingly, the up regulated ones
+[0:18:54] were
+[0:18:57] were were related to glucose production
+[0:18:59] and cell migration and the down
+[0:19:01] regulated ones were
+[0:19:04] related to cell shape change and
+[0:19:06] morphology change
+[0:19:08] and so on. And it is very tempting to
+[0:19:09] think that oh, maybe they need more
+[0:19:11] glucose in order to move fast or
+[0:19:13] something like that, but that still
+[0:19:15] remains to be validated because we don't
+[0:19:16] have any experimental evidence. This is
+[0:19:18] just looking at the transcriptome right
+[0:19:19] now.
+[0:19:22] What was also super interesting was in
+[0:19:23] terms of ATP.
+[0:19:25] It was even subtle, but it was distinct
+[0:19:28] from that of the extract. So, there were
+[0:19:30] only three transcripts that were up
+[0:19:32] regulated
+[0:19:33] at four hours after the stimulus and
+[0:19:36] these included orphan receptors that are
+[0:19:38] very important in long-term memory
+[0:19:40] formation
+[0:19:41] and metabolism. So, really cool, very
+[0:19:43] interesting result that we found. So,
+[0:19:48] what this shows is that there is a very
+[0:19:50] distinct, subtle yet distinct long-term
+[0:19:52] transcriptomic changes that are
+[0:19:55] occurring in response to these two
+[0:19:56] different stimuli.
+[0:19:59] So,
+[0:20:00] we wanted to see okay, what what what
+[0:20:04] what could happen even longer term and
+[0:20:06] in a different space, which is a
+[0:20:08] physiological space. So, can there be
+[0:20:10] even longer term memory in physiological
+[0:20:12] space? So, a good candidate for looking
+[0:20:15] at physiological space was calcium
+[0:20:17] dynamics because
+[0:20:19] we know that it regulates ciliary
+[0:20:21] function. It is a node of a bowtie
+[0:20:24] network and also if you look at
+[0:20:26] neuroscience literature, calcium signals
+[0:20:28] and calcium dynamics are used as
+[0:20:30] correlates of lasting memory. So that
+[0:20:32] made it a good candidate to look at.
+[0:20:35] So
+[0:20:36] I here here is a here is a
+[0:20:39] experimental paradigm. We looked at
+[0:20:42] calcium dynamics, baseline calcium
+[0:20:43] dynamics of xenobots before stimulus,
+[0:20:46] during the stimulus, which was only 15
+[0:20:47] minutes, and then the stimulus was
+[0:20:49] washed away. Then we looked at calcium
+[0:20:51] dynamics 3 hours after the stimulus and
+[0:20:54] 24 hours after the stimulus.
+[0:20:56] And
+[0:20:57] these
+[0:20:58] calcium dynamics analysis were done by
+[0:21:00] James Traer, who is a collaborator at
+[0:21:02] University of Iowa.
+[0:21:03] So here is just one example of what we
+[0:21:06] see in terms of calcium dynamics. So
+[0:21:08] this is the exact same xenobots under
+[0:21:10] four different conditions before, during
+[0:21:12] and 3 hours later and 24 hours later.
+[0:21:15] So the first thing that we can look at
+[0:21:17] is fluctuation or signal
+[0:21:20] signal variance.
+[0:21:21] And as you can see even from the images,
+[0:21:24] there is a massive signal variance
+[0:21:27] during stimulus.
+[0:21:28] And that persists to about 3 hours, but
+[0:21:31] by 24 hours it has died died down quite
+[0:21:33] a bit, but there is still
+[0:21:35] quite a bit variance there.
+[0:21:38] And and this is largely because one of
+[0:21:41] the things that I don't have enough time
+[0:21:43] to go into is that different xenobots
+[0:21:46] have very different baseline calcium
+[0:21:48] signals. So that sort of comes into
+[0:21:50] factor. And so in order to deal with
+[0:21:53] that, what we did was we decided to look
+[0:21:55] at
+[0:21:57] a state space. So here I know this is a
+[0:22:00] this is a very
+[0:22:03] sort of complicated graph, but
+[0:22:05] on the x-axis you are seeing the same
+[0:22:07] signal variance, but on the y-axis what
+[0:22:09] we are looking at is cross correlation
+[0:22:11] as in how are the calcium signals of two
+[0:22:15] very distant cells within the same
+[0:22:17] xenobot,
+[0:22:18] whether they are linked or they are not
+[0:22:20] linked. What this gives us is it gives
+[0:22:22] us a measure of how integrated the
+[0:22:24] xenobot calcium signal is or how
+[0:22:26] integrated the cells and the calcium
+[0:22:27] dynamics is within a xenobot.
+[0:22:30] Um, and and um,
+[0:22:32] then what we can do is we can track the
+[0:22:35] individual xenobot within this uh
+[0:22:38] state space. So what we are seeing is
+[0:22:40] the squares are the xenobot before
+[0:22:43] stimulus, circles are during, upward
+[0:22:46] triangles are three hours after stimulus
+[0:22:48] and downward triangles are four hours
+[0:22:50] after stimulus. And I will just pick a
+[0:22:52] couple of examples to show you what are
+[0:22:54] the two different kinds that we see. In
+[0:22:56] a lot of cases what we see is that there
+[0:22:58] is a So let's just focus on the red one.
+[0:23:00] So in a lot of in in in most cases we
+[0:23:03] see a dramatic increase in signal
+[0:23:04] variance, which is what this direct
+[0:23:06] movement in this direction sees. Not
+[0:23:08] much change in the cross correlation or
+[0:23:11] integration of xenobots. But what we
+[0:23:13] find is that if you look at the 24
+[0:23:15] hours, they are actually much higher in
+[0:23:19] terms of cross correlation than where
+[0:23:21] they began. And that seems to be the
+[0:23:23] case for a majority of ones, but there
+[0:23:26] are certain ones that return back to the
+[0:23:28] exact same level. So let's look at this
+[0:23:29] green one. So it goes from the square
+[0:23:32] here to the stimulus, but the downward
+[0:23:34] triangle it returns back to its its
+[0:23:37] original
+[0:23:38] original location in terms of cross
+[0:23:40] correlation. But overall what we can say
+[0:23:42] is that for a majority of them
+[0:23:45] there is a major shift in the temporal
+[0:23:48] dynamic that stays temporal calcium
+[0:23:50] dynamics that stays even 24 hours after
+[0:23:52] the stimulus has been washed away, at
+[0:23:54] least in in the case of embryo extract.
+[0:23:57] So
+[0:23:59] what happens in case of
+[0:24:01] ATP stimulus? So exact same
+[0:24:03] experimental paradigm.
+[0:24:06] Here is an example of xenobot under
+[0:24:08] those four different conditions, that is
+[0:24:10] before, during stimulus, three three
+[0:24:13] hours post stimulus and 24 hours post
+[0:24:15] stimulus. Now here when we look at
+[0:24:17] fluctuation variance, actually it stays
+[0:24:21] much different even 24 hours after the
+[0:24:25] stimulus which is which is right here.
+[0:24:26] It is massively different or
+[0:24:29] even even during stimulus, but even 24
+[0:24:31] hours after, it is significantly
+[0:24:33] different. And when we look at the state
+[0:24:36] state space changes,
+[0:24:39] we see some very interesting differences
+[0:24:41] that are distinct from what we see with
+[0:24:44] the extract.
+[0:24:45] So here, what we see is
+[0:24:48] as before, so let's just focus on
+[0:24:51] say the blue one
+[0:24:53] or let's just be more representative.
+[0:24:56] Focus on the on the on the purple one
+[0:24:57] here. So
+[0:24:59] there is a increase in signal variance,
+[0:25:02] but a decrease in cross correlation and
+[0:25:04] it stays
+[0:25:06] significantly lower in terms of cross
+[0:25:08] correlation even 24 hours and that seems
+[0:25:10] to be the trend for all of the bots.
+[0:25:12] All of the bots at 24 hours are
+[0:25:15] significantly lower in their cross
+[0:25:17] correlation, which means significantly
+[0:25:18] lower in their coordination between the
+[0:25:21] xenobots, which kind of fits very well
+[0:25:23] into the previous observation that we
+[0:25:25] saw is that there is a loss of
+[0:25:27] coordination of cilia beating across the
+[0:25:29] xenobots. So so there is some connection
+[0:25:31] between loss of coordination of
+[0:25:34] the communication between the cells in
+[0:25:36] terms of calcium signal and
+[0:25:38] the cilia beating across across across
+[0:25:40] the entire surface of the of the
+[0:25:43] xenobots.
+[0:25:44] So yeah, so that's that's sort of the
+[0:25:46] the the
+[0:25:48] conclusion that we got from this set of
+[0:25:50] results. And the last set of results
+[0:25:52] was, okay, we are seeing some long-term
+[0:25:55] changes or long-term memory in both
+[0:25:56] transcriptional and physiological space,
+[0:25:58] but does it have an actual consequence
+[0:26:00] on the motion behavior of the xenobots?
+[0:26:03] So we did a very simple quick
+[0:26:06] experiment. We looked at the motion
+[0:26:08] behavior of the xenobot before stimulus
+[0:26:11] and 24 hours after the stimulus had been
+[0:26:13] washed away.
+[0:26:15] And we saw some
+[0:26:17] drastic changes. So in controls where we
+[0:26:22] expose them to a sham stimulus and don't
+[0:26:24] do do do much other than that, there is
+[0:26:26] no change essentially. And here I'm
+[0:26:29] looking at angular velocity, so how they
+[0:26:31] are turning. But in case of extract,
+[0:26:33] their angular velocity is very high,
+[0:26:36] whereas in case of ATP, their angular
+[0:26:38] velocity dramatically decreases even 24
+[0:26:41] hours after
+[0:26:43] after exposure to the to the stimulus.
+[0:26:46] So their motion behavior also is changed
+[0:26:50] on a longer time scale. So at 24 hours
+[0:26:53] embryos embryo extract
+[0:26:56] stimulated once tend to spin more,
+[0:26:58] whereas ATP stimulated one tend to spin
+[0:27:01] less.
+[0:27:02] And this is sort of summary of
+[0:27:04] everything that I've shown you in of of
+[0:27:06] this project where if you take a xenobot
+[0:27:09] and put an inert stimulus, there is
+[0:27:11] pretty much no change in their motion
+[0:27:13] behavior, no
+[0:27:15] changes in their
+[0:27:17] transcriptomics or physiological space
+[0:27:19] and no long-term changes in their
+[0:27:20] behavior. But if you expose them to
+[0:27:23] chemical stimuli, there is a stimulus
+[0:27:26] specific change in their motion
+[0:27:28] behavior, also a stimulus specific
+[0:27:31] memory signatures both in their
+[0:27:33] transcriptomic space as well as their
+[0:27:34] physiological space and a stimulus
+[0:27:37] specific
+[0:27:38] change in their long-term motion pattern
+[0:27:40] even 24 hours after the stimulus is gone
+[0:27:44] or is washed away.
+[0:27:46] So in terms of future directions,
+[0:27:49] what we want to do is we want to take
+[0:27:50] these novel beings or novel entities and
+[0:27:53] look at what their native preferences
+[0:27:54] are, what determines their form and
+[0:27:56] functions, explore the learning and
+[0:27:58] cognitive capacities in these biobots
+[0:28:01] and develop some tools and methods to
+[0:28:02] communicate with them in a way that we
+[0:28:05] can then control both their morphology
+[0:28:07] and their function or behavior.
+[0:28:09] And over on a larger scale, trying to
+[0:28:12] understand exactly
+[0:28:15] this this this latent space of all
+[0:28:17] possible options
+[0:28:18] that they may have and explore
+[0:28:21] explore this uncharted
+[0:28:23] areas of morphospace.
+[0:28:25] So with that, I would like to thank Mike
+[0:28:27] for allowing us to use the space as our
+[0:28:29] playground and I've tried to thank
+[0:28:31] everyone along the way in the
+[0:28:33] and I'm happy to take any questions that
+[0:28:35] anyone has.
+[0:28:38] >> Super. Thanks, bye.
+[0:28:40] [clears throat]
+[0:28:42] Right. Any questions?
+[0:28:46] >> Another question on the chemical
+[0:28:48] stimuli.
+[0:28:49] >> Hi.
+[0:28:49] >> Yes, please go for it.
+[0:28:51] >> I was I just got a curiosity. It's
+[0:28:53] really cool work, really inspiring.
+[0:28:55] That's [clears throat] the board.
+[0:28:57] I I I got I
+[0:28:59] got curious about the dose of ATP or
+[0:29:01] extract that you used, if you tried
+[0:29:03] different ones, if there is a monotonic
+[0:29:05] increase on the effect or if there is
+[0:29:08] something different going on with the
+[0:29:10] with the dose of either the ATP or the
+[0:29:12] extracts.
+[0:29:13] >> Yeah, yeah.
+[0:29:14] So we we did try some amount, but we
+[0:29:18] haven't completely explored it. So the
+[0:29:20] ATP we tried the dose that generally is
+[0:29:23] at the borderline. So ATP has a biphasic
+[0:29:26] response, especially in terms of when it
+[0:29:28] comes to its effect [clears throat] on
+[0:29:30] direct effect on cilia beating.
+[0:29:32] So lower concentration speeds up its
+[0:29:34] cilia and cilia beating and higher
+[0:29:36] concentration inhibit cilia beating. And
+[0:29:38] so we use a concentration that
+[0:29:40] technically should have sped up cilia
+[0:29:42] beating, but it was right at that
+[0:29:44] borderline. We didn't extensively do
+[0:29:46] dose responses in both. We just used
+[0:29:49] once to first characterize it and then
+[0:29:51] now we are entering into the phase where
+[0:29:53] we are going to take advantage of these
+[0:29:55] biphasic responses of
+[0:29:57] both embryo extract and ATP and look at
+[0:30:00] how sensitive or like what is the level
+[0:30:03] of their sensitivity to these different
+[0:30:04] doses. So it's we we are we are getting
+[0:30:07] there, but we are not there yet.

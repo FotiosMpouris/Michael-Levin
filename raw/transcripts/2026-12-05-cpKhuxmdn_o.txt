@@ -1,0 +1,1389 @@
+[0:00:00] to uh try to say a few words about the
+[0:00:01] bigger the bigger program that was uh
+[0:00:04] started in our group and that and it is
+[0:00:05] continuing. And I'm going to focus
+[0:00:07] [clears throat]
+[0:00:09] uh around the notion of uh new living
+[0:00:11] beings, but I'm going to say many things
+[0:00:13] about um standard biologicals too
+[0:00:15] as mirrors. Mirrors because I think
+[0:00:18] understanding novel uh beings tells us
+[0:00:20] important things about ourselves. I
+[0:00:22] think that we make a lot of assumptions
+[0:00:24] about evolved biologicals and I think
+[0:00:26] starting to see new options in beings
+[0:00:29] that are outside of that stream helps us
+[0:00:31] to reconsider where our own properties
+[0:00:33] come from and and what we are and things
+[0:00:35] like that. So I so I think they're an
+[0:00:36] important mirror for us. Also I say
+[0:00:38] periscopes because I think these novel
+[0:00:40] constructs are
+[0:00:41] ways for us to sort of stick our head up
+[0:00:44] into the latent space of of the
+[0:00:45] possible. So sort of the the artificial
+[0:00:47] life program of not not the zoology of
+[0:00:50] the life forms we have now, but the the
+[0:00:52] biology of life as it can be. And I
+[0:00:54] think I think making um these kinds of
+[0:00:56] embodiments helps us to to see what what
+[0:00:58] hasn't been here before. So so what we
+[0:01:01] have is a research program to understand
+[0:01:03] several things about goals. So to
+[0:01:04] understand their origins, to understand
+[0:01:06] their disorders. I'll say a couple of
+[0:01:08] things about that and to develop tools
+[0:01:10] for uh for for for studying. So the
+[0:01:12] first thing I want to talk about
+[0:01:14] is is just overall set the set the stage
+[0:01:17] for this question of talking about goals
+[0:01:18] because it's it's been taboo for a long
+[0:01:20] time. And I think it's part of a bigger
+[0:01:24] of of a bigger uh debate around uh
+[0:01:27] cognition in general and and how do we
+[0:01:29] know about which systems in our in our
+[0:01:31] environment know anything? And so
+[0:01:34] um when a student first shows up at a
+[0:01:37] developmental biology or regenerative
+[0:01:38] biology course, they see this amazing uh
+[0:01:41] example of an axolotl that loses a limb,
+[0:01:44] regenerates exactly the part that's
+[0:01:45] missing and then stops. So especially if
+[0:01:48] if um
+[0:01:50] uh if if if they if they don't have a
+[0:01:52] molecular biology background of almost
+[0:01:54] any other kind of background, they will
+[0:01:56] immediately ask
+[0:01:57] cool, how does it know what to do and
+[0:01:59] how does when to stop?
+[0:02:01] And the answer that we all get in
+[0:02:02] biology classes is don't ask that
+[0:02:04] question. It doesn't know anything. What
+[0:02:06] the commitment is that we are going to
+[0:02:07] do everything in the life sciences
+[0:02:09] except maybe psychology or something,
+[0:02:12] but but but pretty much everything in
+[0:02:13] the life sciences we're going to do it
+[0:02:15] in terms of chemistry. What's chemistry?
+[0:02:17] Well, a set of formal models where
+[0:02:19] nothing knows anything, nothing has any
+[0:02:20] goals, everything is going to be handled
+[0:02:23] at the lowest level of the cybernetic
+[0:02:24] hierarchy.
+[0:02:25] Um
+[0:02:26] and then uh
+[0:02:28] it it sounds like a kind of
+[0:02:30] reductionism, but if you then say if
+[0:02:32] you're a physics student and you say,
+[0:02:33] well, then why aren't we going down to
+[0:02:34] quantum foam and the I don't know
+[0:02:36] fluctuations of the Higgs field or
+[0:02:37] something, then people say, no, no, that
+[0:02:39] that's that's ridiculous chemistry.
+[0:02:41] Chemistry is the is the is the way to
+[0:02:42] go. We're going to We're going to do
+[0:02:43] this in chemistry.
+[0:02:44] And then and then uh and then if if you
+[0:02:47] are an engineer and you know that since
+[0:02:48] the 1940s we've had a science of systems
+[0:02:50] with goals and and all different kinds
+[0:02:52] of
+[0:02:53] uh uh steps between passive matter and
+[0:02:56] the sort of human level um metacognition
+[0:02:58] and so on. You say, but but why are we
+[0:03:00] committing to the lowest level of the
+[0:03:01] hierarchy of of uh dumb dumb components
+[0:03:04] that don't know anything and don't have
+[0:03:06] any goals? There's all these amazing
+[0:03:07] tools up here that we can use. Why
+[0:03:08] aren't we using them?
+[0:03:10] And the answer is because because we're
+[0:03:11] going to skew low. It's better to miss
+[0:03:13] mines than to see extras that may not be
+[0:03:16] there. Um
+[0:03:17] and so and so we're told you you have to
+[0:03:19] skew you have to skew low. Then then
+[0:03:21] we're told, by the way, uh if if you
+[0:03:23] have any kind of models, you can't use
+[0:03:25] mentalistic terms. You don't want models
+[0:03:27] in in molecular, cell, and developmental
+[0:03:29] biology where um you know anything knows
+[0:03:31] anything and so on. And why is that?
+[0:03:34] Well, the standard answer because
+[0:03:35] because that's um mysterian. Because
+[0:03:37] once you once you start using
+[0:03:39] mentalistic terms, you're sort of
+[0:03:40] leaving the the the the space of
+[0:03:41] science. But that's really strange
+[0:03:43] because because we know there's a
+[0:03:45] there's a neuroscience department next
+[0:03:46] door and a behavioral science
+[0:03:47] department. They don't think it's
+[0:03:49] mysterian to to to ask um how how things
+[0:03:51] know things. So so that's that's that
+[0:03:54] that's you know that's that's a real
+[0:03:55] schism in the between these um
+[0:03:58] between these between these sciences. So
+[0:04:00] I I is so I think we have to we have to
+[0:04:01] ask ourselves how
+[0:04:04] how many of these things are axioms.
+[0:04:05] This idea that you're going to do
+[0:04:07] everything at the lowest level of that
+[0:04:08] hierarchy is an axiom. It's not a
+[0:04:10] result. It's not something that we've
+[0:04:11] discovered is necessary. It's an
+[0:04:12] assumption and it may have been
+[0:04:14] very important when science was first
+[0:04:17] getting off the ground, but
+[0:04:19] I think we can now take those training
+[0:04:21] wheels off and it's and and we have to
+[0:04:22] be honest with our students that that
+[0:04:24] this is an assumption and that
+[0:04:25] interesting things happen when you drop
+[0:04:27] certain certain assumptions.
+[0:04:30] So
+[0:04:31] what what we've been what we've been
+[0:04:32] doing is an experimental approach to try
+[0:04:34] to get beyond this
+[0:04:36] you know sort of old old school
+[0:04:38] teleophobia. We want an operationalized
+[0:04:40] definition of goals once you can do
+[0:04:42] experiments with so not ancient
+[0:04:44] categories, but actually empirical
+[0:04:46] tests. We're going to generalize it
+[0:04:48] across embodiments, across scales of
+[0:04:50] space and time, across different problem
+[0:04:52] spaces, and across origin stories
+[0:04:55] meaning evolved, engineered, or some
+[0:04:57] hybrid combination thereof. I've already
+[0:04:59] given the definition of the goals. This
+[0:05:00] is this is what we mean. We don't mean
+[0:05:02] some nebulous
+[0:05:05] of first person perspective of having a
+[0:05:07] purpose. We mean very very tractably
+[0:05:11] set points in some problem space that
+[0:05:13] serve as targets of behavioral policies
+[0:05:15] for systems that have the ability to
+[0:05:17] achieve and maintain those states. They
+[0:05:19] navigate landscapes in context sensitive
+[0:05:21] manner despite various perturbations and
+[0:05:23] so on. And that reminds us that we have
+[0:05:25] to do functional perturbational
+[0:05:26] experiments. You can't derive this just
+[0:05:28] by watching systems and telling stories
+[0:05:29] about what you think happened. You have
+[0:05:31] to put barriers between them and their
+[0:05:32] goals and so on. So so what we when we
+[0:05:34] say goals, we do not mean any any any
+[0:05:36] kind of
+[0:05:38] human scale phenomenon. We don't mean
+[0:05:39] systems that know their goals or
+[0:05:41] necessarily can change their goals
+[0:05:43] although some of them can. And we and we
+[0:05:45] are specifically not in this in this set
+[0:05:47] of work. We are not touching affect and
+[0:05:50] first person consciousness or anything
+[0:05:51] like that.
+[0:05:52] So
+[0:05:54] we have to work backwards in the sense
+[0:05:56] that we we know that or at least you
+[0:05:58] know the one uncontroversial example of
+[0:06:00] things that have goals is something like
+[0:06:02] this. So so we as adult mature humans
+[0:06:05] have goals. And if so, we have to ask
+[0:06:07] ourselves where did we get them? And one
+[0:06:09] thing that developmental biology is
+[0:06:11] really good at teaching us is that
+[0:06:13] there is no magic bright line at which
+[0:06:15] you stop being chemistry and you start
+[0:06:17] having goals. This is a slow gradual
+[0:06:19] process. We we have names for parts of
+[0:06:22] this process. We have departments of
+[0:06:24] chemistry and developmental physiology
+[0:06:25] and behavior science and and all of
+[0:06:27] that. We have journals. We have funding
+[0:06:29] bodies that that treat these as as
+[0:06:30] separate categories. And if you if you
+[0:06:32] try to sort of transgress them, you get
+[0:06:34] you get
+[0:06:35] accused of making category errors and
+[0:06:37] things like this.
+[0:06:39] But those are our names on a
+[0:06:40] fundamentally continuous process. If you
+[0:06:42] think there are phase transitions, you
+[0:06:44] have to argue for those. And and and
+[0:06:46] personally I haven't seen a good
+[0:06:47] argument for any of that. So so the
+[0:06:49] process itself, I think is smooth and
+[0:06:51] continuous. We can have names for for
+[0:06:53] parts of it, but we have to understand
+[0:06:54] that
+[0:06:55] the the models we seek are models of
+[0:06:57] scaling and transformation, not not
+[0:06:59] clicking over into into sharp sharp
+[0:07:01] categories.
+[0:07:03] I one of the important things is that
+[0:07:06] all living embodiments are in a sense
+[0:07:07] collective intelligence. This this is
+[0:07:09] the kind of thing we're made of. So this
+[0:07:10] is a single cell. This is a free-living
+[0:07:13] organism called the lacrimaria.
+[0:07:15] But but unlike unlike the kind of
+[0:07:17] computers and robotics we tend to make
+[0:07:19] today,
+[0:07:20] which where the parts don't have
+[0:07:21] independent agendas or or much of them,
+[0:07:24] these ours do. Our parts have lots of
+[0:07:27] different kinds of agendas.
+[0:07:28] And there's a there's a quote that says
+[0:07:30] when you invent the ship, you also
+[0:07:32] invent the shipwreck, meaning that when
+[0:07:33] you have novel capabilities, there are
+[0:07:35] novel failure modes. And I think what
+[0:07:37] happens is that when you invent
+[0:07:39] collective or discover more like it
+[0:07:41] collective intelligence, you also
+[0:07:43] discover dissociative identity
+[0:07:44] disorders. You discover failures of
+[0:07:46] alignment of your components towards
+[0:07:48] large-scale properties like goals and so
+[0:07:51] on. So
+[0:07:52] so so you end up with dissociative
+[0:07:53] identity disorders like the cancer I'm
+[0:07:56] about to mention.
+[0:07:57] Also work for example of of Leo and Ben
+[0:08:00] show a kind of almost a kind of
+[0:08:02] existential malaise where you had goals,
+[0:08:04] but they're not as compelling anymore
+[0:08:05] and they don't really
+[0:08:07] they don't really serve well to keep
+[0:08:09] your parts aligned towards common
+[0:08:10] purpose after sometime for whatever
+[0:08:12] reason.
+[0:08:13] And it's interesting because because as
+[0:08:14] we consider the ship of Theseus that is
+[0:08:17] our body, right? So so when our body
+[0:08:18] cells and materials and everything else
+[0:08:20] comes and goes and and sort of turns
+[0:08:22] over pretty relatively quickly
+[0:08:24] the there are shipwrecks which are sort
+[0:08:26] of external extrinsic challenges to to
+[0:08:29] that to that ship so damage and in and
+[0:08:32] injury. But there are also much more
+[0:08:34] insidious intrinsic challenges which is
+[0:08:36] that the the the actual ship of Theseus
+[0:08:39] you know where the planks are replaced
+[0:08:41] and then it's the same ship. It it isn't
+[0:08:43] the it isn't the wood. The the the ship
+[0:08:44] of Theseus I don't think refers to the
+[0:08:46] wood at at all. It refers to the plan in
+[0:08:48] the in the mind of the repair machinery.
+[0:08:51] It's the fact that when when in this
+[0:08:52] case the human workers are replacing the
+[0:08:55] boards they have a very particular set
+[0:08:58] of goal states in their in their
+[0:09:00] world model that tells them where to put
+[0:09:02] the where to put the wood.
+[0:09:03] So
+[0:09:04] Wilhelm Roux
+[0:09:06] one of the forefathers of developmental
+[0:09:08] biology had this had this had this book
+[0:09:10] called Struggle of the Parts and he
+[0:09:12] talked about how difficult it is to
+[0:09:13] actually align you know we shouldn't
+[0:09:15] take our multicellularity for granted.
+[0:09:17] It's very difficult to align components
+[0:09:19] to the same goals and in fact our organs
+[0:09:21] are are competing and and and all of
+[0:09:23] those things. So there are these
+[0:09:24] intrinsic challenges to this to
+[0:09:27] to the goal directedness of our of our
+[0:09:28] body.
+[0:09:30] One of the interesting things that that
+[0:09:32] happens in development and regeneration
+[0:09:34] is the scaling of the goal states. So
+[0:09:36] when you have individual cells you have
+[0:09:38] little tiny cognitive lycones meaning
+[0:09:40] little tiny goals. You have scalars such
+[0:09:43] as homeostatic set points of pH and
+[0:09:47] hunger level and things like that. Those
+[0:09:48] are very small goals.
+[0:09:50] But when
+[0:09:52] both in development and in evolution it
+[0:09:53] scales up so you have networks
+[0:09:55] physiological networks that are together
+[0:09:59] able to store much bigger much bigger
+[0:10:01] states so they can remember these
+[0:10:02] grandiose goal states you know
+[0:10:04] no individual cell knows what a finger
+[0:10:06] is or how many you're supposed to have
+[0:10:07] but the collective absolutely knows and
+[0:10:09] you know that because when you deviate
+[0:10:11] them from this process, they undergo a
+[0:10:12] homeostatic return, and then they stop,
+[0:10:15] and then they stop moving. So there's
+[0:10:16] this, there's this scale-up of of of
+[0:10:18] this of the goals that that smoothly
+[0:10:21] sort of rises during during embryonic
+[0:10:23] development and during regeneration.
+[0:10:25] But
+[0:10:26] because as as as mentioned, that has a
+[0:10:28] failure mode, and the failure mode is
+[0:10:30] cancer. So what happens is that when
+[0:10:32] cells disconnect from the the
+[0:10:35] collective, and there are many ways for
+[0:10:37] them to disconnect, both genetic and and
+[0:10:38] physiological and so on, when they
+[0:10:40] disconnect from the from the collective,
+[0:10:41] they are no longer part part of the mind
+[0:10:43] meld, the network that remembers the
+[0:10:45] anatomical goals, they basically roll
+[0:10:47] back to their ancient unicellular
+[0:10:49] selves, the rest of the body just the
+[0:10:50] the external environment to them as far
+[0:10:52] as they know. And this is this is what
+[0:10:54] we call cancer and metastasis and so on.
+[0:10:56] And And here's where you can you can
+[0:10:58] immediately sort of see the the benefits
+[0:11:00] of of this kind of research program
+[0:11:02] because
+[0:11:03] because once you start thinking this
+[0:11:04] way, this is not just
+[0:11:06] kind of a philosophical outlook, this
+[0:11:07] leads directly to to predictions. You
+[0:11:10] might say that when this happens, these
+[0:11:12] cells are not necessarily
+[0:11:14] they're not necessarily physically
+[0:11:16] broken. The hardware might be fine.
+[0:11:18] They're not necessarily more selfish
+[0:11:20] than any other cell. They might just
+[0:11:21] have smaller selves. If you consider the
+[0:11:23] self, the the spatiotemporal
+[0:11:26] scale of the biggest goal that they can
+[0:11:28] pursue, they might just have more
+[0:11:29] smaller selves. So could we could we
+[0:11:31] reinflate them, right? And this is this
+[0:11:33] is fairly old work now from our lab
+[0:11:34] showing that in fact in fact you can
+[0:11:37] even embryos injected with with nasty
+[0:11:40] oncogenes, in some cases human
+[0:11:42] and this is showing a frog one, but but
+[0:11:43] we've done it with with human KRAS and
+[0:11:45] so on,
+[0:11:46] they will make tumors, right? Here here
+[0:11:49] it is unless you unless you also
+[0:11:51] introduce a bioelectric modulator that
+[0:11:54] forces them into the normal state where
+[0:11:56] they communicate with the rest of the
+[0:11:57] body. You don't kill them with toxic
+[0:11:59] chemotherapy. You don't fix the
+[0:12:00] hardware. The genome still has this this
+[0:12:02] this nasty mutation is is still kicking
+[0:12:04] around, and yet there's no tumor, right?
+[0:12:07] So so there's a blazing expression of
+[0:12:08] oncogene. There's there's no tumor
+[0:12:10] because it's the it's the ultimate
+[0:12:11] physiology that drives. not the not
+[0:12:13] necessarily the hardware.
+[0:12:15] So
+[0:12:16] so so that this is this is kind of
+[0:12:18] one of our many examples of how having
+[0:12:20] these kind of ideas leads directly to
+[0:12:22] testable predictions that actually have
+[0:12:24] biomedical relevance and you know useful
+[0:12:27] useful applications in the in the world.
+[0:12:29] So so we can think of of in this case as
+[0:12:31] cancer as a disorder of the scale of of
+[0:12:34] of goal directedness. This this stuff is
+[0:12:36] important for all kinds of practical
+[0:12:38] outcomes.
+[0:12:40] I I've been thinking about
+[0:12:42] trying to understand highly diverse
+[0:12:44] agents with different different origin
+[0:12:46] stories, different composition and so on
+[0:12:48] on a scale of persuadability, this idea
+[0:12:50] that
+[0:12:51] when you make claims about different the
+[0:12:53] goal directedness and intelligence of
+[0:12:54] different systems, what you're really
+[0:12:56] talking about is the set of tools that
+[0:12:58] you can use to interact with them. So
+[0:13:00] down here you might you might claim that
+[0:13:02] all you can do is do hardware rewiring,
+[0:13:04] but maybe you can use
+[0:13:07] control theory and cybernetics or maybe
+[0:13:09] maybe you can use the tools of
+[0:13:10] behavioral science and up here maybe
+[0:13:12] you've got
+[0:13:13] high end communication, friendship,
+[0:13:15] love, those those those sorts of things.
+[0:13:17] And so that's that's what we're really
+[0:13:18] doing when you when you make a
+[0:13:20] a claim, what you're saying is that
+[0:13:23] there's a certain set of tools that that
+[0:13:25] are going to be optimal for that system.
+[0:13:27] And I think what's critical is to
+[0:13:28] actually test that and find out are you
+[0:13:30] are you too low? Are you too high? Or
+[0:13:32] are you at the right at the right place?
+[0:13:34] This is this is not something that can
+[0:13:35] be decided by philosophical feelings
+[0:13:38] about which things should and shouldn't
+[0:13:39] be considered intelligence.
+[0:13:41] This is
+[0:13:42] this this is just this is just an
+[0:13:43] empirical research program where you
+[0:13:44] actually have to do experiments and and
+[0:13:46] and find out.
+[0:13:47] So how how do how do goals get
+[0:13:49] observably pursued? That is how do we
+[0:13:52] know that goal directness is happening?
+[0:13:54] For the purposes of of of this part of
+[0:13:56] the work we we use William James's
+[0:13:58] definition, which is some degree of the
+[0:14:00] ability to reach the same goal by
+[0:14:02] different means. That's the kind of
+[0:14:05] set of behavioral policies that we try
+[0:14:06] to characterize. And so what that means
+[0:14:08] is that
+[0:14:09] uh we study systems that are not just
+[0:14:12] open loop emergence or
+[0:14:15] complexity such that this this is the
+[0:14:17] standard story we're given in in the
+[0:14:18] biological curriculum then oops sorry
+[0:14:21] that genes interact with each other some
+[0:14:23] of them make effector proteins that do
+[0:14:25] things then physics sort of takes over
+[0:14:28] and eventually you get something complex
+[0:14:30] and you say all right this is emergence
+[0:14:32] complexity has happened and so on
+[0:14:34] but but for most of these systems
+[0:14:37] there are feedback loops such that when
+[0:14:39] you deviate the thing away from its
+[0:14:42] set point and that might be injury that
+[0:14:43] might be mutation that might be
+[0:14:45] teratogens all kinds of unpredictable
+[0:14:47] environmental perturbations it actually
+[0:14:49] will work really hard both at using
+[0:14:50] physics and of course genetic mechanisms
+[0:14:53] to get back to where it needs to be
+[0:14:55] so
+[0:14:56] so so what we do is is we look for this
+[0:14:58] in various systems and then and then our
+[0:15:00] strategy is to do the things that you
+[0:15:02] have to do to demonstrate goal
+[0:15:04] directness you have to be able to find
+[0:15:06] where the goal is encoded you have to be
+[0:15:07] able to read it and decode it and then
+[0:15:09] ideally you have to be able to rewrite
+[0:15:11] it and watch the system do something
+[0:15:12] else without you having
+[0:15:15] modified the hardware that's the
+[0:15:16] beautiful thing about goal directed
+[0:15:18] systems is that they're modular and
+[0:15:19] reprogrammable and that way if you hit
+[0:15:21] the if you change the goal state they
+[0:15:23] ought to be able to do other things if
+[0:15:24] they can only do one thing they're not a
+[0:15:26] very good goal seeking system so this is
+[0:15:29] what we've been working on
+[0:15:31] now now when when you bring up the
+[0:15:33] notion of of goal directness in in in
+[0:15:36] standard cell developmental biology
+[0:15:38] context people say that's that's crazy
+[0:15:40] because how how's a group of how could a
+[0:15:41] group of cells possibly remember or
+[0:15:43] pursue a goal that sounds like this kind
+[0:15:45] of
+[0:15:46] what they what they'll say is that this
+[0:15:47] is an you know sort of an
+[0:15:48] anthropomorphic
+[0:15:51] move except that we have to remember
+[0:15:53] that again this isn't about humans
+[0:15:55] whatsoever there's a whole there's a
+[0:15:56] whole department of neuroscience and
+[0:15:58] behavioral science that that knows
+[0:16:00] perfectly well that there are groups of
+[0:16:02] cells that remember goals and those are
+[0:16:03] at the very least between our ears so so
+[0:16:06] brains do this everybody knows that and
+[0:16:08] then you can ask the question of okay
+[0:16:09] well where did that come from
+[0:16:11] what are the evolutionary precursors of
+[0:16:13] the amazing things that that our brains
+[0:16:15] do and as it turns out
+[0:16:17] um, the the of electrical networks that
+[0:16:19] allow our brains to, uh,
+[0:16:21] uh, uh, store future states and to work
+[0:16:23] towards minimizing various quantities
+[0:16:26] and so on are
+[0:16:28] are are are are dependent on hardware
+[0:16:30] that that has existed for a really long
+[0:16:32] time. So every cell in your body has ion
+[0:16:34] channels. Most of them have electrical
+[0:16:36] synapses that bind them into networks.
+[0:16:38] And this was discovered by evolution
+[0:16:40] somewhere around the time of bacterial
+[0:16:42] biofilms. This idea that electrical
+[0:16:43] networks are great at at at processing
+[0:16:46] and and integrating information.
+[0:16:48] And so and so we can we can now look all
+[0:16:50] the way back at the very least to
+[0:16:52] uh, across across the biota, uh, to ask
+[0:16:55] ourselves how did how did this work and
+[0:16:57] what was going on before the obvious
+[0:16:59] goal-directed behaviors that we all see.
+[0:17:01] So this is this is the kind of um,
+[0:17:03] this is the kind of thing that that
+[0:17:04] people talk about. This is the hardware
+[0:17:05] of the brain, but all cells do this. And
+[0:17:07] just as people are trying to do neural
+[0:17:09] decoding. So so people, uh, in in
+[0:17:12] neuroscience are committed to this idea
+[0:17:14] that that that brains and and organisms
+[0:17:17] have goals because they are represented
+[0:17:19] within the electrophysiological dynamics
+[0:17:21] in their brain and we can supposedly
+[0:17:23] read out those electro
+[0:17:25] electrophysiological dynamics and then
+[0:17:27] decode the goals that the system has and
+[0:17:29] thus predict and control its behavior.
+[0:17:32] And that is what we've been doing in
+[0:17:33] developmental contexts because we can do
+[0:17:35] exactly the same thing. This is a
+[0:17:37] voltage reporter dye.
+[0:17:39] It's a video of an early frog embryo
+[0:17:40] that Danny Adams made years ago where we
+[0:17:42] can watch the electrical conversations
+[0:17:45] that cells are are having with each
+[0:17:46] other.
+[0:17:47] So so what we've discovered then is that
+[0:17:49] actually that that electrical interface
+[0:17:52] is is very, uh, robust and very
+[0:17:55] forgiving and it allows us to hack the
+[0:17:57] cells the same way that the cells
+[0:17:58] communicate with each other. And very,
+[0:18:00] you know,
+[0:18:01] very early days we we we found out that
+[0:18:04] we could access by injecting RNA for ion
+[0:18:06] channels. We could access top-down
+[0:18:08] prompts that cause very complex
+[0:18:11] uh, outcomes. So this is uh,
+[0:18:14] Sherry Ow's work and Pi and and Five
+[0:18:16] House Pi's work in my group who who um,
+[0:18:19] saw how how it is that we can use
+[0:18:21] bioelectrical states to ask cells to
+[0:18:22] build an eye. We don't micromanage it.
+[0:18:24] We don't know how to build an eye. We
+[0:18:25] don't talk to the to the stem cells or
+[0:18:27] to the thousands of genes that would
+[0:18:29] have to be modified. We give a top-level
+[0:18:31] prompt because the material is already
+[0:18:33] able the the material is already quite
+[0:18:35] competent to transduce that down into
+[0:18:37] the details that we don't need to know.
+[0:18:39] So so they make eye with all of the lens
+[0:18:41] retina optic nerve all all all that good
+[0:18:43] stuff.
+[0:18:44] And of course it it even it even I mean
+[0:18:46] it's so it's so it's so forgiving of our
+[0:18:48] inability to do this properly. If we
+[0:18:50] only target a few cells, that's okay.
+[0:18:53] These these injected cells will will
+[0:18:54] recruit their neighbors. You know they
+[0:18:56] they know there's not enough of them to
+[0:18:57] make an eye. So they recruit their
+[0:18:59] neighbors out here to form an eye where
+[0:19:01] only a few of the cells were actually
+[0:19:02] targeted by us. The rest were not. We
+[0:19:04] didn't have to teach them to do that.
+[0:19:05] This is this is something they already
+[0:19:06] do. So there's kind of scaling of goals,
+[0:19:08] right? We we gave we gave these guys a
+[0:19:10] new
+[0:19:12] a new path forward. They then
+[0:19:14] sort of passed it on to their to their
+[0:19:15] neighbors. Now that doesn't always
+[0:19:16] happen. This is this is difficult to do.
+[0:19:18] Sometimes they win and sometimes they
+[0:19:19] lose and then sometimes there is no eye
+[0:19:21] because the rest of the cells at the
+[0:19:22] same time are resistant, right? There's
+[0:19:24] a cancer suppression mechanism that says
+[0:19:26] no you guys have a weird voltage. You
+[0:19:27] you should be skinned like us. You
+[0:19:28] shouldn't be an eye. So so there's a
+[0:19:30] kind of battle of of world views that
+[0:19:32] that that goes on there.
+[0:19:34] We we we also of course showed showed
+[0:19:36] this kind of thing where you can on a
+[0:19:38] large scale you can actually see the
+[0:19:40] pattern memory. So here's a one-headed
+[0:19:42] planarian. Here's the pattern that that
+[0:19:44] tells you how many heads it's going to
+[0:19:45] have. If you change this to be a
+[0:19:47] two-headed pattern,
+[0:19:49] the molecular biology is still normal.
+[0:19:51] The these cells are still expressing
+[0:19:53] anterior markers. These are not. The
+[0:19:55] anatomy is still normal. And this is a
+[0:19:57] this this this
+[0:19:59] memory of what a correct planarian
+[0:20:01] should look like is latent. It doesn't
+[0:20:03] do anything until you cut the animal.
+[0:20:04] Once you cut the animal, then the cells
+[0:20:06] consult the pattern and then then they
+[0:20:08] make this this this two-headed kind of
+[0:20:09] animal. So the body can store at least
+[0:20:12] one of two representations of what a
+[0:20:15] proper planarian should look like. And
+[0:20:17] remember that the whole point of these
+[0:20:18] memories is to serve as goal states.
+[0:20:20] It's to serve as the set point for
+[0:20:22] anatomical homeostasis so that when you
+[0:20:24] cut the thing into pieces and it has to
+[0:20:26] it has to recover, this is the ground
+[0:20:28] truth of what it's this is what stores
+[0:20:30] the ground truth of what it's trying to
+[0:20:31] recover, and that's what it does.
+[0:20:34] In fact,
+[0:20:35] the the the system the system has more
+[0:20:37] plasticity because
+[0:20:39] the the the standard hardware is able to
+[0:20:41] visit the attractors in state space for
+[0:20:43] or or the gold states of other species.
+[0:20:45] So this triangular shaped creature
+[0:20:48] here, this species, if you if you chop
+[0:20:49] off this head and you perturb the
+[0:20:53] and this is this is actually a story by
+[0:20:55] by an undergrad from our group, Maya
+[0:20:56] Emmons-Bell, who showed that if you
+[0:20:59] if you amputate the head and then
+[0:21:01] perturb the bioelectrical pattern,
+[0:21:02] sometimes the system gets confused and
+[0:21:04] it ends up in these attractors that are
+[0:21:06] have a flat head like a P. felina or a
+[0:21:07] round head like a N. mediterranea, um
+[0:21:10] species that are 100 to 150 million
+[0:21:12] years distant from what this guy
+[0:21:14] actually is. There's no change in the
+[0:21:15] genetics of any of what I just showed
+[0:21:17] you, the two-headed worms, these guys.
+[0:21:18] The the the genetics are totally wild
+[0:21:20] type, the hardware is normal, but it's
+[0:21:22] perfectly happy to visit other other
+[0:21:24] gold states
+[0:21:25] having brains like these other species
+[0:21:27] and distribution of stem cells like
+[0:21:28] these other species.
+[0:21:31] As as Steffy
+[0:21:33] told you earlier, they can also solve
+[0:21:35] problems in in in
+[0:21:38] they can solve physiological problems by
+[0:21:40] navigating transcriptional space. So
+[0:21:42] planarian heads that degenerate
+[0:21:45] after exposure to to this to this barium
+[0:21:48] toxin eventually adapt and regenerate
+[0:21:50] heads that are totally fine in barium.
+[0:21:52] And actually, as as we found out more
+[0:21:54] more recently, as you saw as you saw
+[0:21:56] today, the same basically the same
+[0:21:58] solution was independently found in a
+[0:21:59] bunch of different animals
+[0:22:01] which which requires us to ask, you
+[0:22:03] know, there there is a standard
+[0:22:05] physiological set of states that are
+[0:22:07] compatible with life in planaria, those
+[0:22:09] are the the gold states
+[0:22:11] and when it's deviated by by a barium
+[0:22:12] solution, it's able to find its way back
+[0:22:15] by tuning in a completely different
+[0:22:17] space. So it walks in the
+[0:22:18] transcriptional space to to achieve
+[0:22:21] solutions in in in physiological space
+[0:22:24] and we and we still don't know how how
+[0:22:25] it fishes out the right uh the right set
+[0:22:27] of genes, but um Robert will talk some
+[0:22:29] some some about that tomorrow.
+[0:22:32] So so just very briefly, I don't have
+[0:22:33] time to go into this whole evolutionary
+[0:22:35] story, but but you but just just very
+[0:22:36] briefly because some somebody asked the
+[0:22:38] question um earlier.
+[0:22:40] One of the interesting things about a
+[0:22:42] homeostatic or or a goal-keeping
+[0:22:44] architecture as compared with a more
+[0:22:46] open loop sort of hardwired emergent
+[0:22:49] kind of architecture, which does exist,
+[0:22:50] I suspect like like C. elegans is
+[0:22:52] probably like that. Um
+[0:22:54] one of the one of the advantages is seen
+[0:22:57] at the at the evolutionary scale because
+[0:22:59] what happens is that if you have a
+[0:23:01] homeostatic regulation not hardwired,
+[0:23:04] then what you get to do is you get to
+[0:23:05] search the much nicer space of behavior
+[0:23:08] shaping signals uh at the at the large
+[0:23:10] scale like the one that we showed you
+[0:23:11] that creates an eye or or two heads or
+[0:23:13] whatever, not the rugged states of space
+[0:23:16] of microstates. So that's that's that
+[0:23:17] that facilitates evolution. Um by the
+[0:23:19] way, all of this is is is shown in
+[0:23:21] simulations and in these papers.
+[0:23:24] Uh and then the other thing that happens
+[0:23:26] is that the competencies of the various
+[0:23:28] modules, for example in the frog, if you
+[0:23:30] scramble the early tadpole face, you
+[0:23:32] still get a normal frog. They make up
+[0:23:33] for for what you do. They'll move in
+[0:23:34] novel paths. So we discovered that some
+[0:23:36] years back. What what it does is it
+[0:23:38] smooths the evolutionary landscape and
+[0:23:40] it buffers
+[0:23:41] the negative effects of mutation. Lots
+[0:23:42] of things become neutral because the the
+[0:23:44] system is able to repair and then if
+[0:23:46] they have other benefits, then you get
+[0:23:47] to reap those those benefits. And the
+[0:23:49] most important thing to to to my eye
+[0:23:52] is that um is this ratchet is this
+[0:23:54] ratchet between goal directedness and um
+[0:23:57] intelligence, meaning the the competent
+[0:23:59] execution of that goal directedness. You
+[0:24:01] get a you get a a spiral here because
+[0:24:03] what happens is that that competency,
+[0:24:05] the ability of cells to make up for
+[0:24:06] defects in the hardware, to to deal with
+[0:24:08] novel circumstances,
+[0:24:10] it hides genetic information from
+[0:24:12] selection. Selection can no longer
+[0:24:13] reliably pick out the bad genes. And so
+[0:24:16] what that does is cause more effort to
+[0:24:17] be to be uh placed on increased
+[0:24:20] competency, which then further hides
+[0:24:22] hides it obscures more more detail about
+[0:24:24] the genetics and so on. And and in
+[0:24:25] different species that stops at
+[0:24:27] different points along the way. Planaria
+[0:24:28] sort of ride it all the way all the way
+[0:24:30] out. But
+[0:24:31] but what happens is that is that because
+[0:24:33] of because of this, uh, you end up with
+[0:24:35] this, uh, this kind of spiral that
+[0:24:37] eventually I think is what leads to high
+[0:24:40] level cognition, um, and and the ability
+[0:24:43] to to to problem solve that we see in in
+[0:24:45] brainy organisms. It started very early.
+[0:24:48] You know, evolution started this this
+[0:24:49] this whole spiral extremely early. And
+[0:24:51] that's and that's described here.
+[0:24:53] So, uh, so so now we get to the, um, we
+[0:24:56] get to the to the novel being. So
+[0:24:58] so so so Leo um showed you how that
+[0:25:01] collectives of cells maintain goals in
+[0:25:03] anatomical space
+[0:25:05] until something happens, some kind of,
+[0:25:07] uh, some some kind of, um,
+[0:25:09] meta meta process that, uh, basically,
+[0:25:12] uh,
+[0:25:13] causes that that original goal not to be
+[0:25:15] as compelling anymore. And one can
+[0:25:17] imagine that it it's it's pretty bad on
+[0:25:20] an individual level, but but maybe this
+[0:25:21] is an important drive for development,
+[0:25:23] for metamorphosis, for for change, you
+[0:25:26] know? If if if you can't maintain a
+[0:25:28] certain goal for for too long, maybe
+[0:25:29] that's an important drive to to keep
+[0:25:31] exploring the space. I I don't know.
+[0:25:33] This is something we can we can I mean
+[0:25:34] investigate. And then,
+[0:25:36] uh, Steffi showed you that that
+[0:25:38] organisms find a way to maintain goal
+[0:25:40] states despite novel stressors that
+[0:25:42] they've never seen before. And so maybe
+[0:25:44] this is an example of generalization
+[0:25:46] that that well evolution did show you
+[0:25:48] what epileptic states look like and
+[0:25:49] maybe you have ways of handling that and
+[0:25:51] maybe you can generalize that whatever
+[0:25:53] is going on now with this barium is
+[0:25:55] basically like that so you can try some
+[0:25:57] of the same tricks, right? So again,
+[0:25:58] this this notion of of the the goal
+[0:26:00] directedness basically forces, uh, uh,
+[0:26:03] a kind of intelligence to get to get
+[0:26:05] cranked up to to be able to survive in
+[0:26:06] these cases.
+[0:26:08] But what do you do when you don't know
+[0:26:09] what to do? Um, either you can't see
+[0:26:11] your goal or the default goals are
+[0:26:13] completely unattainable. What happens
+[0:26:14] then? So that's different than right
+[0:26:16] some
+[0:26:17] it's different than than just the
+[0:26:18] intelligence of of navigating towards
+[0:26:20] your specific goals. And so here we come
+[0:26:22] to, uh, the other talks you've heard
+[0:26:24] today. So so Halle showed you, um,
+[0:26:26] system level properties of of what a new
+[0:26:28] nervous system looks like. And in all of
+[0:26:30] these cases the specific goal states
+[0:26:32] were still sort of working, working that
+[0:26:34] out. I showed you the behavioral memory
+[0:26:36] properties.
+[0:26:38] Atsa pointed out through through this
+[0:26:40] emphasis on the observer and the kind of
+[0:26:43] the poly computing aspect that
+[0:26:46] it isn't trivial to see each other's
+[0:26:47] goals and to be able to communicate
+[0:26:49] about them, especially when we're
+[0:26:50] dealing with organisms that are not
+[0:26:51] exactly like us. Like that's a that's a
+[0:26:53] really important set of tools to to
+[0:26:55] develop.
+[0:26:56] So
+[0:26:57] so as we as we start looking at
+[0:27:00] ways to to deviate, here's here's where
+[0:27:02] I think these synthetic kinds of systems
+[0:27:03] become really important because they
+[0:27:05] help us understand the extent of the
+[0:27:07] intelligence of of of the material and
+[0:27:09] and and what we can do with it. So this
+[0:27:12] is this is old work from Doug Blackiston
+[0:27:14] that shows that if you prevent the
+[0:27:15] primary eyes in the tadpole and you put
+[0:27:17] one on the tail, it doesn't reach to the
+[0:27:19] brain. I'm not you know we we don't know
+[0:27:21] if it if it sort of tried to and and
+[0:27:23] gave up or if it never even never even
+[0:27:25] bothered, but it doesn't it doesn't go
+[0:27:26] to the brain. It just sort of goes a
+[0:27:28] little bit to somewhere, sometimes the
+[0:27:29] spinal cord, sometimes the gut, and then
+[0:27:31] it stops.
+[0:27:32] And nevertheless,
+[0:27:33] [clears throat] no problem,
+[0:27:34] these animals can still see. And we know
+[0:27:36] because because we built this device to
+[0:27:37] automate training them on visual cues.
+[0:27:40] And and we can we can show that that
+[0:27:42] they actually have a perfectly working
+[0:27:44] vision enough to do these behavioral
+[0:27:46] tasks.
+[0:27:47] So that's pretty amazing.
+[0:27:49] We didn't need any new rounds of
+[0:27:51] adaptation, selection, mutation. We
+[0:27:53] didn't need any of that. It it works
+[0:27:54] zero shot out of the box. Totally
+[0:27:56] different sensory motor architecture,
+[0:27:58] for some reason it works. So
+[0:28:00] so that's interesting. There's some kind
+[0:28:02] of plasticity here that
+[0:28:04] could could could it be? I mean I I
+[0:28:05] argued in that paper I just referred to
+[0:28:07] that I I think it's because the embryo
+[0:28:10] never really could depend on the eyes
+[0:28:12] being here in the first place. It
+[0:28:13] doesn't assume that. When that happens,
+[0:28:14] that's great and default processes are
+[0:28:16] sufficient, but I don't think it assumes
+[0:28:18] that that's what's going to happen. I
+[0:28:20] think
+[0:28:21] even normal development is a is a is a
+[0:28:23] process of problem solving
+[0:28:25] that it just happens to go the same way
+[0:28:26] when when everything else is is is is is
+[0:28:29] normal.
+[0:28:30] So so we can go further than this and
+[0:28:33] this is we can ask the question of um
+[0:28:35] what what could your cells make that
+[0:28:37] would be different? And so
+[0:28:39] if you saw something like this,
+[0:28:40] you would uh
+[0:28:43] maybe think it's something we got from
+[0:28:44] the bottom of a pond somewhere. Um it
+[0:28:46] certainly looks like a primitive
+[0:28:47] organism. Could you guess its genome?
+[0:28:49] You might guess that it's something
+[0:28:51] something kind of primitive.
+[0:28:53] Um
+[0:28:53] if if you did sequence it, you'd be
+[0:28:55] pretty surprised because you'd see 100%
+[0:28:57] normal homo sapiens. If you did see
+[0:28:59] that, you wouldn't predict this. So so
+[0:29:01] you sort of it's it's really hard from
+[0:29:03] the from the hardware spec, which is
+[0:29:05] what the genome is. It's a spec of the
+[0:29:06] parts that you have in your hardware.
+[0:29:08] It's it's really hard to to see this or
+[0:29:11] or its behaviors and and vice versa. We
+[0:29:12] just sort of
+[0:29:13] get used to the fact that
+[0:29:15] cats have kittens and dogs have puppies
+[0:29:17] and thus we think that the you know the
+[0:29:18] gene kind of genome kind of nails down
+[0:29:20] what you can be, but
+[0:29:22] it's actually much more much more
+[0:29:23] plastic than that. And and you see
+[0:29:25] things like this. You see that that if
+[0:29:26] you put down a bunch of human neurons
+[0:29:29] and put a big scratch through them like
+[0:29:30] a wound, uh the anthrobots they're
+[0:29:33] they're these motile little creatures.
+[0:29:34] They're basically like the xenobots that
+[0:29:37] that that you saw today. They they can
+[0:29:38] they can traverse down down these
+[0:29:40] scratches. Eventually they pick a spot
+[0:29:42] and settle down. Um
+[0:29:45] uh they they pick a spot, they settle
+[0:29:46] down. They they they they collect into a
+[0:29:48] group which we've called the superbot
+[0:29:50] cluster. Four days later if you pick
+[0:29:52] them up, this is what you see
+[0:29:53] underneath. This is what they were doing
+[0:29:55] here. They were sort of healing healing
+[0:29:57] the the neural wound across the gap. So
+[0:30:00] you know who who would have thought that
+[0:30:01] your they come from tracheal cells in
+[0:30:03] your in your airway adult. These are not
+[0:30:05] embryonic cells. These are adult
+[0:30:06] patients that donate
+[0:30:08] uh leftover cells from their tracheal
+[0:30:09] biopsies. And whoever thought that your
+[0:30:12] tracheal cells could could be a motile
+[0:30:14] self-organism
+[0:30:15] self-motile organism that can run around
+[0:30:17] and and heal other other neurons. And of
+[0:30:19] course there's an obvious biomedical
+[0:30:21] program here of patient-specific robots
+[0:30:24] in your body that you don't need
+[0:30:25] immunosuppression for that will go and
+[0:30:27] heal things and then so on in order
+[0:30:28] pursuing that. But they have all kinds
+[0:30:30] of other interesting properties. For
+[0:30:31] example, the anthrobots are actually
+[0:30:33] younger than the cells that they come
+[0:30:35] from. So they de-age a bit.
+[0:30:37] Uh they have four different types of
+[0:30:39] behaviors, not one, not seven, exactly
+[0:30:41] four.
+[0:30:42] Um they have a drastically remodeled
+[0:30:45] transcriptome, so something like um
+[0:30:47] uh over 9,000 differentially expressed
+[0:30:50] genes compared to the cells that that
+[0:30:52] that
+[0:30:53] uh
+[0:30:54] that that that are in your body. Uh so
+[0:30:56] so none of these properties were were
+[0:30:57] anticipated. These are not things that
+[0:30:59] we could have known from from the
+[0:31:01] genome. Nobody knew that this was
+[0:31:02] exactly that that this was going to
+[0:31:04] happen and that this would be the the
+[0:31:06] ethogram of transition probabilities
+[0:31:08] between four behaviors. Um what what you
+[0:31:10] can do and I don't have time to show you
+[0:31:12] here, but you can do a kind of uh
+[0:31:14] reverse ecology to look at these DEGs
+[0:31:16] and try to imagine what what kind of
+[0:31:18] world would have led to all of this if
+[0:31:20] there were selection forces that had
+[0:31:22] operated on this and it's quite
+[0:31:23] interesting. It turns out that you can
+[0:31:25] make all sorts of interesting
+[0:31:26] predictions um from that that we are
+[0:31:28] testing.
+[0:31:29] Now one of the things that we're looking
+[0:31:31] into in the future, I'm not going to
+[0:31:32] talk much about this today, is is just
+[0:31:34] the computational cost of all of these
+[0:31:36] things. You know, we we have a we have a
+[0:31:38] mainstream uh
+[0:31:39] acceptable story of when you paid the
+[0:31:41] cost to be a good frog and that's in the
+[0:31:43] millions of years that the frog genome
+[0:31:45] was bashing against the environment and
+[0:31:47] everything died out except for this
+[0:31:48] particular thing that had this
+[0:31:50] developmental sequence, this this set of
+[0:31:51] behaviors.
+[0:31:53] But now we have this. We have xenobots
+[0:31:54] that do kinematic self-replication. We
+[0:31:56] have neurobots. We have anthrobots that
+[0:31:58] do specific things. It's not enough to
+[0:32:00] just say that, well, biology does
+[0:32:02] complex things in novel circumstances.
+[0:32:04] We need to be able to predict. We need
+[0:32:05] to be able to um not be surprised
+[0:32:08] and be able to to understand uh in
+[0:32:10] particular the cost of various
+[0:32:12] competencies, right? What what when did
+[0:32:14] when did we pay the cost of of of uh of
+[0:32:17] producing a good xenobot? Because it
+[0:32:19] wasn't designed by us. It wasn't uh
+[0:32:21] trained by us and it wasn't selected by
+[0:32:24] anybody to be a good um but to be a good
+[0:32:26] xenobot. What else is left? And so
+[0:32:28] and so this is this is a research
+[0:32:29] program um that comes from the to you
+[0:32:31] know, we're
+[0:32:33] pointing into the future.
+[0:32:34] Um but uh what I want to do now is is is
+[0:32:37] transition to uh away from from biology
+[0:32:40] a little bit and start looking at uh
+[0:32:42] transitions to
+[0:32:44] uh what uh what people call um machines
+[0:32:46] and so on. And so the idea is that uh
+[0:32:50] problem solving is is is certainly key
+[0:32:52] to intelligence. So how do you meet your
+[0:32:54] goals? But but so is the choosing of
+[0:32:56] novel goals and and when we call that
+[0:32:57] creativity and so this this idea of if
+[0:32:59] you if you can't meet the normal goals,
+[0:33:01] you know, xenobots can't reproduce in
+[0:33:03] the normal frog-like fashion, but
+[0:33:06] they've found a way around that.
+[0:33:07] Kinematic replication allows them to
+[0:33:08] make copies without um doing the usual
+[0:33:10] thing.
+[0:33:11] So so this is interesting. So
+[0:33:13] so so let's talk about creativity
+[0:33:15] because creativity is one of those
+[0:33:16] things that people usually use to try to
+[0:33:19] draw a uh a firm line between between
+[0:33:22] biologicals and machines. So mo most
+[0:33:24] people will say something like, well, I
+[0:33:26] I I'm definitely more than the the
+[0:33:27] mechanical laws of biochemistry because
+[0:33:29] I have intuitions, I have creative or
+[0:33:31] whatever, algorithmic algorithmic um
+[0:33:34] uh machine paradigms don't don't tell
+[0:33:36] the story of of the human mind.
+[0:33:38] And so so so um recently Barry Kaufman
+[0:33:41] and I wrote a paper on on on genius and
+[0:33:43] creativity all the way down including in
+[0:33:45] the in the biologicals. And I like I
+[0:33:47] like this quote from Schopenhauer who
+[0:33:49] says uh talent is like the marksman who
+[0:33:51] hits a target that others can't reach.
+[0:33:53] Genius is the marksman who hits a target
+[0:33:55] which others can't see. So you could
+[0:33:57] imagine that when you're dealing with
+[0:33:58] with planaria, I mean, they're they're
+[0:34:00] amazing. You can cut them into pieces,
+[0:34:02] but what they do is become other become
+[0:34:04] normal planaria, right? So so they're
+[0:34:05] really good at at at achieving this
+[0:34:07] particular goal. Xeno xenobots and
+[0:34:09] anthrobots are are showing you something
+[0:34:10] else. They're showing you uh the ability
+[0:34:12] to deal with novel circumstances in ways
+[0:34:15] that no one ever saw coming. They they
+[0:34:17] they achieved a different you know, set
+[0:34:18] of set of states. And so
+[0:34:21] uh biology is amazing at this and uh
+[0:34:24] uh this is a paper um with with with Ben
+[0:34:26] Hartl where where we were looking at
+[0:34:29] tools from machine learning that help us
+[0:34:30] understand the creativity. The idea that
+[0:34:33] when information is compressed into the
+[0:34:35] genome of an egg, which is the hardware
+[0:34:36] spec, that that that's that's a um an
+[0:34:39] algorithmic process, but the but the
+[0:34:41] decoding because you lose information,
+[0:34:43] right? You you you have to interpret the
+[0:34:45] the information and the egg has to be
+[0:34:46] interpreted by the cellular collective.
+[0:34:48] That decoding process is fundamentally
+[0:34:51] creative. It's like the difference
+[0:34:52] between taking a derivative and an
+[0:34:53] integral, right? The one you just follow
+[0:34:55] rules, turn the cranks, and you're done.
+[0:34:56] The other one, you have to you have to
+[0:34:59] have some kind of intuition about how to
+[0:35:00] do it and there's different ways. And
+[0:35:03] and you've lost information. You've
+[0:35:04] you've gotten rid of a lot of the
+[0:35:05] redundancies and so so now this process
+[0:35:09] is creative and most of the time with
+[0:35:11] standard development it works the normal
+[0:35:12] way, but if you make changes it's
+[0:35:14] perfectly capable of reinterpreting that
+[0:35:16] same information using the genetic
+[0:35:18] affordances it has in other ways and
+[0:35:20] doing other things. So that's the that's
+[0:35:21] the creativity of of of of of biology
+[0:35:24] that evolution has insisted on from day
+[0:35:26] one. Why? Because the biological
+[0:35:28] material is unreliable. It's it's
+[0:35:30] fundamentally much less reliable than
+[0:35:31] the stuff we make machines out of.
+[0:35:34] Because we do a lot of a lot of
+[0:35:36] redundancy and error correction and we
+[0:35:38] separate the the you know the the layers
+[0:35:40] abstraction layers and so on and and
+[0:35:42] biology is is just messy and and and you
+[0:35:44] you know you're going to be mutated. You
+[0:35:46] you know you'll never know how many
+[0:35:47] copies of any molecule you actually
+[0:35:48] have. And so and so
+[0:35:51] this the the
+[0:35:52] the fact of an unreliable medium drives
+[0:35:54] the the need for creative interpretation
+[0:35:56] all the time. And so now the question
+[0:35:58] becomes, all right, so so maybe maybe
+[0:35:59] biology is amazing at this and maybe
+[0:36:01] that's what makes biology different from
+[0:36:03] so-called machines.
+[0:36:04] But of course we know that biology and
+[0:36:06] technology are highly interoperable. So
+[0:36:08] now you can start thinking to yourself,
+[0:36:10] okay, well,
+[0:36:11] we have we have you know sort of
+[0:36:12] biological creatives that that are have
+[0:36:14] intuitions and and they can search
+[0:36:16] problem spaces in in remarkably sort of
+[0:36:20] make remarkable leaps and and and so on.
+[0:36:22] But but we know that you can and in fact
+[0:36:24] there are already cyborgs walking
+[0:36:27] around, people that are that are sort of
+[0:36:28] combinations of the biological and
+[0:36:30] certain technological inputs. And and I
+[0:36:32] think I think it would be very very
+[0:36:33] strange if fundamentally what happened
+[0:36:35] is that they just sort of progressively
+[0:36:37] lost the ability for for for intuitive
+[0:36:40] thought. Like we have to ask ourselves,
+[0:36:41] what does this what does this actually
+[0:36:43] what does this actually mean for
+[0:36:45] creative problem solving
+[0:36:47] uh when you start to combine biology and
+[0:36:49] um and and and technology.
+[0:37:01] and what not as humans we have to ask
+[0:37:03] ourselves how how we got here both
+[0:37:05] evolutionarily and developmentally but
+[0:37:07] there's another continuum here so both
+[0:37:08] in biological and technological
+[0:37:10] modifications humans are already and are
+[0:37:13] going to increasingly be modifying
+[0:37:16] themselves and so what does that mean
+[0:37:17] for our goal directedness does it just
+[0:37:19] suddenly wink out and we become
+[0:37:21] algorithmically describable again and
+[0:37:23] just become become machines or or what
+[0:37:25] this is this is important because so so
+[0:37:28] on the societal level it's not what's
+[0:37:30] going on with the language models versus
+[0:37:32] us it's it's this you know it's your
+[0:37:33] neighbor who's going to have some
+[0:37:34] percentage of their of their brain
+[0:37:36] uh replaced with new technology and how
+[0:37:38] you relate to them and and and and and
+[0:37:40] so on and so the last just the last
+[0:37:42] couple of minutes I just want to show
+[0:37:43] you um some of the technologies that we
+[0:37:45] made so so this this is this is what
+[0:37:48] what happens with a very simple passive
+[0:37:50] prosthetic so this is the answer to the
+[0:37:52] question of
+[0:37:53] what what would you have to do to make
+[0:37:55] your your your shy slow reptile pet to
+[0:37:58] be like a cat turns out not much at all
+[0:38:01] you don't have to evolve it you don't
+[0:38:02] have to do any kind of neuro engineering
+[0:38:04] this guy put the turtle on the little
+[0:38:06] skateboards a passive prosthetic and and
+[0:38:08] immediately unlocked this this this
+[0:38:10] whole new way of life where the turtle
+[0:38:12] can keep up with the cat and and wants
+[0:38:14] to play and chase him and and and so on.
+[0:38:16] So so when we do this when we make
+[0:38:19] either either when we make prosthetics
+[0:38:21] or when we serve as prosthetics such as
+[0:38:24] when when when we we are the tools that
+[0:38:26] create the xenobots and anthrobots and
+[0:38:28] these things what we're doing is uh
+[0:38:32] creating novel systems for investigating
+[0:38:34] the different kinds of goal states that
+[0:38:36] are available to us this this this space
+[0:38:38] of of possible goal states we can we can
+[0:38:40] sort of peek into that space using
+[0:38:42] different kinds of
+[0:38:44] different kinds of novel novel novel
+[0:38:46] beings so I just want to introduce you
+[0:38:48] to one that we have and and and sort of
+[0:38:50] start thinking philosophically about
+[0:38:52] what it means.
+[0:38:53] This is
+[0:38:55] this is this is a device that is
+[0:38:57] basically to my knowledge the first of
+[0:39:00] its kind, although I'm sure there will
+[0:39:01] be lots more. It's an embodied AI that
+[0:39:03] works in the field of synthetic
+[0:39:05] morphology. So it has a it has a brain
+[0:39:07] which consists of AI that was built in
+[0:39:10] the Josh Bongard's lab. It it consists
+[0:39:12] of a body that was put together
+[0:39:17] with
+[0:39:19] Doug Blackiston and and Sam Bielawski
+[0:39:21] and and so on
+[0:39:22] that actually is able to carry out
+[0:39:24] experiments on frog cells and it makes
+[0:39:27] xenobots. So this is what it looks like
+[0:39:29] and it does the whole cycle from having
+[0:39:32] a making a hypothesis about what stimuli
+[0:39:35] would have to It's not a 3D printer. It
+[0:39:36] makes stimuli
+[0:39:39] makes hypotheses about stimuli that it
+[0:39:41] would have to give to xenobot cells and
+[0:39:43] here it can do optical, electrical,
+[0:39:46] temperature, vibration, chemicals,
+[0:39:48] whatever. It it it makes a hypothesis.
+[0:39:50] Then it then it literally creates the
+[0:39:53] bots out of those.
+[0:39:56] Applies the stimuli and then evaluates
+[0:39:58] what happened, the behavior, the form,
+[0:39:59] the function and then goes back so that
+[0:40:01] the whole loop of science, right?
+[0:40:02] Hypothesis testing and then revision of
+[0:40:04] hypothesis
+[0:40:06] which by the way is also the loop of
+[0:40:07] behavior where where you anticipate
+[0:40:10] what's going to happen, you carry out an
+[0:40:12] action and then you revise your world
+[0:40:13] model as as to what what just happened.
+[0:40:16] Same same loop. And
+[0:40:18] it it is it is able to it is able to
+[0:40:21] learn and and and and do better
+[0:40:23] experiments in the future than it than
+[0:40:24] it did in the past.
+[0:40:26] So what I think is really interesting
+[0:40:27] about this is that it challenges to to
+[0:40:29] to think about these prosthetics and and
+[0:40:31] everything else in new ways. First of
+[0:40:33] all, so so what is really mom bot? Well,
+[0:40:36] the most obvious thing it is is that
+[0:40:37] it's a platform. It's the center of this
+[0:40:39] bow tie between human scientists and
+[0:40:41] cellular collective intelligences. It's
+[0:40:43] an example of the thing Atusa showed
+[0:40:45] you, which is the device to try and get
+[0:40:47] communication going between two beings.
+[0:40:49] It helps us as as humans learn and crack
+[0:40:52] the morphogenetic code so that we can
+[0:40:53] communicate goals to the xenobot cells.
+[0:40:56] So that someday you could say, okay, I
+[0:40:58] want a thing shaped like this and I want
+[0:40:59] it to go out and collect you know, nasty
+[0:41:01] chemicals from the environment and then
+[0:41:03] come back and then then what not.
+[0:41:05] Okay, so so it's a communications
+[0:41:07] interface between us and the frog cells.
+[0:41:10] But it's also an AI that that explores
+[0:41:14] anatomical morphospace. It doesn't it's
+[0:41:16] embodied. It doesn't move in in 3D space
+[0:41:19] in our lab, but it does move in
+[0:41:20] anatomical morphospace using the frog
+[0:41:22] cells as the front end interface. So
+[0:41:24] just like our mind has retina and it has
+[0:41:26] you know, your your your hands and and
+[0:41:28] and so on you by by which you can
+[0:41:30] explore the three-dimensional space
+[0:41:32] mom bot is is a being that is using the
+[0:41:35] frog cells to explore anatomical space,
+[0:41:37] right?
+[0:41:38] And then the third thing I think so so
+[0:41:40] I'm sure there are other
+[0:41:41] interpretations, but but but here's
+[0:41:42] another one. The mom bot is a prosthetic
+[0:41:44] that the frog cells are using to give
+[0:41:46] themselves new abilities because
+[0:41:48] depending on what the what the what the
+[0:41:50] what the xenobots do, the mom bot is
+[0:41:52] going to do new experiments next, right?
+[0:41:54] So so the behavior of the mom bots
+[0:41:55] actually changes what happens to them
+[0:41:57] next. And I'm not saying there's any
+[0:41:58] long-term planning or or or you know,
+[0:42:00] the the xenobots are tricking the mom
+[0:42:02] bot into doing specific things. I'm not
+[0:42:04] claiming any of that. I'm just saying
+[0:42:05] there is a there is a loop in which you
+[0:42:07] can you can see a bidirectional uh
+[0:42:11] uh uh
+[0:42:12] set of
+[0:42:13] set of influences between these two
+[0:42:15] alien systems that allow each one of
+[0:42:18] them to see themselves as the causal
+[0:42:19] agent doing things and the other and the
+[0:42:22] and the other the the other system is
+[0:42:23] part of the world that they're that
+[0:42:25] they're interacting with.
+[0:42:26] So um I'm going to stop here and just to
+[0:42:28] summarize the following. Here's here's
+[0:42:30] what I think about this whole research
+[0:42:31] program altogether. Um
+[0:42:33] the the most important thing is that
+[0:42:34] goals are not magic. They're not to be
+[0:42:36] avoided. They're a useful architecture
+[0:42:37] which which humans really got a handle
+[0:42:40] on with cybernetics since the 40s, but
+[0:42:42] evolution's known about this for a
+[0:42:44] really long time.
+[0:42:45] We now have tractable examples of
+[0:42:47] evolutionarily standard goal states and
+[0:42:49] several different problem spaces. Uh we
+[0:42:52] have model systems for biological
+[0:42:54] creativity. So not only different ways
+[0:42:57] to uh reach default goals, so standard
+[0:42:59] intelligence, but also for choosing
+[0:43:01] novel goals, which I think is kind of a
+[0:43:03] level a level above that.
+[0:43:04] The bioelectric and other interfaces
+[0:43:06] that um you heard about today
+[0:43:08] uh enable strategies for regenerative
+[0:43:10] medicine across injury, cancer, birth
+[0:43:12] defects, aging, and bioengineering. And
+[0:43:14] that's because once you know about them,
+[0:43:16] you can rewrite goals. You can help the
+[0:43:18] system with its navigation policies, not
+[0:43:20] by micromanaging outcomes, which is I
+[0:43:23] think unfeasible for most problems that
+[0:43:25] we care about.
+[0:43:26] And most important,
+[0:43:27] I think that characterizing goal
+[0:43:28] directedness is a two way IQ test,
+[0:43:31] right? It's it's a two way IQ test of
+[0:43:33] creativity and problem solving for for
+[0:43:35] for us as scientists uh as as well as
+[0:43:37] for for the system that you hope to
+[0:43:39] understand because because we have a lot
+[0:43:41] of mind blindness and if you if you
+[0:43:43] can't figure out how to how to see the
+[0:43:45] system's goal directed intelligence, it
+[0:43:48] it might be really low or it might be
+[0:43:50] that you just aren't you know we we're
+[0:43:51] just not good enough at at seeing it.
+[0:43:53] And so the the future of this research
+[0:43:55] program is among among other things
+[0:43:58] uh figuring out the space of possible
+[0:44:00] goal states and figuring out why certain
+[0:44:02] embodiments draw which particular goal
+[0:44:05] states and and other things from that
+[0:44:06] space. And if anybody's interested in
+[0:44:08] that, there's a whole symposium that
+[0:44:09] that we've been running on various views
+[0:44:12] of of how to do that. So I'll stop here.
+[0:44:14] I want to thank all the people who first
+[0:44:16] and foremost who spoke today and all the
+[0:44:18] past folks who did some of the work that
+[0:44:20] I showed you today. This is Josh
+[0:44:22] Bongard's team and
+[0:44:24] and Doug Blackiston who worked on the
+[0:44:25] mombot mombot creation project and lots
+[0:44:28] of other collaborators across across the
+[0:44:30] years. And of course, I would thank you
+[0:44:32] to the JTF for supporting all this
+[0:44:34] stuff. So I'll stop

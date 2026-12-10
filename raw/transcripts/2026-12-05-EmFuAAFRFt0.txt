@@ -1,0 +1,698 @@
+[0:00:01] So yeah. So if anybody has questions,
+[0:00:02] please speak up. If you have a question
+[0:00:04] for a specific person, just try to say
+[0:00:06] who you're addressing it to. Otherwise,
+[0:00:08] just just say and then whoever is
+[0:00:10] inspired can respond.
+[0:00:27] >> I have a question. Oh, sorry. Dan.
+[0:00:31] >> Sorry, who was it? Who was that? I
+[0:00:32] didn't see.
+[0:00:34] Oh, Dan. Go for it, Dan.
+[0:00:35] >> Oh, okay. I'm video and I'm vocal. Okay,
+[0:00:38] good.
+[0:00:39] So
+[0:00:40] I have a question. It's a little bit
+[0:00:42] long-winded and I didn't apologize for
+[0:00:43] that. I hate long-winded questions, but
+[0:00:45] here here we go.
+[0:00:47] So here's my summary of the bot work, of
+[0:00:49] the xenobot work, and you can object to
+[0:00:52] it later. Just let me get through it to
+[0:00:53] start with.
+[0:00:55] So, if some goal state, some
+[0:00:56] higher-level tissue or organ
+[0:00:58] organization deploys various
+[0:01:00] self-organizing properties of the
+[0:01:02] lower-level units
+[0:01:04] to get what it wants to get to the goal
+[0:01:05] states
+[0:01:07] and if you place those lower-level units
+[0:01:09] in some new environment, the
+[0:01:11] self-organizing powers that they've had
+[0:01:13] all along get deployed in new and
+[0:01:15] interesting ways. That's my
+[0:01:17] one-paragraph summary of the bot work,
+[0:01:19] and we can come back to that whether
+[0:01:20] that's good enough or not.
+[0:01:23] So here's the analogy I want to explore
+[0:01:25] with.
+[0:01:26] I want you to compare children in a
+[0:01:28] classroom whose They're the
+[0:01:30] self-organizing units. They're self-
+[0:01:32] They're organized by an adult at a
+[0:01:34] higher level. They are preprogrammed,
+[0:01:36] preadapted to behave well in that
+[0:01:38] environment.
+[0:01:40] Turn them loose on the playground at
+[0:01:41] recess, and they're in another
+[0:01:43] environment that they are preadapted to
+[0:01:45] deal with, except it's a different
+[0:01:47] subroutine of some kind within them that
+[0:01:49] enables them to be directed by their
+[0:01:50] peers.
+[0:01:52] In either case, both the goal states
+[0:01:54] were preadapted. They were sort of built
+[0:01:56] into the process by
+[0:01:58] I don't know if it was evolution
+[0:01:59] socialization it doesn't matter in this
+[0:02:01] case.
+[0:02:02] So now we're going to take them, we're
+[0:02:03] going to put them on a desert island and
+[0:02:05] they don't run around and play and they
+[0:02:07] don't behave properly. They become Lord
+[0:02:09] of the Flies
+[0:02:11] the result is and here's what the
+[0:02:13] wording I'm using here is going to be
+[0:02:15] critical.
+[0:02:16] Their behavior is based on my reading of
+[0:02:18] the book ordered,
+[0:02:20] organized, complex, really interesting,
+[0:02:24] but not functional.
+[0:02:25] No goal state at least initially no goal
+[0:02:28] state. And I invite any of the xenobot
+[0:02:32] people to respond Hala, Pi, Atusa, Mike,
+[0:02:35] anybody.
+[0:02:40] >> Does anybody anybody [clears throat]
+[0:02:41] else want to say anything about that?
+[0:02:48] I mean I guess I guess what I would say
+[0:02:50] is
+[0:02:51] uh that I don't really disagree with any
+[0:02:54] of that. I think I think that's that's
+[0:02:55] reasonable. I think that um
+[0:02:57] uh
+[0:02:58] claiming that they have no goal state
+[0:03:01] may may be true, but I think uh maybe a
+[0:03:04] child psychologist would tell you that
+[0:03:06] actually the reason they're doing all
+[0:03:08] that stuff is because they are
+[0:03:10] optimizing
+[0:03:11] for some kind of you know some kind of
+[0:03:14] drives and needs and what not. I don't
+[0:03:16] know. It could also turn out that the
+[0:03:19] collective, the group itself may have
+[0:03:22] you know groups of things can have can
+[0:03:24] have goals that none of the individuals
+[0:03:26] have. There's a cellular version of this
+[0:03:28] which is one of my favorite examples
+[0:03:30] where you you have cells in an electric
+[0:03:32] field and the cells themselves go to the
+[0:03:33] positive end. If you chop them into
+[0:03:35] pieces, all the pieces love to go to the
+[0:03:36] negative end, right? But but you put
+[0:03:38] them to you know so so all the
+[0:03:39] components want one thing. You put them
+[0:03:40] together, bang it does the exact
+[0:03:42] opposite. So so the the group might have
+[0:03:44] might have goals that we don't know. I
+[0:03:46] mean, the only, the only thing I would
+[0:03:47] add to, to what you said is that
+[0:03:50] finding,
+[0:03:51] finding goals and figuring out whether
+[0:03:54] it is, it is exploration and play or
+[0:03:56] whether there is some particular thing
+[0:03:59] they're trying to get to, is really not
+[0:04:00] trivial, and it's a difficult
+[0:04:02] experimental problem that you have to do
+[0:04:04] to see if.
+[0:04:05] >> Yeah.
+[0:04:05] >> find them.
+[0:04:07] >> So the, the meta point was that goals
+[0:04:08] come from outside somewhere, and in the
+[0:04:11] case of the evolved ones, that comes
+[0:04:12] from the ecological environment in which
+[0:04:14] the behavioral patterns were evolved. If
+[0:04:17] they're placed in a wholly new
+[0:04:18] environment that
+[0:04:20] that was never seen in the course of
+[0:04:22] evolution and their internal
+[0:04:23] self-organizing properties are deployed
+[0:04:25] in that environment,
+[0:04:27] the result the first
+[0:04:29] the first blush, the first look at it is
+[0:04:31] chaos.
+[0:04:33] Um, with all these interest, chaos
+[0:04:34] within the interesting property of being
+[0:04:36] interesting and ordered and complex and
+[0:04:38] all that stuff, it can acquire a goal
+[0:04:40] state if it turns out to do something
+[0:04:42] useful for the group over some
+[0:04:43] evolutionary history, which could be a
+[0:04:45] short
+[0:04:46] history the length of a developmental
+[0:04:47] program that could be that, that short.
+[0:04:50] But there has to be an outside outside
+[0:04:52] bigger than the individual
+[0:04:54] um
+[0:04:55] process that goes on there. I think
+[0:04:58] >> Yeah I mean I mean I'm I'm all for that.
+[0:05:00] Uh I I'll tell you something else that's
+[0:05:01] that's kind of weird. Uh this um uh I I
+[0:05:04] didn't have a chance to show it all all
+[0:05:06] this stuff today, but uh this
+[0:05:08] counterfactual ecology thing. So so one
+[0:05:10] thing you can do is you can take the
+[0:05:11] properties of the xenobots, so let's say
+[0:05:13] the gene the transcriptome and the there
+[0:05:15] be various behaviors,
+[0:05:16] and you can try to work backwards and
+[0:05:18] infer if these things had evolved, what
+[0:05:21] would have been the the world what
+[0:05:24] what's the xenobot home world? What's
+[0:05:25] the anthrobot home world? You can do
+[0:05:27] that. And when you do that, something
+[0:05:28] very interesting happens because it's
+[0:05:30] and so this is like late breaking data,
+[0:05:31] so take it with a grain of salt. None of
+[0:05:33] this has been peer reviewed. But what I
+[0:05:35] what I see is is the following.
+[0:05:37] If if if you if you take that data set,
+[0:05:41] you you take 80% of it, you use it to
+[0:05:43] infer this this this home world, you
+[0:05:45] hold out the 20% that you ask it to
+[0:05:47] predict what else, you can you can with
+[0:05:50] high statistical significance
+[0:05:52] fish out the other the other you can
+[0:05:54] make predictions about what it hasn't
+[0:05:55] seen, and you do that in a rotation and
+[0:05:57] it and it you know it and it works.
+[0:05:59] >> Right.
+[0:05:59] >> So what's interesting there is is uh to
+[0:06:02] ask about the ontological status of the
+[0:06:04] world you just inferred because it isn't
+[0:06:05] this world. I mean, it's not terribly
+[0:06:07] far off, but but it's different. It's
+[0:06:09] different than this one. And so what
+[0:06:11] you've got then, but but neither is it
+[0:06:12] some random fantasy that you just made
+[0:06:14] out because it that's actually quite
+[0:06:15] well matched to this creature that
+[0:06:17] you're looking at. So so what is it? Um
+[0:06:20] my my current guess at it is the
+[0:06:22] following.
+[0:06:23] Uh I don't think it's a I don't think
+[0:06:25] it's a historical thing. I think it's
+[0:06:27] the future that these uh that these
+[0:06:28] xenobots or and anthropods are getting
+[0:06:30] ready for. There are some there is some
+[0:06:32] sort of uh priors that cause them to
+[0:06:35] pick out a specific world model out of
+[0:06:38] all the possible different things they
+[0:06:39] could have gotten ready for. And when
+[0:06:41] and this this relates to the thanato
+[0:06:43] transcriptome and some interesting
+[0:06:44] things that happens when organisms die
+[0:06:46] and the cells crank up uh various gene
+[0:06:48] expression programs.
+[0:06:50] They have an expectation of the future
+[0:06:52] of of of some environment they're going
+[0:06:54] to end up in. And and it's a coherent
+[0:06:56] expectation that that is not just a
+[0:06:58] random set of genes, but actually allows
+[0:06:59] you to predict what else you know
+[0:07:02] sensible other components that they're
+[0:07:03] turning on.
+[0:07:04] And I think the engineers look as
+[0:07:07] engineers we look at that and we say
+[0:07:08] great, what we're going to do is try to
+[0:07:10] manipulate those priors so they get
+[0:07:12] ready for a world that we want them to
+[0:07:14] um to operate in, whether it's space
+[0:07:15] exploration or cleaning up the
+[0:07:16] environment or whatever. But as as
+[0:07:18] evolutionary and and cognitive
+[0:07:20] biologists you can look at that and you
+[0:07:21] say why why why that world? Why why did
+[0:07:24] you decide that that's where you're
+[0:07:25] going after the after the frog embryo
+[0:07:26] disappears or the human is gone that
+[0:07:29] that's where you think you're going.
+[0:07:30] Why? And so why not something else? And
+[0:07:32] so I think that's that's really that you
+[0:07:34] know that that's what I think about.
+[0:07:36] >> Well, it sounds like you're
+[0:07:36] bootstrapping up potential uses for
+[0:07:39] these things from their current
+[0:07:40] capabilities in these novel
+[0:07:41] environments. And that sounds great to
+[0:07:43] me. If you if you can do it, I'm
+[0:07:45] skeptical that it can be done in the
+[0:07:47] cases of the most creative behavior. You
+[0:07:50] will never be able to I'm going to make
+[0:07:52] a prediction here. You will never be
+[0:07:53] able to see the potentially functional
+[0:07:55] futures for it. If it's not if you can
+[0:07:58] foresee it, it's because the the the
+[0:08:00] range of its behavior is really rather
+[0:08:02] limited. Just a prediction. Could be
+[0:08:04] wrong.
+[0:08:05] >> I I I agree with that and my message for
+[0:08:07] for for my team when we're doing this
+[0:08:09] stuff don't, you know, don't tell the
+[0:08:11] bots what to do. Let let them tell you
+[0:08:13] because because I could not have told
+[0:08:15] you. I mean it's it's weird because the
+[0:08:17] for example for the anthrobots the
+[0:08:18] healing thing
+[0:08:19] that isn't experiment 82 out of 100
+[0:08:22] things we tried. That's the first thing
+[0:08:23] we tried. So, you know, for whatever
+[0:08:25] reason I kind of had a gut feeling that
+[0:08:26] this would work and which is why we
+[0:08:27] tried it but man who who who could have
+[0:08:29] told you that that's what you're that
+[0:08:31] that's what you're you know the tracheal
+[0:08:32] cells are are are doing. So, I agree
+[0:08:34] with you that trying to guess ahead of
+[0:08:36] time is going to really constrict what
+[0:08:38] what we can find.
+[0:08:39] You know, I agree with that.
+[0:08:41] I think David I think you were next.
+[0:08:45] >> So, I want to go back to the example of
+[0:08:48] the kids running around on the desert
+[0:08:50] island or wherever um and
+[0:08:53] I agree with the point that Dan made
+[0:08:56] that
+[0:08:57] initially
+[0:08:59] you do not whether what they're doing is
+[0:09:01] random.
+[0:09:03] Um,
+[0:09:04] but it seems to me that they eventually
+[0:09:07] they can settle down into a goal state.
+[0:09:09] Um, that that that this behavior can
+[0:09:11] settle down into some goal state, and
+[0:09:13] that's when you would know when when
+[0:09:15] you'd had you'd observed this over time
+[0:09:17] and you could do some experimental
+[0:09:19] manipulations to figure out whether they
+[0:09:20] keep on returning to this goal state and
+[0:09:23] whether this tries to be maintained. But
+[0:09:25] I would say initially it's random.
+[0:09:28] And I would also say that
+[0:09:31] these different goal states might be
+[0:09:33] characterized mathematically by the
+[0:09:36] system you're working with. It might be
+[0:09:38] that the system can only organize itself
+[0:09:40] in certain sorts of shall we say stable
+[0:09:43] attractors or whatever stable parts of
+[0:09:46] the system that it can settle down into
+[0:09:48] and it can go on different paths. But
+[0:09:51] you're I think you're right Dan
+[0:09:52] initially when you just see the behavior
+[0:09:55] you don't know where it's going then. It
+[0:09:57] just seems to be all random at that
+[0:09:59] point.
+[0:10:01] >> And it could be highly pathological.
+[0:10:04] The goal state could be highly
+[0:10:06] pathological.
+[0:10:08] >> Yeah.
+[0:10:08] >> Hopefully it is.
+[0:10:10] [laughter]
+[0:10:11] >> I mean
+[0:10:11] >> a goal state is good or not
+[0:10:14] >> Yeah.
+[0:10:15] >> is from the perspective of
+[0:10:18] the body or society or some other kind
+[0:10:22] of larger
+[0:10:24] you know, normative if you want to say
+[0:10:26] uh system.
+[0:10:29] >> Yeah, there's a there's a there's a good
+[0:10:30] example of that in the um in the
+[0:10:33] uh the death mills of ants, right? So,
+[0:10:35] so the individual ants have the goal
+[0:10:36] state of following the guy in front of
+[0:10:37] you. But, but if they sort of lock into
+[0:10:39] a circle, then you get this enormous
+[0:10:41] thing that just kind of goes around and
+[0:10:42] around until everybody drops dead. And
+[0:10:44] the, the, you know, the, the, the
+[0:10:45] collective is, is going nowhere, but the
+[0:10:47] individual is like, "I'm, almost, you
+[0:10:48] know, I'm doing it." I've got it. Yeah,
+[0:10:50] so that that can certainly happen.
+[0:10:53] Um Helli.
+[0:10:56] >> Yeah.
+[0:10:56] These are all really interesting um
+[0:11:00] you know, thoughts. I was just thinking,
+[0:11:02] like, in terms of, like, a neurobot,
+[0:11:04] when I'm thinking, what a neuro what is
+[0:11:06] the goal of a neurobot? And I don't have
+[0:11:08] an answer to that, but, uh,
+[0:11:10] in this case, could it be that
+[0:11:13] individual
+[0:11:14] cells, elements of it that are,
+[0:11:17] you know, they're put together in this
+[0:11:19] kind of configuration? Uh, so, Mike,
+[0:11:21] you're giving this example that maybe,
+[0:11:22] like, the goal of an individual might be
+[0:11:24] different from the goal of a collective,
+[0:11:26] but then again, there's this other
+[0:11:28] alternative where the goal of a
+[0:11:30] collective is kind of determined by the
+[0:11:33] superposition of the goal of all these
+[0:11:35] different individuals,
+[0:11:37] um
+[0:11:39] that, that make up that
+[0:11:42] neurobot, right?
+[0:11:44] Um and how we can like maybe that one is
+[0:11:48] a little more
+[0:11:50] tractable if we know like what does a
+[0:11:52] neuron want
+[0:11:55] and let's say determine that and say
+[0:11:57] okay, a neuron wants something to
+[0:11:59] connect to and communicate to. I don't
+[0:12:01] know, maybe that's its goal uh and then
+[0:12:03] like start from there and try to do some
+[0:12:06] kind of uh
+[0:12:08] I don't know, complicated models to see
+[0:12:11] what is the collective.
+[0:12:12] And where does the collective end up?
+[0:12:15] >> Yeah.
+[0:12:15] >> So, can I jump in here?
+[0:12:18] >> Go for it.
+[0:12:18] >> Yeah, so Hala, that's a great insight. I
+[0:12:21] think it raises a question that's we
+[0:12:24] haven't yet addressed in the in the
+[0:12:25] discussion section here. Is any old
+[0:12:27] attractor, any old attractor that the
+[0:12:30] that the organized elements fall into?
+[0:12:33] Is that going to be a goal state? Are
+[0:12:34] you going to be comfortable calling that
+[0:12:36] a goal state? I think I am, but I don't
+[0:12:38] not sure about most of the people in
+[0:12:40] this room.
+[0:12:42] >> Yeah, I feel like I tend towards
+[0:12:44] thinking that I agree with you, but
+[0:12:47] I haven't like I haven't really thought
+[0:12:49] deeply about all these questions.
+[0:12:51] >> Yeah.
+[0:12:53] >> I mean, I think what I would say is
+[0:12:55] there are there are degrees of goals.
+[0:12:57] There are there's a there's a spectrum
+[0:12:58] here. So, there is what what what I
+[0:13:01] think is the most interesting kind of
+[0:13:02] system is when the goal state is
+[0:13:05] independently rewritable from without
+[0:13:08] without changing the rest of the
+[0:13:09] hardware. And so, if the attractor if
+[0:13:11] the system is such that you you can't
+[0:13:13] possibly change the attractor without
+[0:13:15] basically remaking the system, that's a
+[0:13:18] very low level. I would still call that
+[0:13:19] a goal, but I would say that's a very,
+[0:13:21] you know,
+[0:13:22] that's a very low type of goal. But if
+[0:13:24] you have one like your thermostat where
+[0:13:25] it's actually you can actually re you
+[0:13:27] can actually change the set point
+[0:13:28] without having to go down and rewire
+[0:13:30] your whole, you know, heating plan, that
+[0:13:32] that's a that's a that's a much better
+[0:13:34] kind of goal. And you can have the next
+[0:13:35] version of thermostat who can actually
+[0:13:37] learn and say, you know what, you keep
+[0:13:38] changing the thing every day at 5:00 you
+[0:13:40] keep changing the to the temperature.
+[0:13:41] I'm going to I going to anticipate that.
+[0:13:43] And then you have the next thing which
+[0:13:44] is some sort of allostatic thing that
+[0:13:46] says, stop messing with it. You're
+[0:13:47] wasting too much energy. I'm going to
+[0:13:49] over overrule both both of you. So, so I
+[0:13:52] think I think I I'm comfortable putting
+[0:13:55] which which is which is why I've said
+[0:13:57] that even like least action kinds of
+[0:13:59] things which people say, yeah, but then
+[0:14:00] water rolling downhill is like
+[0:14:02] yeah, that's the basement version of
+[0:14:04] this, I think, right? I absolutely think
+[0:14:06] that's the basement version of this kind
+[0:14:07] of thing. But it quickly, you know, you
+[0:14:09] can start putting loops on it and it
+[0:14:11] quickly sort of gets more more
+[0:14:13] interesting.
+[0:14:14] You know?
+[0:14:16] And and I think, you know, to Ali's
+[0:14:17] point, like one of the things that that
+[0:14:19] I've been working on
+[0:14:20] is actually a math, and this is
+[0:14:22] something that Robert Robert and I will
+[0:14:24] will, I think, improve a lot, is is
+[0:14:26] making
+[0:14:28] defining some sort of math so that you
+[0:14:29] can start to define
+[0:14:32] the goals of larger systems from small
+[0:14:33] ones. So so so it's it's hard because
+[0:14:36] what's happening is that in a good like
+[0:14:38] like one thing biology is amazing at is
+[0:14:40] scaling up cognitive lycones, right? The
+[0:14:42] rocks aren't interesting because it only
+[0:14:44] only because they have the exact same
+[0:14:46] capabilities as the pieces of rock that
+[0:14:48] are inside them. They don't really scale
+[0:14:50] it. But biology every time you compose a
+[0:14:54] a subsystem you end up projecting goals
+[0:14:57] into new spaces. So the cognitive lycone
+[0:14:58] grows and and you start projecting you
+[0:15:00] start with cells that care about
+[0:15:01] physiological and metabolic things and
+[0:15:03] you end up with a collective that now
+[0:15:04] cares about bending and you know and and
+[0:15:07] things like that, right?
+[0:15:08] So so what what I've been doing is and
+[0:15:11] sort of very early days but
+[0:15:14] if we take seriously this idea that
+[0:15:16] embodiments are basically pointers to
+[0:15:18] behavioral policies then what you can do
+[0:15:20] is you have you have a set of pointers
+[0:15:22] for your parts. You put them together,
+[0:15:24] and there should be some kind of pointer
+[0:15:25] arithmetic or some sort of vector
+[0:15:27] multiplication or tensor or something
+[0:15:29] that then points that then ends up
+[0:15:30] combining to point into an entirely new
+[0:15:32] space in of of policies and and you. And
+[0:15:36] we should be able to to to tune that
+[0:15:38] that the whole thing so that you can
+[0:15:40] actually now start to say, "Okay, if I
+[0:15:41] combine right, the collective
+[0:15:43] intelligence thing if I combine these
+[0:15:44] pointers, what is my combined pointer
+[0:15:46] point to?" What is that policy? And I,
+[0:15:48] you know, we have we have some some
+[0:15:50] advances on that, but that's the that
+[0:15:52] that that the goal. And I don't I don't
+[0:15:53] I don't think we're going to be able to,
+[0:15:54] you know, as as has been pointed out,
+[0:15:56] like, the creativity is such that I
+[0:15:58] don't think we're going to be able to
+[0:15:59] see them all; but I do think that we can
+[0:16:01] do better than we do now, which is
+[0:16:02] almost nothing at this point.
+[0:16:05] >> On that point I think
+[0:16:07] could it be that it is the interactions
+[0:16:11] between these parts because I mean one
+[0:16:13] way to look at it is we are also made of
+[0:16:16] the same material as what the rocks made
+[0:16:17] of, right?
+[0:16:18] I mean,
+[0:16:19] the underlying chemical structure and
+[0:16:21] all that stuff,
+[0:16:23] you know, elements and all that stuff is
+[0:16:25] the same, but it's probably the how they
+[0:16:28] interact with each other
+[0:16:31] might scale might might might be
+[0:16:33] responsible for scaling those
+[0:16:35] light cones or goals.
+[0:16:37] >> Yeah, that's very good. That's another
+[0:16:38] thing that that that we've started
+[0:16:40] messing around with is
+[0:16:42] the what I've been I've been the the
+[0:16:43] policies that allow components to to
+[0:16:46] scale up goals. We've been calling that
+[0:16:48] cognitive glue in the sense of like what
+[0:16:50] are the policies that that allow the
+[0:16:52] parts to interact? And it turns out that
+[0:16:54] you can, you can, you can basically
+[0:16:56] treat the cognitive glue as yet another
+[0:16:58] agent and you can try to train that. And
+[0:17:00] you can ask the question of, okay, so if
+[0:17:02] I have some, some set of interfaces
+[0:17:04] whether it be between molecular networks
+[0:17:05] to make a cell or between cells to make
+[0:17:07] a, you know, an organism
+[0:17:09] you can start asking yourself what,
+[0:17:11] what, what, what are the properties of
+[0:17:12] that cognitive glue that will crank it
+[0:17:14] up or, conversely, suppress if you, you
+[0:17:16] know, you may not want new and, you
+[0:17:18] know, whimsical goals to arise in your
+[0:17:19] system.
+[0:17:21] You can yeah, I think I think you can
+[0:17:23] you can do that.
+[0:17:24] Yeah, Robert.
+[0:17:27] >> So, to
+[0:17:28] take a more of a broader view on this
+[0:17:30] fascinating discussion and on
+[0:17:33] the entire topic of goal directedness in
+[0:17:35] in systems that are
+[0:17:37] presumably sub personal or micro minds,
+[0:17:41] I I tend to wonder why, in our
+[0:17:44] intellectual no sphere, there is still
+[0:17:45] this recalcitrance towards attributing
+[0:17:48] goals or the fear of teleological
+[0:17:51] explanations and teleonomic mechanisms
+[0:17:54] or teleonomic attributions.
+[0:17:56] I
+[0:17:58] the probably the the the knee jerk
+[0:18:00] response is saying
+[0:18:02] resistance to vitalism,
+[0:18:04] resistance to pan psychism where we are
+[0:18:08] very afraid of as you said Mike in the
+[0:18:10] beginning of over attributing minds.
+[0:18:13] And
+[0:18:15] if I if I may use a metaphor, this is
+[0:18:17] not a question, it's more like a
+[0:18:18] comment, a meta comment.
+[0:18:20] There is the distinction between
+[0:18:22] exegesis and eisegesis. In exegesis you
+[0:18:25] draw meaning out of a text. In eisegesis
+[0:18:29] you embed meaning into something. Maybe
+[0:18:31] you might might read your personal
+[0:18:33] biases or your personal
+[0:18:34] beliefs into into a piece of text that
+[0:18:37] gets gives you that space. So in an
+[0:18:39] experiment where we probe the goal
+[0:18:41] directedness,
+[0:18:43] teleonomic character of of a system that
+[0:18:45] is sub personal, so it is not a an
+[0:18:48] individual in the human mind sense of an
+[0:18:51] individual, we are so paranoid at being
+[0:18:56] eisegetically minding that system that
+[0:18:58] we become eisegetically myopic about the
+[0:19:01] mind of that system.
+[0:19:03] And it it is an irony, I believe, that
+[0:19:07] that's because we are committing an
+[0:19:09] error
+[0:19:10] error of eisegesis. We believe goals or
+[0:19:15] not that we explicitly believe.
+[0:19:17] In the intellectual background of our
+[0:19:19] culture there is this view that goals
+[0:19:21] are some form of symbolic structure or
+[0:19:24] some compressed expression of a future
+[0:19:26] state where you say to yourself I need
+[0:19:29] to do something to achieve x, I need to
+[0:19:31] do y, x and z. So there is this human
+[0:19:34] projection of what a goal is for us, for
+[0:19:37] minds like us, and we think goals need
+[0:19:40] to be universally the same. And when we
+[0:19:42] ask what is the goal of a cell and we
+[0:19:44] see some goal directed behavior in in in
+[0:19:48] the policies chosen to achieve a certain
+[0:19:50] a certain set point as you call it miga
+[0:19:51] target morphology
+[0:19:53] and we think oh how how could that be
+[0:19:55] the goal of a single cell? That that
+[0:19:57] that doesn't make sense. That's we are
+[0:19:59] just anthropomorphizing here. Well, that
+[0:20:02] is because we think of goals in this
+[0:20:04] way, in this human sense in which I set
+[0:20:07] a goal for myself and then I do actions
+[0:20:10] for that goal and that goal is a
+[0:20:12] compressed statement of a future state
+[0:20:13] expressed in a symbolic language and I
+[0:20:15] have a cognitive representation of that.
+[0:20:17] But that just shows us that we are
+[0:20:19] eisegetically. We are reading our sense
+[0:20:22] of into other possibly alien definitions
+[0:20:26] of goals.
+[0:20:30] >> Yeah. I, I think I think that makes a
+[0:20:32] lot of sense, and I mean, I, I'm no, I'm
+[0:20:35] no psychologist, but, but just from what
+[0:20:37] I've personally noticed about various
+[0:20:39] people being unhappy with, with things
+[0:20:41] I've said in this, in this space for
+[0:20:43] years, I will just this, this is what my
+[0:20:46] amateur take is on, on why people are so
+[0:20:48] unhappy with this. There are two sets of
+[0:20:50] people that are unhappy and one is
+[0:20:52] actually far more
+[0:20:53] unhappy than the other. So the the
+[0:20:55] standard kind of the mainstream,
+[0:20:58] you know, sort of reductionist
+[0:21:01] folks,
+[0:21:03] they're unhappy with with it. But but
+[0:21:05] they're not, they're not really angry,
+[0:21:07] because what they say is, "You're going
+[0:21:09] to waste a lot of time, you're going to
+[0:21:10] waste a lot of time psychologizing
+[0:21:11] bricks, and you know, and trying to
+[0:21:13] psychoanalyze things that don't have
+[0:21:16] anything to be analyzed then, and that's
+[0:21:18] kind of stupid; you're going to waste a
+[0:21:19] lot of time." So that's that's what they
+[0:21:20] say.
+[0:21:21] On on the flip side however the organist
+[0:21:24] community has been
+[0:21:26] much more much more angry and and what's
+[0:21:29] going on there as far as I can tell is
+[0:21:31] that people do not want to enlarge the
+[0:21:34] club of things that deserve compassion.
+[0:21:36] So, basically, what's happening is
+[0:21:37] they're saying: "Look, you're going to
+[0:21:39] dissolve the distinction that we've been
+[0:21:41] fighting for for for hundreds of years
+[0:21:43] and prevent the mechanization of life."
+[0:21:45] And I, and I keep saying, I'm not
+[0:21:47] arguing for less minds. I'm, I'm not
+[0:21:49] trying to mechanize anybody. I'm saying,
+[0:21:50] I'm saying there aren't as many, or
+[0:21:52] maybe no machines at all, and it's, it,
+[0:21:54] there are a lot more minds than, than
+[0:21:55] you thought. And, and then, and then the
+[0:21:58] question is, "Well, if, if we open up
+[0:22:00] the doors like that, there isn't enough
+[0:22:02] for us." That, basically, there's, it's
+[0:22:03] a kind of like scarcity mentality with
+[0:22:05] respect to,
+[0:22:07] you know, the care and compassion,
+[0:22:08] whatever it, whatever it's going to be.
+[0:22:10] It, it's, it, it feels dangerous to open
+[0:22:13] up that, you know? It's, it's bad enough
+[0:22:14] as it is, right? We barely have enough
+[0:22:16] for, for, for each other, it would seem.
+[0:22:18] And so, this is, this is a much bigger
+[0:22:19] thing than just, "all, you're going to
+[0:22:21] waste a bunch of time with, you know,
+[0:22:22] stupid things that don't go anywhere."
+[0:22:24] Like, that's, that's a much more
+[0:22:24] dangerous thing, and I think that's
+[0:22:26] partly what's going on here. I think
+[0:22:28] that, that people, people really, you
+[0:22:29] know, feel that, that danger.
+[0:22:32] >> Well, that's very interesting, and and
+[0:22:34] it's it's curious that there is the
+[0:22:35] second irony: that there is a push from
+[0:22:37] the more on the mechanist side, the AI
+[0:22:40] side, where people want to attribute
+[0:22:42] mind to especially current LLM systems,
+[0:22:45] despite them needing extreme levels of
+[0:22:48] scale at both compute level and and and
+[0:22:51] physical instantiation level. As single
+[0:22:54] LLM system is basically a distributed
+[0:22:56] cluster of GPU wafers in in a an entire
+[0:22:59] room that does brute search over an
+[0:23:02] immense space with
+[0:23:05] probably... so I like to think of it as
+[0:23:07] as we've discovered the we've discovered
+[0:23:10] how how much compute we need to throw at
+[0:23:13] some blind brute searchers to do things
+[0:23:17] that we believe as intelligent.
+[0:23:19] And we attribute minds to those, or
+[0:23:21] people tend to attribute minds to those
+[0:23:22] and goals to those, and speak of agents,
+[0:23:25] and you set the goal to an agent as if
+[0:23:28] it's something that has almost one to
+[0:23:30] one translation to the human case; and
+[0:23:32] it's the it is the opposite error,
+[0:23:35] proper perhaps, from a different
+[0:23:36] community.

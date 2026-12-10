@@ -1,0 +1,646 @@
+[0:00:00] everyone. It's great to see some
+[0:00:01] familiar faces again.
+[0:00:04] So I was in Mike's group a few years ago
+[0:00:07] as a postdoc and today I'll be
+[0:00:09] presenting some of my work while I was a
+[0:00:11] postdoc there.
+[0:00:13] So yeah, we talked a little bit about
+[0:00:15] planaria, so
+[0:00:17] I'll present this work entitled
+[0:00:19] transcriptional solutions of planaria
+[0:00:21] regenerating in the chemical stressor,
+[0:00:23] individual and collective dynamics.
+[0:00:26] So I'll start by kind of an observation.
+[0:00:32] Across the tree of life, organisms are
+[0:00:37] so
+[0:00:39] because of this they can like get get
+[0:00:41] damaged in many ways. Their physiology
+[0:00:43] can change.
+[0:00:45] They can get damaged in their tissues,
+[0:00:48] cells or cellular locations and somehow
+[0:00:52] they find ways to or some of them find
+[0:00:54] ways to kind of
+[0:00:56] heal that from that damage and this is
+[0:00:59] essentially called resilience, so the
+[0:01:01] ability of organisms to recover from
+[0:01:03] that damage.
+[0:01:04] And if we look at this picture, it might
+[0:01:06] be that
+[0:01:08] it might be quite obvious that you know,
+[0:01:09] if an organism is exposed to stressor
+[0:01:11] for
+[0:01:12] the same stressor for many generations
+[0:01:15] or even across its lifetime from birth
+[0:01:17] to death, it obviously
+[0:01:20] has found solutions to deal with that
+[0:01:23] stressor. So this space is probably easy
+[0:01:25] to kind of
+[0:01:27] find the solution every time. But then I
+[0:01:30] think it's even more interesting to
+[0:01:31] think what happens when an organism is
+[0:01:34] exposed to a novel stressor, a stressor
+[0:01:36] that it has never encountered before. So
+[0:01:40] when it tries to heal this damage, how
+[0:01:44] how does it do it?
+[0:01:47] Because it's yeah, it's a novel
+[0:01:48] stressor. So this
+[0:01:50] was the central kind of
+[0:01:54] question of this project, like how does
+[0:01:56] life know which path out of this
+[0:02:00] transcriptional space of possibilities?
+[0:02:03] How does it know which path leads to an
+[0:02:04] adaptive response?
+[0:02:07] And you may wonder like why should we
+[0:02:09] care about this question? And so
+[0:02:13] uncovering how life finds such solutions
+[0:02:16] can improve problem solving in
+[0:02:19] pre-neural contexts, but also provide
+[0:02:21] insights for bio-inspired AI,
+[0:02:24] bioengineering, and regenerative
+[0:02:26] medicine.
+[0:02:28] And so now that we know and understand
+[0:02:30] the importance of this question, let's
+[0:02:31] go back and try and find how we're going
+[0:02:34] to answer it.
+[0:02:35] So again, looking across the tree of
+[0:02:37] life, there's some organisms that live
+[0:02:39] longer than others.
+[0:02:41] And so looking at these, especially the
+[0:02:43] extremely long-lived organisms, we may
+[0:02:45] start to wonder, well, those organisms
+[0:02:48] have probably found
+[0:02:50] ways to deal with a lot of stress during
+[0:02:52] their lifetime. And so a good candidate
+[0:02:56] to answer this question may be planaria
+[0:02:59] that are considered potentially
+[0:03:00] immortal.
+[0:03:02] So that's what we did to answer this
+[0:03:04] question. We
+[0:03:06] used this model organism that
+[0:03:10] has been used for a long time in the
+[0:03:11] lab. So planaria, especially
+[0:03:13] specifically the species the Dugesia
+[0:03:15] japonica.
+[0:03:17] And I'll show you the study by
+[0:03:19] Amons-Bell et al., again including
+[0:03:21] members of
+[0:03:24] Mike's group. So back in 2019,
+[0:03:37] start to regenerate it within
+[0:03:41] within about 2 weeks. And I'll show you
+[0:03:44] some more photos of this process so you
+[0:03:46] can kind of understand
+[0:03:48] the bit of the variability in the
+[0:03:50] process. So
+[0:03:52] these are some of the worms that lost
+[0:03:53] their heads.
+[0:03:55] And they gradually start to regener-
+[0:03:59] like some of the worms look like this,
+[0:04:00] but there's a lot of variation and how
+[0:04:02] they look.
+[0:04:03] In the process of
+[0:04:06] regenerating their heads.
+[0:04:08] Like this one still has some missing
+[0:04:09] tissue on
+[0:04:11] the left side of its head.
+[0:04:13] As this one has some missing tissue
+[0:04:15] still in the middle part of its head.
+[0:04:18] So yeah, these are worms in the process
+[0:04:20] of regenerating their their heads and
+[0:04:23] within 35 days approximately they've
+[0:04:27] fully regenerated their whole body.
+[0:04:30] And
+[0:04:31] everyone's
+[0:04:32] only like show this. They also try to
+[0:04:35] untangle the mechanism.
+[0:04:37] So we have like a schematic of this
+[0:04:40] whole process and so barium chloride
+[0:04:42] essentially blocks potassium channels
+[0:04:46] and this leads to head degeneration.
+[0:04:48] And when they performed transcriptomics
+[0:04:51] on the whole body of the worm, so
+[0:04:54] actually not single worm
+[0:04:56] transcriptomics, but on a bulk of worms,
+[0:04:59] they found differentially expressed
+[0:05:01] genes and all sorts of genes, but also
+[0:05:05] more interestingly kind of genes related
+[0:05:07] to ion channels.
+[0:05:10] And something that we noticed that was
+[0:05:12] missing in
+[0:05:13] this study and we thought it would be
+[0:05:15] interesting to investigate was as as I
+[0:05:17] said
+[0:05:19] the the transcriptomics were performed
+[0:05:22] on a group of worms, so not individual
+[0:05:24] worms. So we don't know whether each
+[0:05:27] worm finds the same or different
+[0:05:29] solution to barium chloride
+[0:05:32] resistance.
+[0:05:33] So this is one of the unknowns. Another
+[0:05:36] unknown is whether
+[0:05:39] worms living on their own versus in
+[0:05:41] groups find the same or different
+[0:05:44] solutions to barium chloride resistance.
+[0:05:47] So those unknowns became our the aims of
+[0:05:50] our project.
+[0:05:52] And so to answer the first question,
+[0:05:56] I'll show you what we did. We had
+[0:06:00] this first
+[0:06:02] are essentially similar to everyone's
+[0:06:05] bell at all. We exposed worms
+[0:06:08] singletons, so living on their own in
+[0:06:11] barium chloride. I waited for these
+[0:06:13] worms to lose their head and gradually
+[0:06:15] regenerate their head.
+[0:06:17] So I had 12 replicates of this and in
+[0:06:20] parallel I ran another condition where I
+[0:06:23] had these worms just growing in Poland
+[0:06:26] Spring water, which is the planarian the
+[0:06:29] water that these planaria usually live
+[0:06:30] in
+[0:06:31] and in the lab.
+[0:06:33] And I waited for these worms to fission.
+[0:06:38] And the ones that did I
+[0:06:41] moved the tails into separate dishes and
+[0:06:43] I waited for these tails to regenerate
+[0:06:46] and
+[0:06:47] form their heads.
+[0:06:49] And so I had six replicates of this
+[0:06:51] condition.
+[0:06:53] Then another condition that I ran in
+[0:06:54] parallel was worms living on their own
+[0:06:58] and just in plain planaria water. And if
+[0:07:02] any of those fissions
+[0:07:04] if any of those fissions I excluded them
+[0:07:06] from the experiment and I only kept the
+[0:07:08] worms that didn't fission.
+[0:07:10] So they were just yeah
+[0:07:13] fully grown worms throughout the
+[0:07:14] experiment. So six six replicates of
+[0:07:17] that.
+[0:07:18] And then I performed RNA extraction and
+[0:07:22] RNA seq. So importantly for this
+[0:07:24] experiment
+[0:07:25] all of these worms are have been living
+[0:07:28] on their own and I performed RNA
+[0:07:30] extraction on every single worm.
+[0:07:33] So what did we find?
+[0:07:36] So here we have the three conditions
+[0:07:38] that I mentioned. The control is the one
+[0:07:40] that didn't fission or didn't regenerate
+[0:07:44] throughout the experiment. The tail
+[0:07:45] regenerates are the ones that I I took
+[0:07:48] the tails and I allowed the head to
+[0:07:50] regenerate.
+[0:07:51] And the barium chloride exposed worms
+[0:07:53] are the ones yeah exposed to barium.
+[0:07:55] They lost their head, regenerated their
+[0:07:57] head.
+[0:07:59] We see overall here that
+[0:08:01] these two groups are closer to each
+[0:08:04] other versus this tail regenerate group.
+[0:08:07] I think this is quite interesting
+[0:08:08] because we expected that the barium
+[0:08:10] chloride regenerates with
+[0:08:12] at least overall transcriptomically we
+[0:08:14] expect them to be a bit more distant
+[0:08:17] than the other two conditions.
+[0:08:20] So it seems that recent regeneration
+[0:08:21] drives stronger global transcriptional
+[0:08:24] separation than barium chloride
+[0:08:25] exposure.
+[0:08:28] And we also see this when we look at
+[0:08:30] the actual number of differentially
+[0:08:32] expressed genes. So these big circles
+[0:08:36] are the differentially expressed genes
+[0:08:38] that tail regenerates versus the
+[0:08:40] controls. And you see that they're much
+[0:08:42] bigger. So lots more differentiated
+[0:08:44] genes in these this comparison versus
+[0:08:47] only
+[0:08:49] 90 genes in total differentially
+[0:08:51] expressed the barium chloride exposure
+[0:08:53] regenerates versus the controls.
+[0:08:56] And now if we go further into all the
+[0:09:01] you can even see this here in the
+[0:09:02] volcano plot. So
+[0:09:05] see how many genes are differentially
+[0:09:07] expressed between these two conditions
+[0:09:09] versus these two conditions.
+[0:09:11] And
+[0:09:12] I think it's more important to okay, we
+[0:09:14] have all these genes, but what's exactly
+[0:09:15] going on? We need to find out the
+[0:09:17] mechanism.
+[0:09:18] So when we look at the gene ontology
+[0:09:21] terms, at least when we
+[0:09:24] compare
+[0:09:25] the tail regenerates versus the
+[0:09:26] controls,
+[0:09:28] we see lots of genes here
+[0:09:32] upregulated
+[0:09:33] related to morphogenesis mostly. So
+[0:09:36] epithelium development, locomotion,
+[0:09:40] multicellular organism development, cell
+[0:09:42] differentiation,
+[0:09:43] neurogenesis, nervous system
+[0:09:45] development.
+[0:09:47] Whereas in the tail regenerates, we see
+[0:09:50] down regulation of genes related to
+[0:09:52] cellular response to xenobiotic
+[0:09:54] stimulus, mitochondrial fusion, response
+[0:09:58] to oxygen glucose deprivation,
+[0:10:00] response to hypobaric hypoxia.
+[0:10:03] So I think it's quite
+[0:10:05] kind of a logical result here that we
+[0:10:07] expect that the tail regenerates. So
+[0:10:09] they have recently regenerated and we're
+[0:10:12] comparing them to worms that
+[0:10:14] regenerated long before we started the
+[0:10:16] experiment. So, the ones that recently
+[0:10:18] regenerated obviously have more genes
+[0:10:21] related to upregulated related to
+[0:10:24] morphogenesis.
+[0:10:25] So, anatomical recovery does not erase
+[0:10:28] the transcriptome of recent
+[0:10:30] regeneration.
+[0:10:32] Now, when we go to compare the barium
+[0:10:35] chloride exposure generates versus the
+[0:10:38] control,
+[0:10:39] we see
+[0:10:40] various kind of genes upregulated such
+[0:10:43] as um
+[0:10:45] genes related to pathways of monoatomic
+[0:10:48] ion trans membrane transport,
+[0:10:51] response to molecule of bacterial
+[0:10:53] origin, response to leucin four, and
+[0:10:56] then we see
+[0:10:58] other genes that down regulated in the
+[0:11:00] barium chloride exposed worms:
+[0:11:04] response to to external stimulus,
+[0:11:06] calcium ion trans membrane transport.
+[0:11:10] Again, lots of ion related pathways,
+[0:11:12] iodide transport.
+[0:11:14] And then I think it's more interesting
+[0:11:16] here to even look at the expression of
+[0:11:18] specific ion channels. And so that's
+[0:11:21] what we did. For example, these are
+[0:11:25] this is a the beta subunit of the ATPase
+[0:11:28] ATPase
+[0:11:30] and this is like a regulator of the
+[0:11:32] calcium
+[0:11:33] activated chloride channel. And we see
+[0:11:36] these genes are upregulated in the
+[0:11:39] barium chloride exposure generates
+[0:11:40] versus the controls, whereas these two
+[0:11:43] genes are
+[0:11:45] down regulated in the barium chloride
+[0:11:46] exposure generates.
+[0:11:48] So, I mean so far I've been talking to
+[0:11:50] you about genes that are you know
+[0:11:52] overall upregulated or down regulated,
+[0:11:55] but this is what all we can get from RNA
+[0:11:57] seq. So, I mean
+[0:12:00] it's also something for future
+[0:12:01] experiments to kind of disentangle the
+[0:12:03] exact molecular connections between all
+[0:12:05] these components.
+[0:12:08] So,
+[0:12:09] another central question that we had
+[0:12:11] from the beginning as I said, is to try
+[0:12:13] and find whether each worm finds the
+[0:12:15] same or different solutions to barium
+[0:12:18] chloride.
+[0:12:19] And
+[0:12:20] we see that they mostly find one
+[0:12:23] solution. So okay, this is one group and
+[0:12:27] this is another group which are
+[0:12:28] statistically different, but then again,
+[0:12:31] these are only two worms, so we can't
+[0:12:33] say with strong confidence that these
+[0:12:35] we actually have two different solutions
+[0:12:37] here. So overall, it seems that they
+[0:12:39] mostly follow one transcriptional
+[0:12:43] solution to barium chloride.
+[0:12:45] And again, we can look at the volcano
+[0:12:48] plot and we can see the differentially
+[0:12:50] expressed genes in the two subgroups.
+[0:12:53] And we can also check the Gene Ontology
+[0:12:57] terms, and we see that
+[0:12:59] the B two subgroup overexpresses genes
+[0:13:04] related to response to abiotic stimulus,
+[0:13:08] response to cadmium ion,[]
+[0:13:10] response to oxidative. Stress,
+[0:13:13] aerobic electron transport chain,
+[0:13:16] whereas in B one group versus B two, we
+[0:13:19] see genes
+[0:13:21] overexpressed
+[0:13:23] in pathways related to
+[0:13:25] programmed cell death, cellular
+[0:13:27] macromolecule localization,
+[0:13:29] neurogenesis.
+[0:13:32] And
+[0:13:33] now I think it's
+[0:13:35] time to go to the other experiment where
+[0:13:37] we
+[0:13:38] asked whether there's any
+[0:13:41] in the in the path towards
+[0:13:43] finding a solution to the barium
+[0:13:45] chloride
+[0:13:47] resilience.
+[0:13:48] Is there any social context? Like does
+[0:13:50] social context matter? So if we compare
+[0:13:54] worms living on their own versus in
+[0:13:55] groups to define the same or different
+[0:13:58] transcriptomic solution. So here in this
+[0:14:01] experiment we had two different
+[0:14:02] conditions.
+[0:14:03] So worms living on their own, again, we
+[0:14:07] expose them to barium chloride, we we
+[0:14:09] waited for them to lose their heads and
+[0:14:11] regenerate. So these were three
+[0:14:14] replicates.
+[0:14:15] And
+[0:14:16] in I had this condition. These are
+[0:14:19] worms, like 30 worms living in a single
+[0:14:22] dish. So I had the three replicates of
+[0:14:24] that.
+[0:14:25] And again, these 30 worms were exposed
+[0:14:29] to barium chloride that waited them
+[0:14:32] to lose their heads and regenerate. And
+[0:14:34] as I said, I had three different plates
+[0:14:37] of that. And I extracted four worms per
+[0:14:41] dish from this condition
+[0:14:44] and three worms from the singletons. So
+[0:14:47] overall I have 12 and
+[0:14:49] three worms, 15 worms.
+[0:14:51] And I performed RNA seq.
+[0:14:55] The interesting result here is that it
+[0:14:58] doesn't seem that social context that
+[0:15:01] matters that much. So when we compare
+[0:15:03] the isolated versus the group living
+[0:15:05] worms in barium chloride,
+[0:15:07] the they only consistently
+[0:15:09] differentially expressed two genes.
+[0:15:11] So
+[0:15:13] not much of a difference really. So
+[0:15:15] the volcano plots that I have here are
+[0:15:19] comparing the three singleton worms
+[0:15:22] versus the four worms
+[0:15:24] in dish one, the singletons versus the
+[0:15:28] four group living worms in dish two, and
+[0:15:32] the singletons versus the group four
+[0:15:34] grouping four grouping group living
+[0:15:36] worms in dish three.
+[0:15:38] So
+[0:15:39] and the the circles that I have are the
+[0:15:41] two
+[0:15:43] uh consistently differentially expressed
+[0:15:45] genes in all these comparisons.
+[0:15:49] The Unfortunately, we don't know the
+[0:15:51] function of these two genes, at least in
+[0:15:54] planaria, so we can't really say that
+[0:15:57] much about any different transcriptional
+[0:16:01] pathways of singletons versus
+[0:16:04] uh group living worms.
+[0:16:06] So that's
+[0:16:08] I mean again,
+[0:16:09] that because [clears throat] of that I
+[0:16:09] can't really say much more about the
+[0:16:12] the story behind living on on planaria
+[0:16:16] living on the road in groups.
+[0:16:19] And so the conclusions from this work
+[0:16:23] [clears throat] are that tail
+[0:16:23] regenerated worms prioritize
+[0:16:25] morphogenesis and downregulate
+[0:16:27] mitochondrial recycling.
+[0:16:30] And this possibly indicates that there
+[0:16:32] are
+[0:16:33] strategies for tissue renewal and
+[0:16:36] longevity.
+[0:16:39] Barium chloride exposure elicits one
+[0:16:42] transcriptional program and maybe a
+[0:16:43] second one. As I said, those two worms
+[0:16:47] may be outliers, but we we don't know
+[0:16:49] for sure unless future experiments
+[0:16:51] perform more replicates.
+[0:16:53] And planarian regeneration and
+[0:16:55] resilience appears to be autonomous and
+[0:16:57] somewhat flexible.
+[0:17:00] So autonomous is based on the last
+[0:17:03] experiment that I showed you that social
+[0:17:05] context doesn't seem to matter that
+[0:17:07] much.
+[0:17:08] They can regenerate on their own. They
+[0:17:10] can
+[0:17:11] they are resilient on their own whether
+[0:17:13] exposed to barium chloride.
+[0:17:16] And I'd also like to mention some
+[0:17:19] limitations so that future experiments
+[0:17:21] can kind of build on these and
+[0:17:24] make more powerful conclusions.
+[0:17:27] So
+[0:17:28] as I showed you in the last experiment,
+[0:17:30] many transcripts remain unannotated
+[0:17:33] and that's due to the incomplete
+[0:17:36] characterization of the
+[0:17:38] transcriptome.
+[0:17:40] And the functional annotations that we
+[0:17:44] we did in the in the
+[0:17:47] paper that we have now in bioRxiv
+[0:17:50] were largely inferred through sequence
+[0:17:53] homology with genes characterized in
+[0:17:55] other organisms, not in planaria.
+[0:17:59] Another thing is that the RNA-seq that
+[0:18:01] we performed was on the fully
+[0:18:03] regenerated worms
+[0:18:05] and not at earlier stages. So when we
+[0:18:08] talk about transcriptional solutions to
+[0:18:10] barium chloride, we only know
+[0:18:14] the transcriptomics of the final time
+[0:18:16] point. So ideally someone someone could
+[0:18:18] kind of um perform RNA seq on each
+[0:18:21] individual stage. So when the worm loses
+[0:18:24] its head, but it gradually regenerates
+[0:18:27] it
+[0:18:27] in order to kind of get a fuller picture
+[0:18:30] of the transcriptomic solutions that
+[0:18:33] these worms try to find.
+[0:18:35] Another thing is that
+[0:18:37] we don't know whether this
+[0:18:40] observed transcriptomic stages at the
+[0:18:42] final stage were led
+[0:18:44] uh causally to adaptation.
+[0:18:47] And also a general thing about RNA seq
+[0:18:51] is that
+[0:18:52] when it's
+[0:18:53] whole worms, we cannot distinguish worms
+[0:18:56] that have more or less cells
+[0:19:00] or worms that have portions specific
+[0:19:03] cell types.
+[0:19:05] And
+[0:19:06] as I said in the last experiment with
+[0:19:09] with the different transcriptomic
+[0:19:11] solutions of
+[0:19:13] uh
+[0:19:13] singletons, we saw the two worms had
+[0:19:17] followed maybe a different
+[0:19:19] transcriptomic solution, but we don't
+[0:19:21] know if they were outliers.
+[0:19:23] So future experiments with more worms
+[0:19:25] would kind of answer that.
+[0:19:27] So
+[0:19:28] with that, I would like to thank you for
+[0:19:30] your attention and special thanks to
+[0:19:32] Tomer for
+[0:19:34] for all the transcriptomic analysis. He
+[0:19:36] performed all those analyses and for and
+[0:19:38] to Mike for making this project
+[0:19:40] possible.
+[0:19:42] Uh so thanks and
+[0:19:44] I'm looking forward to your questions.
+[0:19:49] >> Great. Thanks Sophie.
+[0:19:51] Questions? Anybody thoughts?
+[0:19:58] David, please.
+[0:20:00] >> So I have a question about um
+[0:20:04] possible ways that planaria um might
+[0:20:08] adapt. Have you tried experiments where
+[0:20:10] you had genes that were upregulated
+[0:20:13] um in response to different conditions?
+[0:20:15] Have you tried experiments where those
+[0:20:17] genes were
+[0:20:18] inhibited by RNA or knocked out to see
+[0:20:22] if
+[0:20:23] if the worms were able to come up with
+[0:20:25] different strategies for responding.
+[0:20:31] >> Not in our experiment. We have
+[0:20:33] I mean that would be the ideal next step
+[0:20:35] to kind of untangle the molecular
+[0:20:38] mechanism. Uh,
+[0:20:40] I know that in Emmons, Bell at .all, the
+[0:20:42] paper that I showed with you
+[0:20:45] the as far as I know
+[0:20:47] when the... okay, yeah, when the worms
+[0:20:49] had fully regenerated while they were
+[0:20:51] still in barium chloride, they if... I
+[0:20:55] if I'm not mistaken, they either down
+[0:20:57] regulated or knocked out the... knocked
+[0:20:58] out in gene, and then the worms were not
+[0:21:00] resilient anymore on barium chloride.
+[0:21:04] So there was there was a gene I think it
+[0:21:06] was a ion channel.
+[0:21:08] So
+[0:21:10] that's one example I can think of, but I
+[0:21:12] don't know
+[0:21:13] a lot more
+[0:21:15] There's definitely not like a huge study
+[0:21:17] where they've knocked down lots of genes
+[0:21:20] to untangle the pathways, but they have
+[0:21:22] been specific targeted genes
+[0:21:25] related to ion channels. Yeah.
+[0:21:27] >> Yeah, I think I think that's a that's a
+[0:21:28] great point, David. Yeah, we this is
+[0:21:30] this is for future work. Uh we we do
+[0:21:32] intend to um target them um in singly
+[0:21:35] and in groups. And I think one of the
+[0:21:38] there [clears throat] there are two
+[0:21:38] interesting things I'd look look for
+[0:21:40] there. One is if you do close off one or
+[0:21:45] more path, does it find another way
+[0:21:47] around it? Are there are there multiple
+[0:21:48] solutions to be found if you close off
+[0:21:50] this one?
+[0:21:51] The other the other thing that would be
+[0:21:52] interesting to know is how early do they
+[0:21:54] know that the path is closed? So for
+[0:21:56] example, you could intervene with at the
+[0:21:58] level of of transcription, you could
+[0:22:00] intervene at the level of translation,
+[0:22:01] you could intervene at the level of
+[0:22:02] function. So the question is can do do
+[0:22:05] those end up having the same outcomes or
+[0:22:07] can they tell halfway through that that
+[0:22:10] step that hey, this is you know, this is
+[0:22:11] not this is not going to work at all,
+[0:22:13] right? So are they tracking? I mean it's
+[0:22:14] really
+[0:22:15] We we've had um
+[0:22:17] we've had some some preliminary data,
+[0:22:19] for example, where you can knock in uh
+[0:22:22] something that the cells don't like and
+[0:22:24] they shut it off. They shut off within
+[0:22:26] within a few days they shut off the
+[0:22:27] gene. And so that raises an obvious
+[0:22:29] question. Well, you had a physiological
+[0:22:31] stressor. How did you know which gene
+[0:22:32] was causing it? So this this this
+[0:22:34] inverse problem, right? Their ability to
+[0:22:36] solve this inverse problem is really
+[0:22:37] interesting. And that's that's the kind
+[0:22:39] of
+[0:22:40] that's the kind of thing we could get
+[0:22:41] at. So yeah, I agree that I think that'd
+[0:22:42] be a great great next next
+[0:22:53] Martin
+[0:22:58] I think you're muted Martin.
+[0:23:02] >> Very good. You can hear me now, right?
+[0:23:04] >> Perfect.
+[0:23:05] >> Uh thank you Stefania for that. So so
+[0:23:08] years ago I was doing experiments with
+[0:23:10] populations of RNA's and looking for
+[0:23:13] replaying these selection experiments
+[0:23:16] over and over again.
+[0:23:17] And
+[0:23:18] four out of five times I would get
+[0:23:20] convergence on the same solution, right?
+[0:23:22] So it's the same kind of evolutionary
+[0:23:23] path. And then there was this one
+[0:23:25] population that just went off on its
+[0:23:27] other other way. So when you sequence
+[0:23:29] it, it just had a different sequence.
+[0:23:31] But then we just had to prove to kind of
+[0:23:33] think to ourselves is this a different
+[0:23:34] solution, you know, to the problem that
+[0:23:37] we were selecting for. And so we just
+[0:23:38] looked at orthogonal behaviors that we
+[0:23:40] can test
+[0:23:41] on that. So so besides the
+[0:23:43] transcriptomics, are there orthogonal
+[0:23:45] behaviors or something about your system
+[0:23:46] that you can test to prove that to show
+[0:23:48] that even though the minor part seems to
+[0:23:50] be a divergence that it actually is a
+[0:23:52] different solution.
+[0:23:56] >> Uh
+[0:23:58] I mean physiologically what we see is
+[0:24:00] the head
+[0:24:02] regenerating.
+[0:24:04] That's kind of a
+[0:24:06] marker of okay, it's it's it's done its
+[0:24:08] job.
+[0:24:11] Uh I don't know behaviorally like I
+[0:24:14] haven't seen any different behavior in
+[0:24:16] the
+[0:24:17] I I mean they do move
+[0:24:19] okay, somebody could quantify the
+[0:24:22] movement
+[0:24:26] I I know. I haven't seen anything any
+[0:24:27] clear differences in the movement of the
+[0:24:29] worms uh
+[0:24:31] growing in barium chloride versus just
+[0:24:33] in plain water.
+[0:24:35] The headless worms, okay, but no uh
+[0:24:41] there's nothing clear I could think of
+[0:24:42] at the top of my mind now. Behavioral
+[0:24:45] I don't think so. Uh
+[0:24:48] I don't know though. I mean there's so
+[0:24:50] many other things that we haven't
+[0:24:51] tested. There might be something about
+[0:24:54] uh
+[0:24:55] you know planaria have thigmotaxis, so
+[0:24:58] there might be something about touching
+[0:24:59] that might be different
+[0:25:01] in the barium chloride exposed worms
+[0:25:03] versus the worms not uh
+[0:25:09] I I
+[0:25:10] I yeah I don't think so behaviorally,
+[0:25:12] yeah.

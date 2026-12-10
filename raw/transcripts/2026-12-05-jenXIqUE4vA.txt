@@ -1,0 +1,767 @@
+[0:00:01] Hi everyone. I'm Halle. I'm glad to be
+[0:00:04] here to talk to you about the work we
+[0:00:06] did on neurobots,
+[0:00:08] living cellular robots with a nervous
+[0:00:10] system.
+[0:00:12] So
+[0:00:13] most of my science career I've been
+[0:00:15] focusing on understanding nervous
+[0:00:17] systems in
+[0:00:19] animals that exist in this world at the
+[0:00:21] moment.
+[0:00:22] Usually like little tiny ones like
+[0:00:24] Drosophila.
+[0:00:25] I worked on locust nervous system and
+[0:00:27] behavior. Really cool weakly electric
+[0:00:30] fish and also larval zebrafish
+[0:00:33] and try to understand how neurons give
+[0:00:36] rise to behavior.
+[0:00:37] And what is shared among all of these
+[0:00:40] animals is that their nervous systems
+[0:00:43] have evolved in the context of evolution
+[0:00:46] by natural selection, and the shape and
+[0:00:49] the structure and the connectivity
+[0:00:51] patterns that we were trying, we will,
+[0:00:52] we are really now understanding more and
+[0:00:54] more
+[0:00:55] have been shaped given their specific
+[0:00:59] body plan and their behavioral niche,
+[0:01:01] etc.
+[0:01:02] So although we're you know understanding
+[0:01:04] more and more these conventional nervous
+[0:01:07] systems, we have very little
+[0:01:09] understanding about how
+[0:01:12] neurons or populations of neurons behave
+[0:01:15] in completely new context or
+[0:01:18] embodiments.
+[0:01:19] So we don't know if you know we take
+[0:01:22] neurons from one of these animals and
+[0:01:24] place it in a new kind of body plan,
+[0:01:27] motile body plan, how would they grow?
+[0:01:30] What kind of connections they form? Do
+[0:01:32] they do anything? So these are the
+[0:01:34] largely unknown questions.
+[0:01:37] So in general I really like this figure
+[0:01:40] from one of my papers that in general we
+[0:01:42] have little we we have only explored a
+[0:01:45] small
+[0:01:48] part of this design possible design
+[0:01:50] space like at of of organisms or
+[0:01:54] machines. So in one end we have our
+[0:01:57] animals that have developed naturally
+[0:02:00] and other end, we have you know machines
+[0:02:02] that they've built out of electronic or
+[0:02:04] non-living parts.
+[0:02:06] But then we have all the space of hybrid
+[0:02:09] uh machines or fully biological systems
+[0:02:12] um that um can be synthesized um that uh
+[0:02:16] is still open for exploration. So uh the
+[0:02:20] questions that are interesting here is
+[0:02:22] how do groups of cells self-organize in
+[0:02:24] new contexts and embodiments?
+[0:02:27] To what extent can cell assemblies adapt
+[0:02:29] to completely new environments on the
+[0:02:31] short developmental time scale as
+[0:02:33] opposed to evolutionary time scale?
+[0:02:37] And uh yeah as I mentioned, what would
+[0:02:39] happen if we take neural precursors from
+[0:02:40] a given animal and place them in a new
+[0:02:43] embodiment? And this last question was
+[0:02:44] how I started working with Mike. So Mike
+[0:02:47] posed this question that was super
+[0:02:49] exciting and I was like wow okay I never
+[0:02:51] thought of that but this is really cool.
+[0:02:53] Uh so let's start working on this. So
+[0:02:56] here
+[0:02:57] [clears throat]
+[0:02:58] uh I think this was a really good start
+[0:03:00] because the part about motile body was
+[0:03:02] already solved. So this one um Mike's
+[0:03:06] group and others have worked a lot on
+[0:03:07] this aspect which is I um I was hoping
+[0:03:11] that Pi would be going before me and
+[0:03:12] explaining all this but
+[0:03:15] I will uh introduce if you haven't seen
+[0:03:17] this. But if you take a frog embryo
+[0:03:21] at a certain developmental stage and
+[0:03:24] take this top part, the animal pole that
+[0:03:26] as it's called, and excise this part out
+[0:03:29] and put it in a dish.
+[0:03:30] So separated from uh the rest of the
+[0:03:32] embryo, uh what would happen is after a
+[0:03:35] couple of hours this uh piece of tissue
+[0:03:37] would heal itself and form into a little
+[0:03:39] ball and after a few days uh it will um
+[0:03:43] you know form the spheroid that actually
+[0:03:46] it is known this part of the embryo
+[0:03:48] wants to become the tadpole skin and
+[0:03:50] future and then this has been studied
+[0:03:53] for a long time and it turns out after a
+[0:03:55] few days uh once this part develops, it
+[0:03:58] expresses all the cell types that are
+[0:04:00] present uh on the tadpole skin. So this
+[0:04:02] becomes some kind of a skin organoid.
+[0:04:05] Um, um, but the interesting part about
+[0:04:08] this is that one of the four cell types
+[0:04:11] that are present on the skin of a
+[0:04:13] tadpole are these multiciliated cells
+[0:04:15] that have cilia that beat spontaneously.
+[0:04:19] And these also have that. So, what would
+[0:04:22] happen is that after a few days, after a
+[0:04:24] couple of days, you have these
+[0:04:27] in a dish
+[0:04:29] and they move around the dish and
+[0:04:31] generate this kind of interesting
+[0:04:32] pattern. So, here you go, you got your
+[0:04:33] motile body. So, you have your motile
+[0:04:36] body. Now, what would happen if you
+[0:04:38] introduce if we introduced neurons in
+[0:04:41] this?
+[0:04:42] So, this is where I started and I um
+[0:04:46] there it was already known in the
+[0:04:47] literature that this part of the embryo
+[0:04:50] called animal cap has really interesting
+[0:04:52] properties. It um it turns out if you
+[0:04:55] take this part and instead of keeping it
+[0:04:58] intact as I showed in the previous slide
+[0:05:00] after excising, dissociate it um the
+[0:05:04] cells apart and put make the cells not
+[0:05:06] be close to each other.
+[0:05:07] And then if these cells stay apart for 3
+[0:05:10] hours or more, what would happen is that
+[0:05:12] these cells instead of becoming skin
+[0:05:14] cells, they become neurons. So, they
+[0:05:16] they get this neural fate. And the
+[0:05:18] reason for that has been studied and
+[0:05:20] it's because when they are in close
+[0:05:22] proximity, there is this mutual
+[0:05:24] inhibition inhibitory signals that
+[0:05:26] actually suppresses neural fate and then
+[0:05:29] and then you get the skin kind of
+[0:05:30] epidermis fate. But when you separate
+[0:05:32] these cells from one another other, then
+[0:05:35] this inhibition is gone and you will go
+[0:05:37] to this other fate.
+[0:05:39] So, um
+[0:05:42] what what I did was that I took a series
+[0:05:44] of embryos, dissociated this animal cap,
+[0:05:47] let it sit for a while, and then
+[0:05:49] reaggregated those cells, and then took
+[0:05:51] another embryo and separated this animal
+[0:05:54] cap this time not dissociate to have to
+[0:05:57] have that motile body kind of part.
+[0:06:00] And then implanted that with these
+[0:06:02] clumps of put putative or future neural
+[0:06:05] cells. So, this point, these neurons are
+[0:06:07] still just kind of like spherical cells.
+[0:06:09] They haven't really differentiated into
+[0:06:12] neurons with, you know, the patterns of
+[0:06:15] processes that the neurons have.
+[0:06:17] And when these are placed in the middle,
+[0:06:20] so and as I mentioned, after a couple of
+[0:06:21] hours, these animal caps would close up
+[0:06:24] and form a spheroid. And luckily,
+[0:06:26] everything is very sticky, so things
+[0:06:28] stay in there and then this closes.
+[0:06:31] Oops, sorry.
+[0:06:32] So, this whole thing closes with those
+[0:06:34] clumps on the inside. And after a few
+[0:06:36] days,
+[0:06:38] again, similar to the non-neuronal ones,
+[0:06:41] you get these bots that swim around in
+[0:06:44] the dish. So, this is kind of one of my
+[0:06:46] favorite ones, this cool pattern of some
+[0:06:48] movement. And
+[0:06:50] you can see already a little bit that
+[0:06:52] this shows a little bit of a different,
+[0:06:54] more asymmetrical elongated shape.
+[0:06:58] And we kind of quantified all their
+[0:06:59] shape and behavior
+[0:07:01] to see what are the differences between
+[0:07:04] the ones with neurons and without
+[0:07:05] neurons.
+[0:07:06] So,
+[0:07:07] this is
+[0:07:08] one
+[0:07:09] experimental
+[0:07:11] setup that we used. These are these
+[0:07:12] eight well plates
+[0:07:14] that we put one neurobot and or
+[0:07:17] non-neurobot, wirebot we call, or
+[0:07:19] xenobot in these and then measure two
+[0:07:22] video recordings. So, they don't move
+[0:07:24] this fast. This is kind of
+[0:07:26] a lot sped up. But you can appreciate
+[0:07:29] first thing they move, second thing,
+[0:07:32] they show very different patterns of
+[0:07:34] movement. So, some of them, like this
+[0:07:36] one is really like going around the
+[0:07:37] boundaries
+[0:07:39] of the dish
+[0:07:41] and, you know, keeps doing that. Then
+[0:07:44] there are ones that are making simple
+[0:07:46] circles or ones that you can't see the
+[0:07:48] resolution is not high enough here, but
+[0:07:50] you know, those kind of spirography ones
+[0:07:51] that I showed you before. So, we use a
+[0:07:54] computer program to track the movement
+[0:07:56] of these. And these are the eight
+[0:07:58] tracked bots here over 30 minutes of
+[0:08:01] recording. So,
+[0:08:03] I I don't know. These make me really
+[0:08:04] happy to That's just the behaviors.
+[0:08:08] So, as you can see, there are complex
+[0:08:09] ones, there are more simpler neural uh
+[0:08:10] simpler circles.
+[0:08:12] So I wanted to have a way of quantifying
+[0:08:14] these different patterns. So
+[0:08:17] um the way that we went about that was
+[0:08:20] uh to separate So this is the the
+[0:08:23] trajectory. We can separate it in x and
+[0:08:25] y coordinates
+[0:08:27] and then uh plot look at the spectral uh
+[0:08:30] power in each of these coordinates. So
+[0:08:32] for the very simple circular ones, um
+[0:08:35] the x and y are both kind of like sine
+[0:08:37] waves. So if you look at them in
+[0:08:40] frequency domain, they would have a
+[0:08:41] single peak in their power spectrum at
+[0:08:43] the at the at the frequency of
+[0:08:45] oscillation. Uh if you look at the more
+[0:08:47] complex spirography ones, it's more
+[0:08:49] complex, still periodic, but more
+[0:08:52] less more complex than circles and they
+[0:08:54] would have multiple peaks. So this is
+[0:08:55] how we define this complexity index
+[0:08:58] that uh we're using in following
+[0:09:00] follow-up uh plots.
+[0:09:02] And we saw that uh compared to
+[0:09:05] non-neurobots or biobots, neurobots show
+[0:09:07] increase an increase in their complexity
+[0:09:09] index. So they tended to show
+[0:09:11] more of these complex behaviors. And the
+[0:09:14] other thing that uh was apparent was
+[0:09:16] that
+[0:09:17] uh in terms of the just the propensity
+[0:09:20] for movement, they were more likely to
+[0:09:22] be active
+[0:09:23] with their minimum speed higher than
+[0:09:25] biobots. So so the biobots had a bunch
+[0:09:28] of them that didn't move that much,
+[0:09:29] whereas
+[0:09:30] they were more likely to move.
+[0:09:33] Uh
+[0:09:34] and
+[0:09:36] right.
+[0:09:37] So
+[0:09:38] here then uh let's go and look at more
+[0:09:41] of their structures. So here you can see
+[0:09:43] an immunostaining of
+[0:09:45] a neurobot example neurobot and a biobot
+[0:09:48] uh that's has known neurons. So the
+[0:09:50] staining is for multiciliated cells
+[0:09:53] here, the acetylated alpha tubulin, and
+[0:09:55] the color code corresponds to the depth
+[0:09:58] in the confocal stack.
+[0:10:01] Uh so you can appreciate that first of
+[0:10:03] all, neurobots generally tend to be
+[0:10:05] larger than than non-neural ones. So
+[0:10:08] that's kind of I guess expected because
+[0:10:10] there have there are more cells in
+[0:10:11] there.
+[0:10:12] Uh but what I'm not showing you here
+[0:10:14] actually is we did we had this other
+[0:10:16] groups of uh bots that we made called
+[0:10:18] sham neurobots
+[0:10:20] which we uh implanted
+[0:10:23] uh
+[0:10:24] still implanted cells and aggregates but
+[0:10:27] instead of waiting that three hour after
+[0:10:30] dissociation and then reaggregating we
+[0:10:32] did not wait that long we just
+[0:10:33] immediately reaggregated them and
+[0:10:35] implanted it just to see the effect of
+[0:10:37] only implanting uh something in there.
+[0:10:40] And this difference in size is not what
+[0:10:43] we observed in the sham neurobots. Also
+[0:10:45] we did not observe this elongation that
+[0:10:48] you see here. So they they tend to be
+[0:10:50] more elongated.
+[0:10:52] And the other thing that um you we
+[0:10:54] noticed only neurobots that are not in
+[0:10:56] sham or in bibots was that
+[0:10:59] the distribution of these multiciliated
+[0:11:01] cells is more asymmetrical and not not
+[0:11:04] as as kind of homogeneous as uh
+[0:11:08] than the ones that did not have neurons.
+[0:11:11] Uh
+[0:11:12] and this kind of quantified as the
+[0:11:14] density of multiciliated cells. So the
+[0:11:16] overall average density of these uh were
+[0:11:19] reduced. So this is very interesting
+[0:11:21] because there are some um
+[0:11:24] some points in the literature that
+[0:11:25] there's some kind of push-pull
+[0:11:27] uh
+[0:11:29] uh interactions between the neural faith
+[0:11:31] and the ciliated skin faith which which
+[0:11:34] you know we talked about this BMP
+[0:11:36] signaling first. So it's interesting to
+[0:11:38] explore that further to see if this
+[0:11:40] changes in distribution relates to where
+[0:11:43] neurons are on the inside. So this is
+[0:11:45] something that we haven't done yet but
+[0:11:47] um this would be interesting. Uh also uh
+[0:11:50] their multiciliated cells require
+[0:11:53] specific kind of mechanical um
+[0:11:55] structural um
+[0:11:57] um
+[0:11:58] stiffness for them to develop. So it
+[0:12:00] would be interesting to see if presence
+[0:12:02] of neurons and you know this that
+[0:12:04] structure changes that and that's why
+[0:12:05] they're
+[0:12:07] expressed differentially.
+[0:12:09] So here is what I just mentioned
+[0:12:12] um the roundness index is just looking
+[0:12:14] at the long versus short axis of the
+[0:12:17] cylindrical fit, um,
+[0:12:19] uh, an oval fit to the to the shape.
+[0:12:22] Uh, they show that they're more
+[0:12:23] elongated, they're larger, and um,
+[0:12:27] the that the density of multi-ciliated
+[0:12:29] cells are decreased.
+[0:12:32] Uh, then we can go and look at the
+[0:12:34] inside of one of them. So the same
+[0:12:37] antibody alpha tubulin that labels uh,
+[0:12:40] cilia also labels neuronal processes. So
+[0:12:43] this is convenient. So we can go inside
+[0:12:45] that confocal stack and see what's
+[0:12:47] happening. So on the inside, now we see
+[0:12:50] that the neurons have actually developed
+[0:12:53] uh, into you know, their processes so
+[0:12:55] they're no longer just these cylindrical
+[0:12:57] um, just these circular cells that we
+[0:13:00] implanted, but they have extended their
+[0:13:01] processes which go everywhere including
+[0:13:04] towards the surface of the body. So
+[0:13:06] these are um, um,
+[0:13:09] could be potentially modulating the
+[0:13:11] activity of surface cells.
+[0:13:13] And another interesting observation was
+[0:13:15] that um, we quantified
+[0:13:18] the total length of neurites within a
+[0:13:20] neurobot uh,
+[0:13:22] and uh, looked at correlations between
+[0:13:25] that and the degree of elongation that
+[0:13:27] we see in these bots and we saw a
+[0:13:29] significant high high and significant
+[0:13:30] correlation. So uh, we could kind of
+[0:13:33] look at a neurobot and say, oh, how
+[0:13:36] elongated it is and kind of predict that
+[0:13:38] it would have more or less expression in
+[0:13:40] there. So that was interesting. So uh,
+[0:13:43] where it's coming from we don't know.
+[0:13:45] Maybe it's because of the you know,
+[0:13:47] all these processes of neural growth and
+[0:13:49] axonal growth that might have mechanical
+[0:13:53] effects. Um, but that's another area of
+[0:13:56] future work.
+[0:13:58] Uh, this is again the same one, but I'm
+[0:14:00] focusing uh, on one part of it. The blue
+[0:14:03] is showing nuclear stain uh, and red is
+[0:14:06] again um, alpha tubulin labeling neurons
+[0:14:08] and cilia.
+[0:14:09] And just this just to show you that this
+[0:14:11] is the clump of implanted cells and then
+[0:14:13] we see these processes that going
+[0:14:15] towards the outer surface.
+[0:14:17] Although we haven't yet shown
+[0:14:19] direct causal evidence of neural
+[0:14:21] activity changing any of these behavior,
+[0:14:23] they're at least in a position that they
+[0:14:25] possibly could. So this is something
+[0:14:27] that we want to find out.
+[0:14:32] Why are we stuck here? Okay.
+[0:14:34] These are just two other examples
+[0:14:36] other of neurobots showing with the
+[0:14:38] processes of neurons extending towards
+[0:14:40] the surface.
+[0:14:42] So in most of the neurobots we do see
+[0:14:45] this. So this is not something that we
+[0:14:47] sometimes see.
+[0:14:48] We see that in most of them.
+[0:14:51] Then the other thing that we looked at
+[0:14:52] was
+[0:14:54] the question is do these neurons have
+[0:14:56] axons, dendrites, do they have both, do
+[0:14:58] they have one or the other? And do they
+[0:15:00] actually
+[0:15:01] are there actual synapses that are
+[0:15:03] formed here? So just anatomically we
+[0:15:08] labeled
+[0:15:09] with markers of dendrites and so so
+[0:15:12] green here is a marker of dendrites and
+[0:15:15] cell body and the red labels both axons
+[0:15:18] and
+[0:15:19] dendrites. And you can see areas where
+[0:15:21] they overlap, but they also we also see
+[0:15:23] areas that is only dendritic. So we
+[0:15:25] think that both types of processes are
+[0:15:27] present. And also in the bottom you'll
+[0:15:30] see labeling with the synapsin one that
+[0:15:32] labels putative synap synaptic
+[0:15:35] locations.
+[0:15:37] And we also see that
+[0:15:40] that is present in different places kind
+[0:15:42] of distributed.
+[0:15:44] So these are more like anatomical
+[0:15:47] evidence for these processes being
+[0:15:49] present.
+[0:15:51] Then we wanted to know if these neurons
+[0:15:54] that we implanted are active.
+[0:15:57] And for that
+[0:15:59] thanks to Pi and others who helped with
+[0:16:01] the getting embryos that express
+[0:16:04] fluorescent indicator of activity
+[0:16:07] implanted I made neurobots where only
+[0:16:09] the implanted cells would express GCaMP.
+[0:16:14] And then try to look at the activity in
+[0:16:17] behavior. And this was kind of
+[0:16:19] one of my initial goals that ended up
+[0:16:22] being a lot more difficult
+[0:16:24] to achieve. So and we wanted to do
+[0:16:28] recording of calcium in free behaving
+[0:16:30] freely moving bots, but that turned out
+[0:16:32] to be very difficult. So this is one of
+[0:16:34] the more simpler moving bots that
+[0:16:36] actually is not moving in three
+[0:16:37] dimensions and like the cool ones I
+[0:16:39] showed you is just doing circles around
+[0:16:41] itself and this is what it looks like.
+[0:16:44] The this is just showing the fluorescent
+[0:16:46] signal here.
+[0:16:48] This is like okay sped up, but it's
+[0:16:50] basically just turning round and round
+[0:16:52] and round and round and with the help of
+[0:16:54] Patrick
+[0:16:56] we found ways of stabilizing this
+[0:16:59] movement and then kind of try to
+[0:17:01] identify regions of interest here and
+[0:17:03] see
+[0:17:04] if there are any correlations with
+[0:17:06] behavior.
+[0:17:08] And we could do that. So
+[0:17:11] we could identify all these different
+[0:17:12] patterns of activity. Some of them were
+[0:17:15] synchronized, some of them are not.
+[0:17:17] So this is something to look into to see
+[0:17:19] if it's potentially we can learn
+[0:17:21] something about network connectivity.
+[0:17:23] But we had we were at that time
+[0:17:25] struggling with some technical issues
+[0:17:28] in how long we could do a recording and
+[0:17:30] also how long we could keep individual
+[0:17:33] regions of interest and focus and track
+[0:17:35] over time.
+[0:17:36] And then if this if the bot ended up
+[0:17:39] moving way too much, which is when it
+[0:17:40] becomes interesting, then it would go
+[0:17:42] out of the field of view of microscope.
+[0:17:44] So
+[0:17:45] in future
+[0:17:47] I think we could build microscopes that
+[0:17:49] can either track
+[0:17:51] and kind of follow the position of the
+[0:17:53] bot or have better resolution or
+[0:17:56] find other ways of doing neural activity
+[0:17:58] in free free moving. And actually this
+[0:18:00] is not a challenge of only neuro bots. A
+[0:18:02] lot in all animal models there's a big
+[0:18:05] struggle to record neural activity in
+[0:18:07] free moving creatures. So
+[0:18:10] this is kind of a challenge that
+[0:18:12] hopefully in future we can overcome.
+[0:18:15] But the
+[0:18:17] conclusion for this was yes, the neurons
+[0:18:19] are actually active and they're not all
+[0:18:20] dead. So,
+[0:18:22] they're active and they, they, they're
+[0:18:24] responding to something spontaneously as
+[0:18:27] as the movement's happening.
+[0:18:30] Then another way that we wanted
+[0:18:31] indirectly
+[0:18:33] look into whether or not neural activity
+[0:18:35] could change the movement pattern was to
+[0:18:38] treat pharmacology to treat these with
+[0:18:42] neuroactive compounds and see if if we
+[0:18:44] see differences between the ones that
+[0:18:46] have neurons and the ones that don't
+[0:18:48] have neurons. So, at a very high level
+[0:18:50] we were like, okay,
+[0:18:51] there is this PTZ is this GABA A
+[0:18:55] antagonist that is usually used in
+[0:18:57] animal models to induce seizures. So,
+[0:19:00] kind of increase a lot of excitation and
+[0:19:02] in the animal and we see changes in
+[0:19:04] movement. So, we were like, okay, let's
+[0:19:06] treat these with PTZ and see if there
+[0:19:09] are differences that we could observe.
+[0:19:12] If we didn't see any effect it wouldn't
+[0:19:14] have meant that there is no neural
+[0:19:17] neural
+[0:19:18] control of behavior. It could be like
+[0:19:20] they didn't have any GABAergic neurons
+[0:19:21] or whatever. But
+[0:19:24] we we just thought we'll start and try
+[0:19:26] that.
+[0:19:27] And what we found was actually really
+[0:19:29] not what we expected. It was
+[0:19:31] interesting. So,
+[0:19:32] we were
+[0:19:34] when we looked at biobots or the ones
+[0:19:35] that didn't have neurons, those were the
+[0:19:37] ones that showed the most change
+[0:19:40] in their behavior. And what they did was
+[0:19:41] all of them somehow reduced their
+[0:19:44] movement complexity or just stopped
+[0:19:45] moving
+[0:19:46] after the treatment.
+[0:19:49] And whereas in neurobots some of them
+[0:19:51] increased their activity and some of
+[0:19:53] them decreased their activity.
+[0:19:55] So,
+[0:19:56] when we looked at then kind of the
+[0:19:58] relative change in complexity there was
+[0:20:00] a significant difference between
+[0:20:02] neurobots and biobots.
+[0:20:04] And from this so we're trying to wrap
+[0:20:06] our head around this and thinking about
+[0:20:08] neurobots are basically in terms of cell
+[0:20:11] composition, although we haven't fully
+[0:20:13] characterized the composition of outer
+[0:20:15] cells
+[0:20:16] of them. But assuming that they're
+[0:20:19] they're they're both mainly
+[0:20:21] made out of epidermal cells, so the
+[0:20:23] outside is pretty much the same,
+[0:20:25] just the inside is different. So if the
+[0:20:28] ones without neurons are going down and
+[0:20:30] the ones with neurons are not, so that
+[0:20:32] we could maybe extrapolate and say maybe
+[0:20:34] neurons have something to do with this.
+[0:20:37] And later we found out actually
+[0:20:40] this could the bio bots response
+[0:20:42] changing could be explained by changes
+[0:20:44] in
+[0:20:46] properties of cells, other cells like
+[0:20:49] goblet cells in the surface of the bot
+[0:20:51] but that
+[0:20:52] turn out also express GABA receptors. So
+[0:20:55] this is this is very interesting. So
+[0:20:57] somehow neurons are
+[0:20:59] possibly doing something that are
+[0:21:01] overcoming that reduction in movement
+[0:21:03] that we see here.
+[0:21:05] And then
+[0:21:07] yeah, so for the control experiments if
+[0:21:08] we don't treat with PTZ we don't see
+[0:21:11] that difference.
+[0:21:13] So this kind of indirectly tells us that
+[0:21:14] there might be a relationship between
+[0:21:16] them, but we still haven't shown a
+[0:21:18] causal relationship.
+[0:21:21] Then the next thing that we did was to
+[0:21:23] look do some RNA sequencing and compare
+[0:21:26] the transcriptomic profile between
+[0:21:28] neuro bots, bio bots and the sham neuro
+[0:21:30] bots that I mentioned earlier.
+[0:21:34] So what we find is that the most
+[0:21:36] significant we see a big
+[0:21:39] upregulation of a variety of genes.
+[0:21:42] We observed that both when we compare
+[0:21:44] neuro bots and bio bots, but also when
+[0:21:46] we compare neuro bots and sham neuro
+[0:21:48] bots. So the part that is has to do with
+[0:21:51] implanting a clump of tissue in there
+[0:21:53] is not you know the reason we see most
+[0:21:55] of this.
+[0:21:57] And then if we compare shams to bio bots
+[0:22:00] we don't see as much change. You see
+[0:22:01] some change, but not as much change.
+[0:22:03] [clears throat]
+[0:22:04] And then we can look at
+[0:22:07] the pattern of gene expression. This was
+[0:22:10] the data analysis that was done by Megan
+[0:22:12] and Leo
+[0:22:13] and kind of
+[0:22:15] I have don't have time to show all of
+[0:22:16] the
+[0:22:17] all of the all of the analysis that they
+[0:22:19] did, but overall what we find is that
+[0:22:22] we find that all major neurotransmitter
+[0:22:24] receptors are upregulated in the
+[0:22:27] neurobots. And of course, we get the
+[0:22:29] obvious of all the genes that relate to
+[0:22:31] development of the nervous system are
+[0:22:33] upregulated.
+[0:22:35] And we see all these neurotransmitter
+[0:22:37] receptors upregulated.
+[0:22:40] What was more interesting was that we
+[0:22:42] found these genes that are implicated in
+[0:22:45] vision and some other senses were
+[0:22:46] upregulated. And specifically,
+[0:22:49] for vision, there was kind of a coherent
+[0:22:51] kind of upregulation of related genes.
+[0:22:53] It wasn't just like some random here and
+[0:22:55] there
+[0:22:56] genes that were regulated. It was kind
+[0:22:58] of the whole program of starting from
+[0:23:00] the lens and the eye and then
+[0:23:03] rods and cones and retinal cells and
+[0:23:06] ganglion cells. So
+[0:23:08] they're upregulated in all of those
+[0:23:10] genes. And we would really love to
+[0:23:12] investigate this more
+[0:23:14] in future to see behaviorally if we see
+[0:23:16] anything with stimulation and what else
+[0:23:19] we can learn.
+[0:23:21] And we also found genes that are that
+[0:23:23] related to to
+[0:23:24] to synaptic plasticity and learning
+[0:23:27] like the immediate early genes and
+[0:23:29] CAMKII
+[0:23:30] genes.
+[0:23:33] So
+[0:23:35] what's next? There's a lot. There's a
+[0:23:36] lot left to do. All these questions that
+[0:23:38] I mentioned, but also we want to see if
+[0:23:42] neurobots
+[0:23:43] can respond to different sensory
+[0:23:44] stimuli, starting with the ones that we
+[0:23:46] saw upregulation for receptors in the in
+[0:23:49] the RNA seq.
+[0:23:51] And also we want to identify learning
+[0:23:54] rules and also environmental factors
+[0:23:56] that can shape the connectivity and
+[0:23:58] behavior of of the bots
+[0:24:01] and with the goal of kind of finally
+[0:24:03] understanding its rules of
+[0:24:05] self-organization, but also to be able
+[0:24:07] to possibly in future build
+[0:24:10] some neurobots that can wire themselves
+[0:24:13] up and kind of navigate to specific
+[0:24:16] signals.
+[0:24:18] So here I want to thank Mike and
+[0:24:20] everyone else on the team and
+[0:24:23] our funding sources.
+[0:24:24] And thank you for listening and take
+[0:24:26] questions.
+[0:24:29] >> Great.
+[0:24:29] >> Thank you, Helen.
+[0:24:31] Any questions?
+[0:24:33] Thoughts, comments?
+[0:24:38] Robert, please.
+[0:24:42] >> Thanks a lot for this. Can Can anyone
+[0:24:44] hear me? Can everyone hear me? Okay.
+[0:24:47] >> Yes.
+[0:24:47] >> So
+[0:24:49] I am
+[0:24:51] I am I am impressed by the results and
+[0:24:52] I'm quite curious about the this
+[0:24:55] cytoarchitectural property of the of the
+[0:24:56] neurobots that they they tend to be more
+[0:24:59] more elongated. So you you you suggested
+[0:25:02] that the elongation might come from from
+[0:25:04] new right growth inside the the the
+[0:25:07] inside the neurobot.
+[0:25:09] But axons in in a brain are normally
+[0:25:12] under tension constantly. So I'd expect
+[0:25:15] them to more to pull them together, like
+[0:25:18] to not elongate them, to shrink them
+[0:25:20] rather rather than
+[0:25:23] expand them from the from the inside. So
+[0:25:25] do you think the the long axis line of
+[0:25:28] the of the neurobot line up with the the
+[0:25:30] new right tracts?
+[0:25:32] And does the shape change before or
+[0:25:35] after the new right grow out?
+[0:25:37] >> That's a really good really good
+[0:25:39] question.
+[0:25:40] I think at some point if there is no
+[0:25:42] growth, then they won't take any space
+[0:25:45] either, right? Like um I think there is
+[0:25:48] kind of probably some kind of a feedback
+[0:25:50] loop between this tension and growth and
+[0:25:54] that's a really really interesting
+[0:25:55] question. What I One of the things I
+[0:25:57] would really love to look into to do
+[0:25:59] some time lapse
+[0:26:00] um
+[0:26:02] imaging on these just if we could track
+[0:26:05] over time to see what changes are
+[0:26:06] happening as they develop.
+[0:26:09] Maybe that could maybe answer some of
+[0:26:11] this question.
+[0:26:12] Another interesting thing that that
+[0:26:15] could tell us is how stable are any of
+[0:26:17] these processes because
+[0:26:19] these images are basically one snapshot.
+[0:26:23] And during development,
+[0:26:25] when you get, you know, pruning and you
+[0:26:27] know, some connections are lost and some
+[0:26:29] are there, some are not there depending
+[0:26:30] on activity.
+[0:26:31] It would be very interesting to
+[0:26:33] look at that dynamics over time.
+[0:26:38] >> Thank you.
+[0:26:42] Great. Anybody else?
+[0:26:44] Oh, David, please.
+[0:26:48] >> So, this is very very fascinating. I I
+[0:26:52] the questions I was going to ask had to
+[0:26:53] do with the what you got to at the end
+[0:26:55] about the next steps, like
+[0:26:58] like learning and and response to
+[0:27:00] stimuli. Um I have another thought. Um
+[0:27:05] have you done experiments where you put
+[0:27:07] different amounts of neurons in there
+[0:27:10] >> Mhm.
+[0:27:11] >> and see if there's a threshold number of
+[0:27:13] neurons that are needed to do something
+[0:27:16] or what happens if you have too many
+[0:27:17] neurons or what?
+[0:27:19] >> Yeah, this is this is on the to do list
+[0:27:21] for future. I think um the the only
+[0:27:24] thing that
+[0:27:26] I think this was a first kind of brute
+[0:27:28] force experiment that I put as many as I
+[0:27:31] fit as I could fit inside or as as So,
+[0:27:34] this is totally uncontrolled.
+[0:27:37] And um
+[0:27:39] I think the next step is really to
+[0:27:41] standardize this and to kind of
+[0:27:44] count the cells and see how many we are
+[0:27:46] implanting at at a time
+[0:27:48] and how would that affect the behavior.
+[0:27:50] The only characterization that we've
+[0:27:52] done so far is a very very rough looking
+[0:27:55] at um
+[0:27:56] pictures that we took of those clumps
+[0:27:58] that I showed you and look at the size,
+[0:28:01] the relative size of how much neural
+[0:28:03] neural tissue was in there versus the
+[0:28:05] outer tissue. And it doesn't look like
+[0:28:08] there is a big correlation at least with
+[0:28:10] um
+[0:28:11] the the the overall elongation or the
+[0:28:14] complexity. But this is a such a rough
+[0:28:17] measure that I wouldn't trust it that
+[0:28:19] much. I think I want to
+[0:28:20] really have um
+[0:28:23] yeah, the count
+[0:28:25] and the relative sizes to to be able to
+[0:28:27] do that. And And those those are
+[0:28:28] important for
+[0:28:30] for the future steps where we want to
+[0:28:33] be able to compare between different
+[0:28:34] variations.

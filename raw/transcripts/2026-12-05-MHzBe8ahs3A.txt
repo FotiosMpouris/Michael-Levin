@@ -1,0 +1,283 @@
+[0:00:00] Welcome everyone. I'm very happy to have
+[0:00:02] you all here with us to participate in
+[0:00:05] this symposium. This is going to be the
+[0:00:08] wrap-up of some of the chosen products
+[0:00:11] and ideas from a
+[0:00:13] grant that was funded by the John John
+[0:00:16] Templeton Foundation
+[0:00:17] over several years. And this is
+[0:00:21] the the
+[0:00:22] schedule for today and also for for next
+[0:00:25] week. So as you'll see, I'm going to
+[0:00:27] give a brief very brief introduction
+[0:00:29] here to sort of the idea of the project
+[0:00:31] and and then you'll hear from some of
+[0:00:33] the postdocs and staff scientists who
+[0:00:35] were involved in in the work.
+[0:00:38] So we we we wrote some software to go
+[0:00:40] out and kind of quantify at the end of
+[0:00:43] at the end of all of this to sort of
+[0:00:44] quantify the outputs and
+[0:00:46] and try to at least estimate some of the
+[0:00:48] outcomes, so you can see I I was kind of
+[0:00:50] shocked to see actually how much work
+[0:00:53] the folks did. It's pretty remarkable.
+[0:00:55] We had about 46 people from the group
+[0:00:58] represented at one time or another.
+[0:01:00] About 92 publications overall.
+[0:01:03] You know, some some good some good
+[0:01:05] citation numbers already. Some good
+[0:01:07] coverage and you can see
+[0:01:09] you can see the
+[0:01:10] sort of engagement with the with the
+[0:01:12] outside community. So these things are
+[0:01:13] now becoming easier to quantify with
+[0:01:16] with with software tools. So I think
+[0:01:17] that's that's interesting.
+[0:01:19] We did some bibliometrics as well
+[0:01:22] to
+[0:01:23] kind of analyze the the
+[0:01:25] interdisciplinary aspects of this work.
+[0:01:28] So you can see here different
+[0:01:29] different fields across the across all
+[0:01:31] of the different publications.
+[0:01:33] This is this this only counts the the
+[0:01:36] peer-reviewed publications, not the
+[0:01:37] talks and presentations and so on. So
+[0:01:39] you can see that there are a number of
+[0:01:41] disciplines represented here. So we
+[0:01:43] published in areas touching various life
+[0:01:46] sciences, specifically mind and brain
+[0:01:47] sciences, physical, computational, and
+[0:01:50] even a little bit of humanities.
+[0:01:53] Most of our papers touched more than one
+[0:01:56] field. So, as we analyzed, you know, the
+[0:01:59] perhaps the the majority of the papers,
+[0:02:01] um,
+[0:02:02] hit at least four different uh kind of
+[0:02:04] sub disciplines. But
+[0:02:06] that, you know, many of them were spread
+[0:02:07] across different different domains, and
+[0:02:10] then there were some unexpected
+[0:02:11] pairings, which is interesting. So we
+[0:02:13] had a number of studies that actually uh
+[0:02:16] combined concepts that that, you know,
+[0:02:18] are sort of not not typically brought
+[0:02:21] together in in in a lot of in a lot of
+[0:02:22] published work. So I think this, and and
+[0:02:25] you'll see from the from the talks that
+[0:02:27] you're about to hear, you'll see that
+[0:02:28] actually it's it's it's extremely
+[0:02:29] interdisciplinary, this this this kind
+[0:02:31] of work. So the original proposal was
+[0:02:34] around the concept of goals and purpose
+[0:02:38] in in in the life sciences,
+[0:02:40] and our general approach to this was
+[0:02:44] that uh we were going to take a step
+[0:02:46] back from what I call teleophobia, which
+[0:02:48] is basically the unwillingness of many
+[0:02:52] domains of the life sciences to engage
+[0:02:53] with goal directed properties. The idea
+[0:02:56] still, which and I think it's leftover
+[0:02:58] from um
+[0:03:00] you know sort of early days of science
+[0:03:01] that, that goal directedness is a stand
+[0:03:04] in for for some sort of um
+[0:03:07] appeal to to to mysticism or or or
+[0:03:09] something that we're not going to be
+[0:03:11] able to crack. And I think, and I think
+[0:03:12] that's deeply wrong. I think for for
+[0:03:14] decades we've had a good science of of
+[0:03:16] systems, both both biological systems
+[0:03:19] and
+[0:03:20] synthetic systems, as as in cybernetics
+[0:03:22] and so on,
+[0:03:23] that
+[0:03:24] that that can deal with forward looking
+[0:03:26] goal, seeking systems in a very
+[0:03:28] practical, rigorous way. So, so less of
+[0:03:31] that. And also to take a step back from
+[0:03:34] anthropocentrism, this idea that goals
+[0:03:36] are human scale kinds of things that
+[0:03:39] have metacognition, that where you know
+[0:03:41] what your goals are, maybe you like to
+[0:03:42] change your goals, and so on. We're
+[0:03:43] going to step back from all of that, and
+[0:03:45] we're going to do experiments
+[0:03:47] on the mechanisms and basal origins
+[0:03:50] of goal directed behaviors in in all
+[0:03:54] kinds of systems, diverse kinds of
+[0:03:56] living systems that don't necessarily
+[0:03:58] have human scale goals, and that's and
+[0:03:59] that's okay; this is not about humans at
+[0:04:01] all.
+[0:04:01] Um, and the that was the the general uh
+[0:04:04] sort of um backbone of this of this
+[0:04:06] grant, that we can we can study this
+[0:04:08] using tools that are appropriate across
+[0:04:10] the across scales, across different
+[0:04:12] domains, and so on. And so
+[0:04:14] you can you can see you know you can
+[0:04:15] sort of see our the the the the
+[0:04:17] introductory paragraph to the to the
+[0:04:18] original proposal.
+[0:04:20] So um one of the key
+[0:04:23] aspects of the work that you're going to
+[0:04:24] see is that it spreads across different
+[0:04:26] problem spaces. So goals are not only
+[0:04:29] things that motile animals pursue in
+[0:04:31] three-dimensional space, but but life
+[0:04:33] and biology in general has been pursuing
+[0:04:36] goals in all sorts of different problem
+[0:04:38] spaces that are difficult for us to
+[0:04:39] recognize. So humans are pretty good at
+[0:04:42] noticing medium-sized
+[0:04:44] medium-sized kinds of agents
+[0:04:47] moving at medium speeds through
+[0:04:48] three-dimensional space to do
+[0:04:49] interesting things. Birds and you know
+[0:04:52] primates and and and maybe a whale or an
+[0:04:54] octopus and things like that.
+[0:04:55] But long before that, long before we had
+[0:04:57] muscles to move in three-dimensional
+[0:04:59] space and long before we had nerves to
+[0:05:01] be able to do it quickly, life was
+[0:05:03] navigating other spaces. They navigate
+[0:05:05] the high-dimensional space of
+[0:05:07] transcriptional states, gene expression,
+[0:05:09] physiological state spaces, anatomical
+[0:05:12] morphospace, lots of other lots of other
+[0:05:14] spaces. And so,
+[0:05:15] uh, the perception-action loop can
+[0:05:17] happen in, in, in all sorts of domains
+[0:05:19] and that's, and that's very important
+[0:05:20] for us. In order to understand the, the,
+[0:05:22] the origins and the mechanisms of, of
+[0:05:23] goal-directed activity, we have to,
+[0:05:26] we have to go back and, and ask: what
+[0:05:28] did goals look like before they were
+[0:05:30] motile three-dimensional kinds of
+[0:05:32] things?
+[0:05:33] So so so the definitions we had started
+[0:05:36] out in the in the beginning and
+[0:05:38] some some of this was was changed a
+[0:05:40] little bit in some of the work going
+[0:05:41] forward, but this is this is basically
+[0:05:43] the was was our fundamental premise.
+[0:05:45] What what are goals? Goals are set
+[0:05:47] points in some stated problem space that
+[0:05:50] serve as targets of behavioral policies
+[0:05:53] for a system that exhibits some degree
+[0:05:55] of ability to achieve and maintain those
+[0:05:57] set points by navigating that landscape
+[0:06:00] in a context-sensitive manner. In other
+[0:06:02] words, novel circumstances,
+[0:06:03] perturbations, things happen, the system
+[0:06:05] has some degree, maybe very little,
+[0:06:07] maybe extremely a rich degree of
+[0:06:10] capacity to to achieve certain states in
+[0:06:13] that space despite things that are going
+[0:06:15] to happen. And so
+[0:06:17] the idea being that
+[0:06:19] we are going to look at the mechanisms
+[0:06:22] and the policies that allow collective
+[0:06:24] systems in particular, well you know
+[0:06:26] biology in particular, collective
+[0:06:28] intelligence is made of cells and
+[0:06:30] molecular networks and so on. And and
+[0:06:31] this is what we're going to study. So we
+[0:06:33] are not we are specifically not talking
+[0:06:35] about necessarily
+[0:06:37] first person perception of what your
+[0:06:39] goals are. You don't need to know what
+[0:06:41] your goals are in order to be a goal
+[0:06:42] seeking system. You don't need to have
+[0:06:44] extremely high level path planning and
+[0:06:47] and you know forward
+[0:06:49] huge cognitive like goals that that
+[0:06:50] reach long into the future.
+[0:06:52] Those are those are on the spectrum but
+[0:06:53] but this is this is a much more general
+[0:06:55] phenomenon. And so the approach we had
+[0:06:57] were
+[0:06:58] were three aims to establish and
+[0:07:00] characterize new experimental model
+[0:07:02] systems in which we could look at goal
+[0:07:04] directedness in systems where you
+[0:07:06] couldn't say that a long history of
+[0:07:07] selection was responsible for those
+[0:07:09] goals. In other words, where do the
+[0:07:11] goals of novel systems come from in a
+[0:07:13] sense?
+[0:07:14] We developed computational and
+[0:07:15] conceptual frameworks
+[0:07:18] that connect
+[0:07:20] model systems like synthetic
+[0:07:21] multicellularity with
+[0:07:24] the big questions around the emergence,
+[0:07:25] scaling and modification of biological
+[0:07:28] goals.
+[0:07:29] And then and then the aim three to test
+[0:07:31] experimentally how cellular collectives
+[0:07:33] encode, pursue and revise both
+[0:07:36] anatomical and behavioral goals
+[0:07:39] including all sorts of responses to
+[0:07:40] novel novel perturbations.
+[0:07:43] So today you'll hear and and it's sort
+[0:07:46] of spread across across two weeks
+[0:07:47] between today and and next week you're
+[0:07:49] going to hear
+[0:07:52] talks spread into into four categories
+[0:07:54] roughly. So this is the mind map of of
+[0:07:56] what you're going to hear.
+[0:07:57] So some of us worked on tools for
+[0:07:59] detection and quantification of
+[0:08:01] behavioral policies and novel systems.
+[0:08:03] So these are computational and
+[0:08:05] conceptual frameworks for for
+[0:08:07] recognizing when it is that systems have
+[0:08:10] goal directedness.
+[0:08:11] Um there was some modeling of the origin
+[0:08:14] of goals. We we could call that
+[0:08:16] teleogenesis. So so the actual process
+[0:08:18] of goals arising as a system comes into
+[0:08:21] being, right? So we can we can track how
+[0:08:23] they how they how they come into being
+[0:08:25] and how they scale.
+[0:08:26] Then
+[0:08:28] examples of problem solving in the
+[0:08:30] pursuit of goals. So the degree of
+[0:08:31] competency with which you pursue your
+[0:08:33] goals are a sort of measure of of
+[0:08:35] intelligence. That's a it's one way to
+[0:08:36] define intelligence. And so novel novel
+[0:08:40] as as we develop these as as we develop
+[0:08:41] these tools, of course, new examples
+[0:08:43] will then be discovered. So so you're
+[0:08:44] going to see a couple of examples of
+[0:08:46] that.
+[0:08:48] And then the characterization of novel
+[0:08:51] policies and goal states in biota that
+[0:08:53] has not had a history in this in this
+[0:08:55] large scale configuration.
+[0:08:57] So the most important thing I want to do
+[0:08:59] up front because
+[0:09:02] we want to make sure to get this in
+[0:09:03] before all the all the science is to
+[0:09:04] thank our funder. So John Templeton
+[0:09:06] Foundation has been an amazing partner
+[0:09:08] for us over the years. Extremely
+[0:09:11] extremely important this this kind of
+[0:09:13] work itself. I don't think
+[0:09:16] would have been would have been
+[0:09:17] supported in this in this format by by
+[0:09:20] almost any other funder in the
+[0:09:21] landscape. This is a really unique kind
+[0:09:23] of kind of project. And so I thank the
+[0:09:26] the four people that are listed here
+[0:09:27] with whom we've we've had a relationship
+[0:09:29] for these years and and and and many
+[0:09:31] others in the foundation I'm sure we're
+[0:09:33] helping behind the scenes. So I'll stop
+[0:09:35] here and then you can hear the first
+[0:09:37] talk. Thank you.

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03",
- "checked_at": "2026-12-03 9:25 AM ET",
+ "updated": "2026-12-10",
+ "checked_at": "2026-12-10 9:28 AM ET",
  "sources": {
   "video": "yt-dlp flat playlist of youtube.com/@drmichaellevin/videos + per-video upload_date; guest interviews and talks on other channels found by YouTube search and checked by hand (item has appearance: guest)",
   "paper": "Crossref works filtered by ORCID 0000-0001-7292-8084 (only works where his ORCID is attached)",
@@ -8,6 +8,121 @@
   "blog": "thoughtforms.life RSS feed"
  },
  "items": [
+  {
+   "kind": "post",
+   "date": "2026-12-09",
+   "title": "Shares his blog post \"Book suggestions\" (a link only, no words of his own)",
+   "url": "https://x.com/drmichaellevin/status/2130739782300901817",
+   "source": "X @drmichaellevin",
+   "note": "Link in the post: https://thoughtforms.life/book-suggestions/"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-08",
+   "title": "\"The Heart's Signal and the Brain that Reads It\" by Mena F. Abdelsayed",
+   "url": "https://www.youtube.com/watch?v=SGJGcIUpp4s",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 46:44",
+   "page": "2026-12-08-hearts-signal-brain-reads-it-mena-abdelsayed"
+  },
+  {
+   "kind": "paper",
+   "date": "2026-12-08",
+   "title": "Bootstrapping Life-Inspired Machine Intelligence: The Biological Route from Chemistry to Cognition and Creativity",
+   "url": "https://doi.org/10.1016/j.plrev.2026.12.002",
+   "source": "Physics of Life Reviews",
+   "status": "peer-reviewed",
+   "authors": "Pezzulo, Levin",
+   "note": "Peer-reviewed",
+   "date_basis": "DOI registered"
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-08",
+   "title": "Shares his blog post \"But Where is the Memory?! A Discussion of Training Gene-regulatory Networks and its Implications\" (a link only, no words of his own)",
+   "url": "https://x.com/drmichaellevin/status/2130261312437457147",
+   "source": "X @drmichaellevin",
+   "note": "Link in the post: https://thoughtforms.life/but-where-is-the-memory-a-discussion-of-training-gene-regulatory-networks-and-its-implications/"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-05",
+   "title": "Group Discussion #1 after presentations of day 1 in our symposium on biological goals",
+   "url": "https://www.youtube.com/watch?v=EmFuAAFRFt0",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 23:42",
+   "page": "2026-12-05-group-discussion-1-biological-goals"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-05",
+   "title": "\"New Living Beings as Mirrors and Periscopes\" by Michael Levin",
+   "url": "https://www.youtube.com/watch?v=cpKhuxmdn_o",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 44:36",
+   "page": "2026-12-05-new-living-beings-mirrors-periscopes"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-05",
+   "title": "\"Movement Ecology of Xenobots: Physiology and Behavior of Novel Beings\" by Vaibhav Pai",
+   "url": "https://www.youtube.com/watch?v=cjd8T38HkuU",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 30:09",
+   "page": "2026-12-05-movement-ecology-xenobots-vaibhav-pai"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-05",
+   "title": "\"Neurobots: Living Cellular Robots with a Nervous System\" by Haleh Fotowat",
+   "url": "https://www.youtube.com/watch?v=jenXIqUE4vA",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 28:38",
+   "page": "2026-12-05-neurobots-haleh-fotowat"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-05",
+   "title": "\"Transcriptional solutions of planaria regenerating in a chemical stressor\" by Stefania Kapsetaki",
+   "url": "https://www.youtube.com/watch?v=zsK5KFoQv1Y",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 25:13",
+   "page": "2026-12-05-transcriptional-solutions-planaria-stefania-kapsetaki"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-05",
+   "title": "\"Misalignment in aging\" by Léo Pio Lopez",
+   "url": "https://www.youtube.com/watch?v=IgigYVV01wo",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 25:15",
+   "page": "2026-12-05-misalignment-in-aging-leo-pio-lopez"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-05",
+   "title": "Introduction to symposium: new model systems, mechanisms, origins, and disorders of biological goals",
+   "url": "https://www.youtube.com/watch?v=MHzBe8ahs3A",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 9:39",
+   "page": "2026-12-05-introduction-symposium-biological-goals"
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-05",
+   "title": "\"Fun project for the evening. My kid and I cranked up Greaseweazle with a specially-modified old 5.25\" floppy drive and managed to get perfect data reads off my old Dec Pro 350 floppies from 1984-1986. Amazing that medium lasted for 40 years!  I'm just starting to dig through the contents (GPT figured out how to read the DEC Prose files), but one of the files is \"planaria.exp\" which I believe is a list of planarian experiments 15-year-old me was planning for the deep future. I wonder how many of them my lab has done by now.  I'll know soon.  Tons more projects from back in the day - code, plans, writing, etc. are showing up.\"",
+   "url": "https://x.com/drmichaellevin/status/2129395553263816921",
+   "source": "X @drmichaellevin",
+   "note": "Posted 9:00 PM ET on 2026-12-05 (2026-12-06 UTC), with a photo."
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-05",
+   "title": "\"I've been flat out with deadlines for a couple of weeks. Looks like a couple of new science writing pieces have come out meanwhile. I'll try to catch up and scan backward in the comments a bit. \n\nMeanwhile, the first day of our symposium is uploaded:\" (links the YouTube playlist \"JTF Project Workshop 2026\")",
+   "url": "https://x.com/drmichaellevin/status/2129345727859917311",
+   "source": "X @drmichaellevin",
+   "note": "Link in the post: https://www.youtube.com/playlist?list=PLbQqfNtutDjY (the first day of the symposium; the day-1 videos are in the feed)"
+  },
   {
    "kind": "video",
    "date": "2026-12-03",
@@ -793,6 +908,14 @@
   },
   {
    "kind": "blog",
+   "date": "2023-12-13",
+   "title": "Book suggestions",
+   "url": "https://thoughtforms.life/book-suggestions/",
+   "source": "thoughtforms.life",
+   "note": "First published 2023-12-13 (last updated 2023-12-28); he shared it on X on 2026-12-09."
+  },
+  {
+   "kind": "blog",
    "date": "2023-11-16",
    "title": "Starter Pack: introductory materials to my lab’s academic work",
    "url": "https://thoughtforms.life/starter-pack-introductory-materials-to-my-labs-academic-work/",
@@ -806,6 +929,14 @@
    "url": "https://thoughtforms.life/cancer-and-cellular-voltage-the-amazing-slide-i-never-show-anymore/",
    "source": "thoughtforms.life",
    "note": "First published 2023-11-14; he shared it on X on 2026-11-29."
+  },
+  {
+   "kind": "blog",
+   "date": "2023-10-31",
+   "title": "But Where is the Memory?! A Discussion of Training Gene-regulatory Networks and its Implications",
+   "url": "https://thoughtforms.life/but-where-is-the-memory-a-discussion-of-training-gene-regulatory-networks-and-its-implications/",
+   "source": "thoughtforms.life",
+   "note": "First published 2023-10-31; he shared it on X on 2026-12-08."
   },
   {
    "kind": "blog",

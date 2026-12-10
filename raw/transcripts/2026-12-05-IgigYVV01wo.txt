@@ -1,0 +1,687 @@
+[0:00:00] So, hello everyone. So, I'm Leo Pez.
+[0:00:04] And today I will present you what we
+[0:00:07] have done on aging. So, and more
+[0:00:09] particularly the loss of gold
+[0:00:11] on atavistic genetic association.
+[0:00:14] I will also talk a bit about the city of
+[0:00:16] aging.
+[0:00:17] So, my presentation will be around 20
+[0:00:20] minutes, 25 minutes max. And
+[0:00:24] so this is the outline. I will start
+[0:00:26] with a bit with the cognitive lens we
+[0:00:27] have on biological systems that Michael
+[0:00:30] started to introduce.
+[0:00:31] We'll talk very briefly about
+[0:00:33] bioelectricity.
+[0:00:34] And then I will go for the
+[0:00:35] bioelectricity of aging and the aging as
+[0:00:38] a loss of gold thickness and the
+[0:00:39] prediction we made that we tested with
+[0:00:41] the atavistic genetic expression
+[0:00:43] association.
+[0:00:44] And I will finish with some future
+[0:00:46] research.
+[0:00:48] So,
+[0:00:49] we have this
+[0:00:51] cognitive lens on biological systems.
+[0:00:52] So, we see biological systems as
+[0:00:54] multi-scale competence architecture.
+[0:00:58] So, it is important because we will use
+[0:00:59] it for the simulation I will present you
+[0:01:01] today.
+[0:01:02] And here, so it means we we we think we
+[0:01:05] have cognition at different levels of
+[0:01:07] biological organization.
+[0:01:09] And you don't have to understand
+[0:01:10] cognition as
+[0:01:12] high-level cognition or consciousness,
+[0:01:13] but more in the cybernetic way. So,
+[0:01:17] formation processing, decision making,
+[0:01:20] learning also.
+[0:01:22] And
+[0:01:23] we
+[0:01:25] so we want to model biological systems
+[0:01:26] as
+[0:01:27] as as as
+[0:01:29] the cognitive systems and we have a
+[0:01:31] scale of cognitive levels that you can
+[0:01:33] see one here, one scale that has been
+[0:01:35] developed by Wiener, the the inventor of
+[0:01:38] cybernetics.
+[0:01:39] And we want to model the biological
+[0:01:41] systems as cognitive ones to the extent
+[0:01:44] that it will give us more improved or
+[0:01:47] predictive and control capabilities.
+[0:01:50] So, we like to
+[0:01:54] we like to use the idea of the cognitive
+[0:01:57] lycone so that I will introduce here
+[0:01:59] because will use it later.
+[0:02:01] And uh so the cognitive lycone to uh
+[0:02:05] is uh
+[0:02:06] um a region of space-time. So you have
+[0:02:08] the organism that say in its center and
+[0:02:10] it represents in a sense the degree of
+[0:02:13] sophistication of an agent or its scale
+[0:02:16] of its goal directiveness. So here you
+[0:02:18] have an example for human uh like here
+[0:02:21] an AI for example.
+[0:02:24] And and uh and we think that we have we
+[0:02:27] are all in cognitive intelligences. So
+[0:02:30] and when we have the appropriate
+[0:02:32] principles in the network of agents, we
+[0:02:35] can create uh high intelligences and so
+[0:02:38] on creating compound intelligences.
+[0:02:42] So
+[0:02:43] if we have this multi-scale
+[0:02:44] computational architecture, we have also
+[0:02:46] this multi-scale goal-directed behavior.
+[0:02:49] Um
+[0:02:49] so I Michael said so goal goal a goal
+[0:02:53] here is a position in some state space.
+[0:02:55] So you can like in control theory or
+[0:02:57] cybernetics and we have different
+[0:02:59] spaces. So for the cells it can be
+[0:03:01] transcriptional, for organs
+[0:03:02] physiological
+[0:03:03] um etc. And and and the system will also
+[0:03:07] spend energy to try to reach some uh
+[0:03:12] goal state.
+[0:03:13] And um
+[0:03:14] also when it it is deviating from from
+[0:03:17] it.
+[0:03:18] And uh the the we we can see in a sense
+[0:03:20] uh also the degree of sophistication of
+[0:03:23] the system by how much it can uh regain
+[0:03:26] uh
+[0:03:27] uh some state space in different ways.
+[0:03:29] So it's very close to the definition of
+[0:03:32] uh William James of
+[0:03:33] from William James of intelligence that
+[0:03:35] is the ability to reach the same goal by
+[0:03:37] different means.
+[0:03:39] So in a in a sense
+[0:03:41] we think that evolution pivoted the same
+[0:03:43] strategies we have to navigate different
+[0:03:45] spaces to to to give the high
+[0:03:47] intelligences uh that we have for
+[0:03:49] example for us in the 3D in the 3D
+[0:03:51] space.
+[0:03:52] Uh traditional of the traditional
+[0:03:54] behavior.
+[0:03:55] Um
+[0:03:57] yes. So now briefly I will introduce you
+[0:04:00] to bioelectricity and I will continue
+[0:04:02] with bioelectricity of aging. So we see
+[0:04:04] bioelectricity as an interface interface
+[0:04:06] to
+[0:04:07] high level anatomical control.
+[0:04:09] So
+[0:04:11] so it can controls anatomy and the
+[0:04:14] regeneration. So here you have an
+[0:04:15] example of an experiment where here you
+[0:04:17] have the bioelectrical pattern of
+[0:04:20] planaria. So for people that don't know
+[0:04:22] planaria is worm that can be
+[0:04:26] we can cut it in 276
+[0:04:28] pieces and we will have after
+[0:04:30] regeneration 276
+[0:04:33] identical worms. So it has incredible
+[0:04:36] regeneration capabilities.
+[0:04:38] And and and we can manipulate the the
+[0:04:41] the bioelectrical pattern
+[0:04:43] and we can put we if we impose in
+[0:04:46] the same bioelectrical pattern the head
+[0:04:47] at the level of the tail and then we we
+[0:04:49] we cut it we can obtain two headed
+[0:04:52] worms. So we can manipulate
+[0:04:54] anatomy via the bioelectrical pattern.
+[0:04:56] We can also induce eyes in in tadpole
+[0:04:59] for example in
+[0:05:00] in
+[0:05:01] in tissues that should not have an eye
+[0:05:03] like like the gut.
+[0:05:05] So we really see
+[0:05:06] the bioelectrical pattern as a top down
+[0:05:08] interface for anatomical control.
+[0:05:13] And that we can use for regeneration but
+[0:05:16] also here for anti-aging interventions.
+[0:05:20] So when when I arrived in the lab so we
+[0:05:23] we didn't have a lot in the literature
+[0:05:24] about the bioelectricity of aging.
+[0:05:27] But we we relax if
+[0:05:29] a bioelectricity can control the anatomy
+[0:05:31] and aging is the degradation of the
+[0:05:33] anatomy during time.
+[0:05:35] What about bioelectricity as a cause or
+[0:05:37] important layer of aging?
+[0:05:39] So
+[0:05:42] so what what what we did is in this
+[0:05:44] paper here is that we we crossed into
+[0:05:46] the literature everything about
+[0:05:48] bioelectricity and and and
+[0:05:51] like channels and gap junctions and age
+[0:05:53] related diseases and hallmarks of aging
+[0:05:55] and we found a lot of things.
+[0:05:57] So
+[0:05:59] and here you have an example of all the
+[0:06:01] the links we we found between
+[0:06:02] bioelectricity and the hallmarks of
+[0:06:04] aging And we we we had a lot of links,
+[0:06:07] sometimes bidirectional, sometimes
+[0:06:09] unidirectional in terms of causal
+[0:06:11] effect.
+[0:06:13] And in this paper we made
+[0:06:15] uh three hypotheses. The first one it is
+[0:06:17] that aging is due or partly due to
+[0:06:19] corruption of the political pattern over
+[0:06:20] time. So so this is the main one.
+[0:06:23] Or and and uh you you have an example
+[0:06:26] here. So after development we we start
+[0:06:28] to see like a fuzzy political pattern
+[0:06:31] encoded that is encoding like the
+[0:06:33] the anatomical goal for an adult form.
+[0:06:37] And the second hypothesis was made aging
+[0:06:40] is due to the loss of cellular
+[0:06:41] competency, so to interpret the
+[0:06:43] biological pattern or both of them.
+[0:06:46] And we have part of the we we had part
+[0:06:49] of the answer
+[0:06:51] uh via the work of Hamid Sedeghi which
+[0:06:53] is who is uh um a postdoc in the lab. So
+[0:06:57] he found that we have this senescent
+[0:06:59] associated membrane membrane
+[0:07:01] depolarization.
+[0:07:02] So it means that
+[0:07:04] we know that during aging we have an
+[0:07:05] accumulation of senescent cells.
+[0:07:08] And um and it means that if we have this
+[0:07:10] accumulation of senescent cells, we have
+[0:07:12] also an accumulation of the corruption
+[0:07:14] of the political pattern with this
+[0:07:16] particular uh membrane depolarization
+[0:07:18] that we have
+[0:07:19] in these senescent cells.
+[0:07:21] So it was it it was like part of the um
+[0:07:25] answer for this hypothesis of the
+[0:07:27] biological pattern corruption in aging.
+[0:07:31] Stephanie Kepsetaki that that will
+[0:07:32] present also uh after found uh
+[0:07:36] um
+[0:07:37] specific a political pattern associated
+[0:07:39] to immortal hydra compared to mortal
+[0:07:41] hydra.
+[0:07:43] And we also
+[0:07:44] uh very recently we also um
+[0:07:47] manipulated the biological pattern by
+[0:07:50] the we we we applied another expression
+[0:07:52] of Y and ion channels and we increased
+[0:07:55] the uh total lifespan of Drosophila
+[0:07:58] from median lifespan sorry of
+[0:08:01] by 61% increase.
+[0:08:04] We also doing so also we we also uh
+[0:08:08] gave the uh the Drosophila particularly
+[0:08:12] for the female
+[0:08:13] some resistances to different stress. So
+[0:08:16] here we have 72% for example on
+[0:08:18] starvation
+[0:08:19] of increase of median lifespan. So for
+[0:08:21] us bioelectricity is is definitely
+[0:08:25] this work this work we have also in the
+[0:08:26] Mitch McVey's lab and then
+[0:08:29] was on there in collaboration. So so and
+[0:08:32] definitely bioelectricity we think is is
+[0:08:35] is
+[0:08:36] how do you say that
+[0:08:37] is linked to to to to to aging.
+[0:08:41] Um but it was it was not all because
+[0:08:45] we can see the biological pattern here
+[0:08:46] as maybe
+[0:08:48] an anatomical goal that is encoded in
+[0:08:51] the biological layer but we wanted to
+[0:08:53] understand exactly what's happening in
+[0:08:55] the multi-scale competency architecture
+[0:08:59] after development. So so how our aging
+[0:09:02] can can happen. So we we developed a
+[0:09:04] model. So we've Benedict Artoll in the
+[0:09:06] lab.
+[0:09:08] So we used
+[0:09:11] neural cellular automata. So this is
+[0:09:14] specific kind of
+[0:09:16] AI architecture
+[0:09:17] where we have each cell
+[0:09:20] that is controlled by a neural network
+[0:09:22] and the collective decision making of
+[0:09:24] the cells here on the grid will give
+[0:09:26] rise to system level behavior. So here
+[0:09:29] they have to do morphogenesis.
+[0:09:31] And the key point in this model is that
+[0:09:35] we the the the cells or evolved
+[0:09:39] to perform only development nothing
+[0:09:42] else. We we don't select the organisms
+[0:09:44] for good morphogenesis or aging just to
+[0:09:46] do development.
+[0:09:48] And this is what we found.
+[0:09:49] So here you have the lifetime of four
+[0:09:51] different organisms. The target
+[0:09:53] morphology is a smiley face
+[0:09:56] and they all perform a very good
+[0:09:58] development. They have been selected for
+[0:10:00] that. But after development we we
+[0:10:02] started to to look at what's happening
+[0:10:04] now after development and we found
+[0:10:07] a decline in morphology
+[0:10:09] that we interpret as aging. Even
+[0:10:10] sometimes they use organs like here they
+[0:10:12] use the eyes that here you can we can
+[0:10:15] understand it as as as there.
+[0:10:17] So
+[0:10:19] the key point here it is that aging is
+[0:10:21] happening without any external
+[0:10:23] perturbation
+[0:10:25] or accumulation of damage or nodes
+[0:10:28] which is the main theory in aging.
+[0:10:30] So we we we interpreted it as aging as a
+[0:10:33] loss of goal directedness in morphospace
+[0:10:35] after development because in
+[0:10:36] evolutionary loop the only thing that is
+[0:10:38] really implemented is just to do
+[0:10:40] development to reach the target
+[0:10:41] morphology.
+[0:10:43] So we don't need any external
+[0:10:44] perturbation or nodes
+[0:10:46] to have morphological decline.
+[0:10:50] And
+[0:10:51] this is not all we also found in this
+[0:10:52] paper that we could reactivate
+[0:10:54] regeneration
+[0:10:56] by
+[0:10:57] reimposing like embryonic information.
+[0:10:59] So for example here
+[0:11:01] we have the the
+[0:11:03] the organism that can lose an eye. For
+[0:11:05] example this is the right eye here in
+[0:11:07] green.
+[0:11:08] They lose an eye and if we reimpose at
+[0:11:11] the level of the cells
+[0:11:13] the embryonic information they had
+[0:11:16] during embryogenesis so like the hidden
+[0:11:18] state they had
+[0:11:19] we we we saw that we could reactivate
+[0:11:21] regeneration and they have they have
+[0:11:23] never been trained for that.
+[0:11:26] So
+[0:11:27] this this this work
+[0:11:32] is doing different predictions. So the
+[0:11:34] main one is that
+[0:11:35] never ending anatomical goals
+[0:11:39] should lead to minimal aging and also
+[0:11:41] lower cancer rates.
+[0:11:43] So we have two kind of for example
+[0:11:46] never ending anatomical goals. So we
+[0:11:48] have continuous growth
+[0:11:49] and whole body regeneration.
+[0:11:52] And we have different organisms that we
+[0:11:53] know like lobsters, axolotl or some
+[0:11:56] trees
+[0:11:58] that show negligible [clears throat]
+[0:11:59] aging
+[0:12:01] and so extreme longevity in in
+[0:12:03] these different cases.
+[0:12:06] And
+[0:12:08] also continuous anatomical goal
+[0:12:10] directedness so you you have never
+[0:12:12] never-ending identical goals to deal
+[0:12:14] also to um the maintenance of cellular
+[0:12:17] coordination
+[0:12:18] so uh less cancer
+[0:12:21] uh because it prevents the cells to push
+[0:12:23] you like lower cellular goals uh
+[0:12:26] that selfish cellular goals in a sense.
+[0:12:30] So
+[0:12:31] I will do now a very brief digression to
+[0:12:34] with with cancer because cancer so so
+[0:12:37] this was this the predictions we had and
+[0:12:39] uh
+[0:12:40] in the multi-cell competency
+[0:12:41] architecture a goal size can scale up so
+[0:12:46] uh group of cells can do something that
+[0:12:47] no one cell no single cell can do so to
+[0:12:50] do development and create uh a very
+[0:12:52] complex anatomy but goal size can also
+[0:12:54] scales down so when cells will start to
+[0:12:57] follow their own cellular goals like
+[0:12:58] cancer
+[0:12:59] and um that can be seen in a sense to as
+[0:13:02] a reversion to uh
+[0:13:04] unicellular behavior.
+[0:13:07] And um
+[0:13:08] so in the in the in the field of cancer
+[0:13:10] we have this uh theory that is called
+[0:13:13] the atavistic theory of cancer
+[0:13:15] and that that shows an over expression
+[0:13:17] of the most ancient genes
+[0:13:19] so during uh cancer that suggesting this
+[0:13:22] reversion of cancer cells to what
+[0:13:23] unicellular behavior so we are like
+[0:13:26] what's happening to aging cells?
+[0:13:28] We applied um so and and this leads to
+[0:13:31] this idea of atavistic genetic
+[0:13:33] expression dissociation.
+[0:13:35] Um so to to test this hypothesis also we
+[0:13:39] we we applied this meta
+[0:13:41] phylostratigraphic analysis
+[0:13:44] um on different kind of cells and
+[0:13:46] tissues transcript using different kind
+[0:13:49] of cells and tissues genomic data.
+[0:13:51] So basically what we did is we associate
+[0:13:54] an evolutionary age to each
+[0:13:55] differentially expressed genes and we
+[0:13:57] compute if we have an over
+[0:13:58] representation or an under
+[0:14:00] representation of a different um strata
+[0:14:04] so different evolutionary ages
+[0:14:06] um compared to uh the distribution the
+[0:14:09] whole distribution of um
+[0:14:11] of evolutionary uh
+[0:14:14] uh
+[0:14:15] ages uh of old genes, I think, all human
+[0:14:18] genes, because it was mainly it was
+[0:14:21] human human
+[0:14:23] human transcriptomic data.
+[0:14:24] And this is what we obtained. So we have
+[0:14:27] here two aging
+[0:14:30] signature.
+[0:14:31] And what we found is is is
+[0:14:34] for both of them we have an important
+[0:14:36] overrepresentation
+[0:14:38] of the so the most important change is
+[0:14:41] in the most ancient genes
+[0:14:43] so here.
+[0:14:44] So for for both of them we have also an
+[0:14:46] underrepresentation in the youngest
+[0:14:49] genes in
+[0:14:52] in evolution.
+[0:14:53] So this effect, so the this kind of
+[0:14:56] atavistic genetic expression, we found
+[0:14:58] it for
+[0:14:59] skin, senescent mesenchymal senescent,
+[0:15:02] immune, ovarian, and human progenitor
+[0:15:04] cells.
+[0:15:05] And
+[0:15:07] but this is not exactly like in cancer
+[0:15:09] that that has the same kind of atavistic
+[0:15:12] pattern, let's say.
+[0:15:14] And we have an atavistic genetic
+[0:15:16] expression dissociation because
+[0:15:18] sometimes in the most important changes
+[0:15:20] here, so we have in the the most ancient
+[0:15:23] genes, sorry, sometimes we have more
+[0:15:25] upregulation, sometimes we have more
+[0:15:27] downregulation.
+[0:15:30] Yeah.
+[0:15:31] So it it seems that the cells are or or
+[0:15:33] like more lost in a sense in
+[0:15:35] phylogenetic space or evolutionary
+[0:15:37] space.
+[0:15:39] We don't have this effect
+[0:15:41] for brain and stem cells
+[0:15:43] that may be compatible also with
+[0:15:45] differential aging data that we have in
+[0:15:47] the literature.
+[0:15:51] So overall
+[0:15:53] we we can see aging in our in in this
+[0:15:56] framework
+[0:15:57] this way. So
+[0:15:59] during during development all cells are
+[0:16:01] aligned, so they create in a sense a
+[0:16:04] bigger cognitive like cone.
+[0:16:07] They align to they align towards the
+[0:16:09] higher anatomical goal, which is to
+[0:16:12] reach an adult
+[0:16:15] And once done they are they are a bit
+[0:16:17] lost and they are starting to follow
+[0:16:19] their own cellular goals. So at least
+[0:16:21] explore their their their space or here
+[0:16:24] for
+[0:16:25] expression association that they are
+[0:16:27] exploring maybe their
+[0:16:29] transcript transcriptome space.
+[0:16:31] And and this analysis can be also
+[0:16:34] understood maybe in another way like the
+[0:16:36] loss of cellular identity that that has
+[0:16:38] been identified also in the aging
+[0:16:40] literature.
+[0:16:43] So
+[0:16:44] overall this is we have
+[0:16:47] three different aging paradigms.
+[0:16:49] Um
+[0:16:51] the most um the most general is the loss
+[0:16:54] of gold directedness one and then we
+[0:16:56] have two downstream
+[0:16:58] um potential mechanisms or consequences.
+[0:17:01] So first is loss of biological
+[0:17:03] morphostatic information. So it's
+[0:17:05] the the goal or the the tiger morphology
+[0:17:08] encoded in the biological pattern is
+[0:17:10] starting to to get fuzzy leading to
+[0:17:13] aging. And we have this uh tavistic and
+[0:17:15] downstream again we have the
+[0:17:17] genetic expression dissociation.
+[0:17:20] So in the theoretical landscape of aging
+[0:17:22] this is how we we could be and located.
+[0:17:25] Um we have
+[0:17:27] now we the the the main theories of
+[0:17:30] aging or damage based theories.
+[0:17:32] So basically that aging is due um to um
+[0:17:37] entropy
+[0:17:38] yeah so physics.
+[0:17:39] Then we have the accumulation of damage.
+[0:17:42] Then we have the programmatic based
+[0:17:43] theories. So aging is due to
+[0:17:46] evolutionary trade offs so evolution
+[0:17:49] since programmed aging.
+[0:17:51] And now we have the cognitive based um
+[0:17:56] theory of aging. So um that is the loss
+[0:17:59] of gold rectiness. So aging is
+[0:18:02] is due first to um a defect of the
+[0:18:05] collective.
+[0:18:10] Yes. So for for for the future research
+[0:18:13] if you are interested in um we we also
+[0:18:16] just published this uh
+[0:18:18] this paper on mid scale
+[0:18:21] and the the impact for um for um
+[0:18:26] from cells to humans to society and the
+[0:18:28] species
+[0:18:30] um if you are interested in and the
+[0:18:33] take-home message
+[0:18:34] is so first aging is loss of gold
+[0:18:37] rectitude in space
+[0:18:39] and here it can't only be treated as
+[0:18:41] damage accumulation.
+[0:18:43] In our model finally damage damage
+[0:18:45] accumulation is or noise accumulation is
+[0:18:48] the
+[0:18:49] can will cause an acceleration of aging
+[0:18:52] but it it is not
+[0:18:54] the ultimate cause.
+[0:18:57] And the problem here it is that we need
+[0:18:59] to focus
+[0:19:01] on the organism capacity to maintain or
+[0:19:03] pursue coordinative biological goals
+[0:19:07] to to avoid aging.
+[0:19:08] So so the loss of gold rectitude is is
+[0:19:11] we we we lose in a sense there is no uh
+[0:19:15] higher anatomical shape goal anymore.
+[0:19:18] Um
+[0:19:20] the second point for the
+[0:19:22] of aging is that
+[0:19:24] um we have potentially this corruption
+[0:19:26] of the biological pattern encoding the
+[0:19:28] anatomical goals so there is some sort
+[0:19:30] of goal misspecification
+[0:19:32] or misgeneralization after for the cells
+[0:19:34] leading to aging and at genetic level so
+[0:19:37] we have this genetic expression
+[0:19:39] dissociation
+[0:19:40] so cells are all lost in a sense in
+[0:19:42] evolutionary space
+[0:19:44] and and smaller goals are pursued in the
+[0:19:47] extreme case it could be cancer.
+[0:19:49] So if we have this um
+[0:19:52] let's say this agency-based medicine or
+[0:19:55] or if we want to develop a biomedicine
+[0:19:56] of aging
+[0:19:58] uh the the
+[0:19:59] the the this work will is is more about
+[0:20:02] how to we need to focus on on rewriting
+[0:20:05] the anatomical goal
+[0:20:07] to to to to to to produce more alignment
+[0:20:11] so for the cells and avoid
+[0:20:14] avoid the the degradation of the
+[0:20:16] anatomy.
+[0:20:17] Um
+[0:20:19] and yes I think yeah thank you very much
+[0:20:22] and course I thank
+[0:20:24] Michael Michael and all the the people
+[0:20:27] that contributed to to to this work
+[0:20:29] here.
+[0:20:30] Thank you very much.
+[0:20:40] >> Great. Thanks Leo.
+[0:20:41] And can you remind me are we taking a
+[0:20:43] couple of questions now or are we saving
+[0:20:44] everything till the discussion section
+[0:20:46] at the end?
+[0:20:47] >> Great question. We have till 12:10 for
+[0:20:50] questions.
+[0:20:51] >> Okay, excellent. Okay, yeah, anybody
+[0:20:54] have anything?
+[0:20:58] >> I'm trying to raise my hand here. I
+[0:20:59] can't seem to find the button.
+[0:21:02] Right if I ask a question?
+[0:21:03] >> Please.
+[0:21:04] >> Um so thanks that was an amazing
+[0:21:05] presentation. Thank you.
+[0:21:07] I guess I'm just wondering this might be
+[0:21:08] more about something I should look into
+[0:21:10] in the literature, but
+[0:21:11] this idea of a persistent morphological
+[0:21:13] goal seems like
+[0:21:15] you know the solution to a lot of this.
+[0:21:16] So I'm just wondering why there are some
+[0:21:18] forms of nature that have that
+[0:21:20] intrinsically and some that don't and
+[0:21:21] like how we can
+[0:21:23] yeah, what's what's what's that
+[0:21:24] distinction
+[0:21:26] about?
+[0:21:29] >> Yeah.
+[0:21:30] Yeah, this is this is a good question.
+[0:21:32] We
+[0:21:33] it's
+[0:21:38] so here it's more related to it's more
+[0:21:41] evolutionary explanations. So so maybe
+[0:21:43] so some some organisms
+[0:21:46] we don't know exactly why they kept for
+[0:21:48] example these regenerative capabilities
+[0:21:50] or unending
+[0:21:52] but for for for example
+[0:21:55] for some
+[0:21:56] some
+[0:21:57] species it could be due
+[0:22:00] to
+[0:22:02] to avoid for example the spread spread
+[0:22:03] of pathogens. So they have to they have
+[0:22:06] to die. You have this work from Peter
+[0:22:09] Litsky for example, but it could be also
+[0:22:11] also due to ecological reasons. So it
+[0:22:14] means that if for example you you
+[0:22:17] you you want your
+[0:22:18] the species to survive
+[0:22:20] but you have but they have like parasite
+[0:22:24] that could sterilize
+[0:22:26] the different individuals.
+[0:22:28] Uh if you
+[0:22:30] live a very long life,
+[0:22:32] you have a spread the the model the
+[0:22:34] model the modeling will show like a
+[0:22:36] spread of the pathogens in the whole
+[0:22:38] population. So it means that then the
+[0:22:41] species will die basically. So it could
+[0:22:43] be one explanation.
+[0:22:45] >> Oh so that that almost suggests that the
+[0:22:48] base case would be this persistent goal
+[0:22:51] and death would be some kind of
+[0:22:52] adaptation.
+[0:22:53] That's interesting.
+[0:22:55] >> Yeah yeah yeah yeah.
+[0:22:57] >> Yeah I mean I think that's I think
+[0:22:59] that's quite reasonable in the in the
+[0:23:01] case of for example unicellulars, you
+[0:23:03] know which which
+[0:23:05] basically continue on they divide and
+[0:23:07] and things like this and and planaria at
+[0:23:09] least the asexual planaria are also are
+[0:23:11] also like this. I I think I think one of
+[0:23:13] the things that we see in the in the
+[0:23:15] biological world is a
+[0:23:18] spectrum with respect to uh
+[0:23:22] how how hard coded the pattern is versus
+[0:23:25] how much interpretive flexibility the
+[0:23:27] cells get. So you could imagine
+[0:23:29] something like a C elegans nematode
+[0:23:31] where every cell is numbered there's a
+[0:23:33] very particular division
+[0:23:35] lineage determination and so on. And as
+[0:23:38] far as we know they're not highly
+[0:23:39] regenerative they're sort of cookie
+[0:23:41] cutter like hardwired this is this is
+[0:23:42] what you get every C elegans is exactly
+[0:23:44] the same more or less.
+[0:23:46] Um and then and then on the other away
+[0:23:48] on the other end you have planaria you
+[0:23:50] know which have this like really chaotic
+[0:23:52] mode of development which are just
+[0:23:54] unbelievably plastic any piece almost
+[0:23:56] any piece can give rise to a to a whole
+[0:23:58] worm and and and so on in there. They're
+[0:24:01] they do they do this despite an
+[0:24:03] incredible
+[0:24:04] mutation burden of course because
+[0:24:06] because they're they they they reproduce
+[0:24:08] asexually in most of the time. And so
+[0:24:10] and in between you have you have things
+[0:24:12] like axolotls and humans are sort of at
+[0:24:14] a different different rates.
+[0:24:15] Um in between that that continuum
+[0:24:18] and I think I think there's a deep
+[0:24:20] evolutionary reason for that because the
+[0:24:22] the more you the more you
+[0:24:25] crank up these mechanisms that get the
+[0:24:27] job done despite hardware defects the
+[0:24:29] harder for selection to see the genome.
+[0:24:31] And so that means because things get
+[0:24:33] fixed and so right things get repaired
+[0:24:35] and the genome to you know selection has
+[0:24:36] a hard time saying do you are you an
+[0:24:37] amazing organism because because your
+[0:24:40] your genome was that way or because you
+[0:24:42] actually you had lots of noise and
+[0:24:43] problems but you fixed all of it along
+[0:24:44] the way you don't know. And so the more
+[0:24:46] that happens and we've actually done
+[0:24:47] simulations on this the more the more
+[0:24:49] that happens the more
+[0:24:51] evolution tends to spend more of its
+[0:24:53] time optimizing the creative algorithm
+[0:24:54] and if you if you crank that all the way
+[0:24:56] to the to to the right you get planaria
+[0:24:58] and and and I think this is what we see
+[0:25:00] in the biological world there's a range
+[0:25:01] of of different strategies along along
+[0:25:03] those lines and that that's really what
+[0:25:04] I think the the the
+[0:25:06] the spectrum here is is really like how
+[0:25:08] how seriously do you take your genome
+[0:25:09] versus versus how how creatively are you
+[0:25:11] willing to interpret your your
+[0:25:13] situation.

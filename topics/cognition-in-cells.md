@@ -1,10 +1,10 @@
 ---
 title: "Cognition in cells (basal and diverse intelligence)"
 created: 2026-10-15
-updated: 2026-11-26
+updated: 2026-12-10
 type: topic
 tags: [#topic, #cognition-in-cells]
-sources: [raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-09-21-BWgJPmeW5g0.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-10-28-t_Yhcd52LHo.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
+sources: [raw/transcripts/2026-12-05-EmFuAAFRFt0.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-05-cjd8T38HkuU.txt, raw/transcripts/2026-12-05-jenXIqUE4vA.txt, raw/transcripts/2026-12-05-zsK5KFoQv1Y.txt, raw/transcripts/2026-12-05-IgigYVV01wo.txt, raw/transcripts/2026-12-05-MHzBe8ahs3A.txt, raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-09-21-BWgJPmeW5g0.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-10-28-t_Yhcd52LHo.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
 ---
 
 # Cognition in cells (basal and diverse intelligence)
@@ -13,6 +13,13 @@ Intelligence as 'reaching the same goal by different means' applies below the br
 
 ## Videos on this topic (newest first)
 
+- 2026-12-05: [[2026-12-05-group-discussion-1-biological-goals|Group Discussion #1 on biological goals]] (Michael Levin with day-1 symposium speakers and attendees)
+- 2026-12-05: [[2026-12-05-new-living-beings-mirrors-periscopes|New Living Beings as Mirrors and Periscopes]] (Michael Levin, symposium talk)
+- 2026-12-05: [[2026-12-05-movement-ecology-xenobots-vaibhav-pai|Movement Ecology of Xenobots]] (Vaibhav Pai, symposium talk)
+- 2026-12-05: [[2026-12-05-neurobots-haleh-fotowat|Neurobots: Living Cellular Robots with a Nervous System]] (Haleh Fotowat, symposium talk)
+- 2026-12-05: [[2026-12-05-transcriptional-solutions-planaria-stefania-kapsetaki|Transcriptional solutions of planaria regenerating in a chemical stressor]] (Stefania Kapsetaki, symposium talk)
+- 2026-12-05: [[2026-12-05-misalignment-in-aging-leo-pio-lopez|Misalignment in aging]] (Léo Pio Lopez, symposium talk)
+- 2026-12-05: [[2026-12-05-introduction-symposium-biological-goals|Introduction to symposium: new model systems, mechanisms, origins, and disorders of biological goals]] (Michael Levin, symposium opening)
 - 2026-11-24: [[2026-11-24-shaping-dynamics-through-environment-andrea-roli|Shaping dynamics through the environment]] (Andrea Roli (guest talk to the Levin lab), with discussion with Michael Levin)
 - 2026-11-18: [[2026-11-18-agency-intelligence-across-scales-friston-chis-ciure|Agency & Intelligence Across Scales]] (Levin with Karl Friston and Robert Chis-Ciure, guest on Wandering Thoughts)
 - 2026-11-12: [[2026-11-12-state-of-the-world-forum-edge-of-world-model|At the Edge of Our World Model]] (State of the World Forum 2026 panel, Levin as guest)
