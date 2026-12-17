@@ -1,7 +1,7 @@
 ---
 title: "Introduction to symposium: new model systems, mechanisms, origins, and disorders of biological goals"
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-17
 type: video
 video_id: MHzBe8ahs3A
 published: 2026-12-05
@@ -16,6 +16,7 @@ sources: [raw/transcripts/2026-12-05-MHzBe8ahs3A.txt]
 - **Format:** Opening remarks to day 1 of the lab's two-week wrap-up workshop for a John Templeton Foundation grant (10 min)
 - **Watch:** https://www.youtube.com/watch?v=MHzBe8ahs3A
 - **Series:** day 1 also includes [[2026-12-05-misalignment-in-aging-leo-pio-lopez|Misalignment in aging]], [[2026-12-05-transcriptional-solutions-planaria-stefania-kapsetaki|Transcriptional solutions of planaria]], [[2026-12-05-neurobots-haleh-fotowat|Neurobots]], [[2026-12-05-movement-ecology-xenobots-vaibhav-pai|Movement Ecology of Xenobots]], [[2026-12-05-new-living-beings-mirrors-periscopes|New Living Beings as Mirrors and Periscopes]] and [[2026-12-05-group-discussion-1-biological-goals|Group Discussion #1]]
+- **Day 2:** the computational talks, posted 2026-12-13, start with [[2026-12-13-prisoners-dilemma-multicellularity-lakshwin-shreesha|Extending Iterated, Spatialized Prisoners' Dilemma and Multicellularity]] and end with [[2026-12-13-group-discussion-2-biological-goals|Group Discussion #2]]
 - **Topics:** [[cognition-in-cells|Cognition in cells]], [[xenobots-and-anthrobots|Xenobots and anthrobots]]
 
 ## In one paragraph

@@ -1,0 +1,589 @@
+[0:00:01] Thanks everybody for being here. Okay,
+[0:00:01] so I'm Federico Federico. I'm a postdoc
+[0:00:04] of Michael Levin and today I'm going to
+[0:00:06] talk about uh this new theory we've been
+[0:00:08] working on is the the functional
+[0:00:09] functional agency ratchet. And we will
+[0:00:12] show how mathematical games in agency
+[0:00:14] can take place even before natural
+[0:00:15] selection.
+[0:00:17] And we will start, okay, so trying to
+[0:00:20] understand where do goals arise in a in
+[0:00:23] a basal task like uh like for example
+[0:00:26] associative memory.
+[0:00:27] And you know, what I'm showing here is a
+[0:00:29] Skinner box
+[0:00:32] where the the animal the rat here must
+[0:00:33] learn to associate the one experience
+[0:00:37] that is depressing of the lever with
+[0:00:38] with another experience that is, you
+[0:00:39] know, um experiencing the food pellet
+[0:00:43] that ends up on the food tray.
+[0:00:45] And what happens here is that no cell in
+[0:00:47] the animal's body has both the lever and
+[0:00:49] the pellet experiences because uh only
+[0:00:52] the cells on the on the fingertips have
+[0:00:54] the uh can
+[0:00:55] can have the lever experience, whereas
+[0:00:57] only the cells in the gut have the the
+[0:00:59] sugar, the pellet experience.
+[0:01:01] And so the the question becomes who owns
+[0:01:05] the associative memory?
+[0:01:07] And conceptually the answer is that the
+[0:01:09] the memory is owned by the rat as an
+[0:01:12] integrated agent. As an as an as an
+[0:01:15] agent is beyond its mere sum of parts.
+[0:01:18] And so it's like this idea that
+[0:01:20] integration implies the ability to form
+[0:01:22] memories.
+[0:01:24] But also what if the opposite is true?
+[0:01:26] What if having an associative memory
+[0:01:29] makes you an integrated agent?
+[0:01:31] What if associative conditioning
+[0:01:33] increases the integration persistence?
+[0:01:37] And also what what we asked ourselves is
+[0:01:39] what if this works at the subcellular
+[0:01:40] level, at the level of simple living
+[0:01:42] matter?
+[0:01:44] And to test this idea, we will work as
+[0:01:46] basal substrate we will use gene
+[0:01:48] regulatory networks, okay, as our
+[0:01:49] minimal substrate. You know,
+[0:01:52] okay, just a little bit of background.
+[0:01:54] Okay, so gene regulatory networks, they
+[0:01:55] are networks where the nodes are genes
+[0:01:58] and the edges are
+[0:02:00] among genes.
+[0:02:02] And they are involved okay in any sort
+[0:02:04] of physiological process from
+[0:02:05] embryogenesis to remodeling passing
+[0:02:07] through aging repair. So hence why they
+[0:02:09] are so relevant.
+[0:02:10] And moreover, there is previous research
+[0:02:12] from the living lab showing how GRNs can
+[0:02:15] do associative conditioning in the same
+[0:02:18] way of you know, the Pavlovian in the
+[0:02:19] same way of Pavlovian conditioning,
+[0:02:21] think of you know, Pavlov's dog.
+[0:02:28] But then how do we measure the strength?
+[0:02:28] How do we measure the integration of the
+[0:02:29] collective? And the good news is that
+[0:02:31] there is math, okay? There is some there
+[0:02:33] is already some established literature
+[0:02:35] on this known as integrated information
+[0:02:36] theory that exactly calculates whether
+[0:02:39] an integrated being is present over just
+[0:02:42] it's a mere set of parts.
+[0:02:48] And to let's say to to to visualize
+[0:02:48] this, so the output so basically the
+[0:02:50] output of this integrated information
+[0:02:52] computation is a measure known as indeed
+[0:02:54] integration which we will also label as
+[0:02:57] fire in following.
+[0:02:59] Measuring the which measures the
+[0:03:00] predictive power of a whole that is not
+[0:03:03] found in individual parts.
+[0:03:06] And to to to summarize this, so let's
+[0:03:08] suppose we have ants. So we have suppose
+[0:03:10] we have a colony of ants.
+[0:03:12] Okay, this is just an example, okay?
+[0:03:14] Just a toy example. Intuitively, ants
+[0:03:16] that come from the same colony will have
+[0:03:18] a high fire, will have a high
+[0:03:19] integration and because as you know, you
+[0:03:22] know, they can coordinate very efficient
+[0:03:23] very efficient and effectively you know,
+[0:03:25] through you know, pheromone markers and
+[0:03:26] they have this they have this sort of
+[0:03:28] hive mind.
+[0:03:30] On the other side, if we mix if we mix
+[0:03:33] ants coming from different colonies,
+[0:03:35] like we have different colors here, we
+[0:03:37] have different colors here in the
+[0:03:38] picture, intuitively what we will get
+[0:03:41] will be like a mess of ants having a
+[0:03:44] lower fire than they than they would
+[0:03:46] have
+[0:03:47] than they would have had if they had
+[0:03:48] been taken individually. And why?
+[0:03:51] Because ants from different colonies can
+[0:03:54] communicate with each other as well as
+[0:03:57] within with ants from the same colony
+[0:04:00] because you know, pheromone markers
+[0:04:01] different and things like that.
+[0:04:05] And so instead of having one super agent
+[0:04:07] instead of having one super agent
+[0:04:08] behaving as an emergent integrated
+[0:04:09] entity, you will have three different
+[0:04:11] colonies mixed together in this example.
+[0:04:15] And integrated information theory has
+[0:04:16] become, you know, standard neuroscience
+[0:04:18] and complexity theory to capture what
+[0:04:20] makes a unified agent made of parts and
+[0:04:22] it has been applied to a variety of
+[0:04:23] different substrates from, you know,
+[0:04:25] computational substrates like the game
+[0:04:26] of life.
+[0:04:28] Animal collectives like flocks or even
+[0:04:30] especially neuroscience, there are some
+[0:04:31] interesting studies showing how brains
+[0:04:33] that are awake have a higher integrated
+[0:04:36] information than brains of sleepy
+[0:04:38] patients, which in turn have a higher
+[0:04:40] integrated information than brains of
+[0:04:43] brain damaged patients.
+[0:04:46] And even even when it comes to
+[0:04:48] collectives of humans, there is some
+[0:04:50] good research showing that soccer teams
+[0:04:53] with a higher, let's say, integrated
+[0:04:55] information among their members tend to
+[0:04:57] win more often than teams who have a
+[0:04:59] lower with teams that have a which have
+[0:05:01] a lower integrated information.
+[0:05:04] And so then the question, okay, so to go
+[0:05:05] back to our original question, can
+[0:05:07] integrated subs are strengthened by
+[0:05:09] associative conditioning?
+[0:05:12] And the answer is and the answer is that
+[0:05:14] in in most networks, yes. So what I'm
+[0:05:16] showing here is an example network. So
+[0:05:19] so to the left of the right bar, we have
+[0:05:22] let's say before conditioning, let's say
+[0:05:24] before the associative conditioning.
+[0:05:26] And to the right of the left bar is the
+[0:05:28] period after the associative
+[0:05:29] conditioning has taken place. And the
+[0:05:31] blue line here shows integrated
+[0:05:33] information over time. So the degree
+[0:05:35] that the whole is is greater than the
+[0:05:36] sum of the parts.
+[0:05:38] And as we can see, here it starts almost
+[0:05:40] flat. And after associative conditioning
+[0:05:43] can play starts with this red bar, it
+[0:05:46] bounces up and it goes up more and more
+[0:05:48] and it doesn't seem it doesn't seem to
+[0:05:50] stop.
+[0:05:55] Even if the same is not true for every
+[0:05:55] network, so this is not what happened
+[0:05:56] for example for this network here.
+[0:05:59] Your integrated information didn't
+[0:06:00] really go up as a as a function of
+[0:06:03] learning. But in
+[0:06:06] we witnessed a 128% increase from before
+[0:06:09] to after associative conditioning on
+[0:06:11] average. So this is more than a two-fold
+[0:06:13] increase. And this happened in the
+[0:06:15] majority of networks. This happened in
+[0:06:16] 17 out of 29 networks that were
+[0:06:19] strengthened by associative
+[0:06:19] conditioning. And crucially,
+[0:06:23] and crucially, this strengthening of
+[0:06:25] agent integration was found to be
+[0:06:27] significantly higher in biological
+[0:06:29] networks than in random networks.
+[0:06:35] Showing how
+[0:06:35] showing how the showing how this ability
+[0:06:38] of agent integration, let's say,
+[0:06:41] agent integration responding to training
+[0:06:43] is probably a feature that was
+[0:06:46] potentially feature to shape over the
+[0:06:48] course of over the course of eons by
+[0:06:50] evolution.
+[0:06:55] And so to and so to
+[0:06:55] to to corroborate what I've been saying.
+[0:06:58] So we mentioned at the beginning that
+[0:07:00] being an integrated agent allows you to
+[0:07:04] allows you to experience the degree of
+[0:07:06] agents, like for example, to experience
+[0:07:08] to experience memory.
+[0:07:10] But what we what we're showing here is
+[0:07:12] also the opposite.
+[0:07:14] Um increasing your agency, like for
+[0:07:16] example, acquiring an associative memory
+[0:07:18] also increases your level of
+[0:07:20] integration. So there is like, you know,
+[0:07:21] it may be the case there is indeed a
+[0:07:23] feedback feedback loop between these two
+[0:07:25] properties
+[0:07:27] that you know, that made us wonder, is
+[0:07:29] this like a new ratchet?
+[0:07:31] Is this a new ratchet I never found
+[0:07:32] before? Is this a functional agency
+[0:07:34] ratchet as we labeled it for short?
+[0:07:38] And so in subsequent work, okay, so we
+[0:07:41] already shown that learning increases
+[0:07:43] integration.
+[0:07:44] But in a subsequent work, we also show
+[0:07:45] that more integrated networks, networks
+[0:07:47] that were more integrated before
+[0:07:49] training were also more plastic, were
+[0:07:51] also the ones more likely to acquire new
+[0:07:52] memories.
+[0:07:58] to acquire new memories. And moreover,
+[0:07:58] memories that could be erased, memories
+[0:08:01] could be reset. And to to do so, we
+[0:08:04] developed to do so, we developed an AI
+[0:08:06] pipeline
+[0:08:08] an AI pipeline that could erase memories
+[0:08:11] without rewiring the topology of these
+[0:08:13] networks which is you know which is
+[0:08:14] expensive and requires a lot of
+[0:08:15] experimentation but instead worked in
+[0:08:17] the space of stimuli.
+[0:08:19] So we had an AI pipeline that could
+[0:08:21] choose the optimal stimuli to erase an
+[0:08:23] associative memory once it was already
+[0:08:25] there.
+[0:08:30] And what we saw is that memories that
+[0:08:30] could be AI erased
+[0:08:35] even if the memory even even when the
+[0:08:35] memory was erased, the gains in
+[0:08:36] integration through training they did
+[0:08:38] not go away.
+[0:08:40] So the networks so the networks learned
+[0:08:43] an associative learned an associative
+[0:08:45] memory. The integration went up. The
+[0:08:47] memory was erased and the integration
+[0:08:49] did not go down as expected. So gains in
+[0:08:52] integration do not go away are retained,
+[0:08:54] they're not erased.
+[0:09:00] And so to and so going back let's say to
+[0:09:00] the bigger picture, I will quote here
+[0:09:01] the I will quote here the seminar work
+[0:09:03] of Stewart Kaufman. So
+[0:09:05] he has he had a series of seminar books
+[0:09:07] showing how random networks, even random
+[0:09:10] networks, let's say with random
+[0:09:11] connectivity could settle into
+[0:09:13] attractors, okay? So it's like you know
+[0:09:15] okay so he proposed this idea of the
+[0:09:17] spontaneous self-organization could
+[0:09:20] generate order even before natural
+[0:09:21] selection happened, even with you know
+[0:09:24] even in the random network. And when we
+[0:09:27] tried so when we tried basically when we
+[0:09:30] tried using random networks in our work,
+[0:09:32] we showed that random generator networks
+[0:09:35] were also they were also biased towards
+[0:09:38] integration and learning than would be
+[0:09:40] expected under a uniform distribution.
+[0:09:44] They were not as much biased as
+[0:09:45] biological networks, but still they they
+[0:09:48] were biased. So pointing out pointing
+[0:09:51] out how the the optimality of the
+[0:09:53] functional agency ratchet is
+[0:09:55] mathematical. So the functional agency
+[0:09:57] ratchet rests on properties that are
+[0:10:00] there in the that are there in the
+[0:10:02] mathematics.
+[0:10:04] Even that they're in the mathematics,
+[0:10:05] even random networks can do these.
+[0:10:07] Biological biological networks are
+[0:10:09] better. So it's like
+[0:10:12] it's like a biological networks have
+[0:10:13] become
+[0:10:15] it's like, you know, intelligence
+[0:10:17] it's like, you know, intelligence maybe
+[0:10:19] potentially intelligence was not
+[0:10:20] discovered ex novo by evolution.
+[0:10:23] Intelligence was evolved with building
+[0:10:26] blocks that were already there and
+[0:10:27] follow from the mathematics which is
+[0:10:29] universal.
+[0:10:31] So it's like, you know, it's like moving
+[0:10:32] in this idea of order for free from this
+[0:10:36] idea intelligence for free that is all
+[0:10:38] work.
+[0:10:44] But then this results back the question.
+[0:10:44] I mean, what if learning integration
+[0:10:46] leverage leverage each other before
+[0:10:49] natural selection? Even with the like,
+[0:10:52] let's say at the origin, let's say at
+[0:10:53] the origin of life with a soup of
+[0:10:55] chemical reactions.
+[0:10:56] What if what bootstrap life is the
+[0:10:58] ability of networks to raise their
+[0:10:59] integration, which is what I just
+[0:11:01] showed, and their ability the ability of
+[0:11:04] high integration to have more complex or
+[0:11:06] more life in this dynamics, which is
+[0:11:08] what needed to be shown, okay?
+[0:11:10] In this new world in this other world.
+[0:11:14] And so then the question, I mean, if we
+[0:11:16] want to work okay with an origin of life
+[0:11:17] simulation, then what priority stick
+[0:11:20] model of the origin of life do we
+[0:11:21] consider?
+[0:11:23] There are many there are many options.
+[0:11:25] There were there were many options out,
+[0:11:26] but one very relevant model is
+[0:11:29] integrated or application domain.
+[0:11:31] Guard for short, this is one of the most
+[0:11:33] widely recognized with long history with
+[0:11:35] long publication history.
+[0:11:38] We
+[0:11:39] we chose this model because it simulates
+[0:11:42] it simulates the onset of let's say
+[0:11:46] life. I will explain later what we mean
+[0:11:47] by life. It simulates the onset of life
+[0:11:49] and self-replicating molecules
+[0:11:52] with compositional assemblies,
+[0:11:54] compositional assemblies made of
+[0:11:55] molecules of different types where
+[0:11:58] different molecule types interact with
+[0:11:59] each other through a network of
+[0:12:00] catalytic reactions.
+[0:12:02] And this network of catalytic reactions
+[0:12:04] resemble
+[0:12:05] let's say resemble as you can imagine,
+[0:12:08] they resemble gene regulatory networks
+[0:12:10] just at the more, let's say more basal,
+[0:12:12] more primitive version, more primordial
+[0:12:14] version.
+[0:12:17] And in synthesis, what happens during a
+[0:12:19] what happens during a during a guard
+[0:12:21] run?
+[0:12:23] So we have this compositional assemblage
+[0:12:24] of these assemblies of molecules over a
+[0:12:26] molecular time, we simulate them over a
+[0:12:28] molecular time. They can acquire or over
+[0:12:32] molecular time, they can acquire or lose
+[0:12:33] molecules.
+[0:12:35] And upon reaching a critical size, they
+[0:12:37] undergo fission.
+[0:12:38] Okay, they split into two daughter two
+[0:12:41] daughter assemblies, one fission gives
+[0:12:42] us one generation back.
+[0:12:47] And we continue the simulation once, you
+[0:12:47] know, once let's say given budget of
+[0:12:50] generations has elapsed, for example,
+[0:12:52] 100, then the simulation is over.
+[0:12:59] Just a just a just a side note, as you
+[0:12:59] can each one of these simulation is
+[0:13:00] stochastic, so whenever we we do
+[0:13:03] experiments, we repeat, you know, we we
+[0:13:06] replicate we replicate the experiment
+[0:13:08] across many independent rounds with
+[0:13:10] different random seeds like in our
+[0:13:12] experiments 100 different rounds.
+[0:13:16] And to finish, okay, so this is an
+[0:13:18] origin of life simulation then where is
+[0:13:20] the life here?
+[0:13:22] So and when we talk about life here, we
+[0:13:25] talk about self-replication in
+[0:13:26] particular. Self-replication is, you
+[0:13:28] know, basic format, this basic property
+[0:13:31] of life in the of biological or some
+[0:13:35] biological molecules, for example, DNA
+[0:13:37] are is believed to be
+[0:13:39] it is believed to be, you know, at the
+[0:13:42] at the very basis of life's ability to
+[0:13:44] replicate itself.
+[0:13:46] So how do we how do we define, how do we
+[0:13:48] detect self-replication here? So
+[0:13:52] you you can show you can show in this
+[0:13:54] simulation with given let's say with
+[0:13:56] given parameters, self-replicators
+[0:13:58] appear as specific molecular
+[0:14:00] compositions that exhibit homeostatic
+[0:14:01] growth.
+[0:14:03] In other words, self-replicators are
+[0:14:05] repeating molecular compositions are
+[0:14:07] specific molecular compositions that
+[0:14:09] replicate from one generation to the
+[0:14:10] other.
+[0:14:11] Despite the simulation being stochastic,
+[0:14:13] despite the assembly changing its of
+[0:14:15] molecules, the relative composition, um
+[0:14:18] you you can see it you can say to once a
+[0:14:20] self replicator appears, the relative
+[0:14:22] composition stays relatively constant.
+[0:14:30] So going back to our original question,
+[0:14:30] so can we kick start the the functional
+[0:14:32] agency ratchet before self replication?
+[0:14:38] What if higher integration powers more
+[0:14:38] complex or more life inducing dynamics?
+[0:14:41] Or more practically,
+[0:14:43] is integrated information causal to self
+[0:14:45] replication?
+[0:14:47] Is it not only correlated but also
+[0:14:49] causal? I mean, in in a few experiments,
+[0:14:51] I mean, in in additional experiments we
+[0:14:54] did in the paper, we showed that
+[0:14:57] we showed that spikes in integrated
+[0:14:58] information are statistically correlated
+[0:15:01] statistically correlated with the
+[0:15:02] emergence of self replication. But
+[0:15:04] correlation is not causation. So what we
+[0:15:07] want to what we want to do, we want to
+[0:15:08] go one step further and improve
+[0:15:09] causation.
+[0:15:11] And to do so, we design the following
+[0:15:12] intervention experiment.
+[0:15:14] So okay, let's suppose that a given
+[0:15:16] generation we have our molecular
+[0:15:17] assembly here. What we do, we we we
+[0:15:20] search among all the possible
+[0:15:21] interventions. And when I say
+[0:15:23] intervention, I mean either adding or
+[0:15:25] moving a molecule of any given of any
+[0:15:27] given type. So types here are shown in
+[0:15:29] different with different colors.
+[0:15:32] And among these possible interventions,
+[0:15:34] we choose the one that maximizes that we
+[0:15:36] maximize the FIR of the assembly, the
+[0:15:39] integrated information of the assembly.
+[0:15:45] And then we and then we simulate we
+[0:15:45] simulate
+[0:15:46] um we let's say we resume simulation for
+[0:15:50] one generation, okay, through the usual
+[0:15:51] okay, through the natural garden
+[0:15:53] dynamics.
+[0:15:54] And again, we just repeat for every
+[0:15:56] generation until the until the
+[0:15:57] simulation is over. And as you can see
+[0:16:00] here, we are applying we are applying
+[0:16:02] one intervention on every generation and
+[0:16:04] between one intervention and the next,
+[0:16:06] the model is free to follow its natural
+[0:16:07] dynamics. So we are not we are not
+[0:16:09] intervening
+[0:16:10] we are not intervening heavily on the
+[0:16:11] system. And when we apply interventions,
+[0:16:14] we are just changing one molecule. Okay,
+[0:16:16] these assemblies on average, these
+[0:16:17] assemblies on average have at least tens
+[0:16:19] if not hundreds of molecules.
+[0:16:25] And what we show next are the what we
+[0:16:25] show next, I will I will soon populate I
+[0:16:27] will soon populate this plot. Okay, what
+[0:16:29] I will show next are the results. So I
+[0:16:31] first want to introduce the the syntax,
+[0:16:34] the visual the visual syntax of the
+[0:16:35] plot. So we want to answer the question,
+[0:16:37] what happens to the self-replication and
+[0:16:40] we measure self-replication as
+[0:16:41] persistence with persistence.
+[0:16:44] Persistence in terms of molecular steps,
+[0:16:46] how long do these self-replicators
+[0:16:48] persist for in each simulation? We will
+[0:16:52] have one baseline treatment,
+[0:16:54] one baseline treatment with no
+[0:16:55] interventions.
+[0:16:57] One treatment where we maximize where we
+[0:16:59] apply the intervention interventions
+[0:17:01] maximizing fire as I as I just
+[0:17:03] mentioned. And then eventually I will
+[0:17:06] also show one treatment where we
+[0:17:07] minimize fire. So we are doing the
+[0:17:09] opposite. We are choosing the
+[0:17:09] interventions that minimize fire.
+[0:17:12] And we will have box plots because,
+[0:17:14] okay, as I mentioned before, these are
+[0:17:16] stochastic simulations, so we have like
+[0:17:17] 100 different replicates, independent
+[0:17:20] replicates.
+[0:17:25] And what our results showed is that
+[0:17:25] self-replication persistent increased
+[0:17:28] for the treatment that maximized fire.
+[0:17:31] So self-replication persistence was
+[0:17:33] significantly higher than the baseline.
+[0:17:36] And crucially, the opposite was true for
+[0:17:39] the treatment that minimized fire. So
+[0:17:41] minimizing fire actually resulted in
+[0:17:44] self-replication persistence was
+[0:17:45] significantly worse than the maximum and
+[0:17:48] the baseline treatment those.
+[0:17:54] So these results were like, you know,
+[0:17:54] pointing out fire to integrate the
+[0:17:55] information as a control knob that could
+[0:17:58] facilitate or repress the onset of
+[0:18:00] self-replication in these in these
+[0:18:02] original life simulations.
+[0:18:07] And just you know to take a step back,
+[0:18:07] okay, and give you a little bit more a
+[0:18:08] little bit more context with the
+[0:18:10] literature. I mean, we asked ourselves,
+[0:18:12] was there is there anything else to
+[0:18:14] raise replication? Is there like a
+[0:18:15] competing approach? And indeed, I mean,
+[0:18:18] if you you into the literature, you will
+[0:18:19] find that other knobs are for writing
+[0:18:20] using the literature, but all of them
+[0:18:22] are physical, chemical or kinetic in
+[0:18:25] nature. To the best of our knowledge,
+[0:18:27] the what we found here was the first
+[0:18:30] informational or dynamical nature.
+[0:18:35] You know, showing how in our causal
+[0:18:35] organization, this causal organization
+[0:18:36] control knob was optimized, you know,
+[0:18:38] was was optimized without specifying any
+[0:18:40] physical or chemical target. I mean, I
+[0:18:42] get, you know,
+[0:18:44] having a physical or chemical control
+[0:18:46] number has its own benefits, okay?
+[0:18:49] But it is specific to the system you're
+[0:18:52] using. It is specific to implementation
+[0:18:54] onto the chemistry you're using, okay?
+[0:18:56] Whereas in an informational
+[0:18:58] an informational control knob is
+[0:19:00] potentially model agnostic, is
+[0:19:01] potentially substrate agnostic.
+[0:19:03] You know, it with information can be
+[0:19:04] computed for any substrate can be
+[0:19:07] represented as a dynamical system.
+[0:19:11] And to conclude, okay, I will end okay
+[0:19:12] with this philosophical note with
+[0:19:14] Paley's watch, I mean.
+[0:19:17] So Paley, okay, so
+[0:19:19] so Paley, okay, George Paley, he was a
+[0:19:21] thinker from the 18th century.
+[0:19:24] He was trying to answer a similar
+[0:19:25] question. So we try to answer the
+[0:19:27] question, where did the properties of
+[0:19:28] new beings come from not conclusion.
+[0:19:31] He had a similar question, he was trying
+[0:19:32] to explain, he was trying to argument
+[0:19:36] why God must exist.
+[0:19:38] And his idea was that, okay, if you work
+[0:19:40] in a forest and you find a watch lying
+[0:19:43] on the ground and this watch, okay, the
+[0:19:44] watch is made of simple components that
+[0:19:46] by interacting together give rise to
+[0:19:49] this emergent tool of the watch, it can
+[0:19:51] give rise, you know, to complex behavior
+[0:19:52] and emergent entity this the watch.
+[0:19:57] And because the complexity, because of
+[0:20:00] this emergent complexity, he argued that
+[0:20:02] you must assume that there there has to
+[0:20:04] be a watchmaker, there has to be a
+[0:20:05] creator, okay?
+[0:20:08] Here, of course, we're not talking
+[0:20:08] about, I mean, we're not, let's say,
+[0:20:10] talking about the existence of God, but
+[0:20:12] our question is similar, okay? And we're
+[0:20:16] trying to answer the same mystery. How
+[0:20:18] does matter organize into a functional
+[0:20:19] core?
+[0:20:21] And our answer, okay, is a our answer is
+[0:20:24] that those are are spontaneously. It
+[0:20:27] arises before natural selection takes
+[0:20:29] place. Or like the original life
+[0:20:31] simulations I showed before, there is no
+[0:20:33] Darwinian evolution taking place, okay?
+[0:20:34] Those are stochastic those are
+[0:20:36] stochastic processes. Simple as simple
+[0:20:39] as you can get. And so the functional
+[0:20:41] agency ratchet is already there and it
+[0:20:43] pulls from the math showing showing us
+[0:20:46] again how biology exploits universal
+[0:20:49] mathematical patterns, something that we
+[0:20:50] have been talking talking about about
+[0:20:52] today.
+[0:20:54] And with this, okay, so this be the end
+[0:20:55] of my presentation, okay? So here are
+[0:20:57] the the acknowledgements, all the people
+[0:20:59] I all the people and the foundations we
+[0:21:02] thank and I'm happy to take any
+[0:21:04] questions.
+[0:21:05] Thank you.

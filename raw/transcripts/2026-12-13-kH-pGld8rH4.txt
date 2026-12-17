@@ -1,0 +1,889 @@
+[0:00:02] Hi everybody. I'm uh Ben. I've been
+[0:00:02] working in in Mike's lab for the past
+[0:00:05] couple of years. Time flies. And as
+[0:00:08] this, uh, famous picture on the right,
+[0:00:10] um, might already indicate, I'm, I'm
+[0:00:12] talking today about, um, how we try to
+[0:00:15] tackle the famous On Growth and Form
+[0:00:17] from D'Arcy Thompson uh through
+[0:00:19] regulatory function, and what we found
+[0:00:21] actually in, um,
+[0:00:24] predicting anatomical variation, and
+[0:00:27] eventually our plans to, uh, search for
+[0:00:29] novel beings with, or, or novel shapes
+[0:00:31] with, with that approach.
+[0:00:34] Okay, so um
+[0:00:38] more than 100 years ago, almost 110
+[0:00:41] years ago, um D'Arcy Thompson discovered
+[0:00:43] that the shapes of different
+[0:00:46] specimen
+[0:00:48] um they they are often related by simple
+[0:00:50] mathematical transformations. Um and
+[0:00:52] that's rather curious uh because it it
+[0:00:54] kind of tells you that there's a strong
+[0:00:58] mathematical and um mechanical
+[0:01:00] foundation in evolutionary developmental
+[0:01:02] biology, which was by far not clear at
+[0:01:04] this time. Remember, it's uh 1917.
+[0:01:07] And uh the thing he did actually is he
+[0:01:09] he took the shape of one particular uh
+[0:01:12] species, for instance, the the porcupine
+[0:01:14] fish you can see on the left.
+[0:01:16] And uh he drew a Cartesian grid, a
+[0:01:18] simple Cartesian grid like um from from
+[0:01:20] the paper you you use at school for
+[0:01:22] instance. And then he started to
+[0:01:24] transform the grid um for instance, as
+[0:01:27] you see on the right.
+[0:01:28] And uh he also uh transformed the
+[0:01:31] anatomical landmarks of the animal with
+[0:01:33] it and suddenly ended up at the uh
+[0:01:35] phenotype that resembled perfectly a
+[0:01:37] sunfish. So different species but
+[0:01:40] related by simple mathematical
+[0:01:41] transformation. And um basically these
+[0:01:44] these insights, these early insights
+[0:01:46] inspired generations of researchers over
+[0:01:48] the past 100 years, for instance, um
+[0:01:50] Alan Turing in reaction diffusion
+[0:01:52] models, but also differential growth,
+[0:01:54] canalization from Waddington.
+[0:01:56] Um we had this entire field emerging of
+[0:01:59] uh cybernetics, basically feedback
+[0:02:01] driven systems, homeostatic systems, uh
+[0:02:03] we found that biological systems are
+[0:02:05] essentially hierarchical complex
+[0:02:08] systems. Um and our current
+[0:02:10] understanding resides that these systems
+[0:02:12] are actually multiscale competency
+[0:02:15] architectures. So, um I I get to this in
+[0:02:17] a moment. But the crucial thing is that
+[0:02:19] um given all this progress, we still
+[0:02:21] don't really understand uh how how these
+[0:02:24] type of transformations come about in a
+[0:02:26] mechanistic sense. So basically, where
+[0:02:28] in this entire developmental dynamic
+[0:02:30] when an organism grows, where actually
+[0:02:33] to to tweak the the levers, where to to
+[0:02:36] pull the right switches in order to get
+[0:02:38] these transformations right?
+[0:02:40] Um yeah, here you can see another
+[0:02:43] another couple of examples. Um Good. So,
+[0:02:47] that's basically where where our lab
+[0:02:49] comes in or Mike's lab is coming.
+[0:02:51] Um because nowadays we understand
+[0:02:53] biology as being composed of layers
+[0:02:55] within layers of organization where the
+[0:02:57] components of one layer uh more or less
+[0:03:00] found the the uh build the the stage for
+[0:03:02] the next higher level of abstraction.
+[0:03:05] And it becomes increasingly obvious that
+[0:03:07] uh the components of each layer have uh
+[0:03:10] problem solving capabilities for their
+[0:03:12] respective scale.
+[0:03:14] So typically, when you talk about
+[0:03:15] problem solving or intelligence, we
+[0:03:17] actually think about animals or well
+[0:03:19] humans, um animals for instance uh
+[0:03:22] manipulate or or going through a maze,
+[0:03:24] finding the way, manipulating objects.
+[0:03:27] But actually also cells and cellular
+[0:03:28] collectives have problem solving
+[0:03:30] capabilities in their respective space,
+[0:03:32] which is actually morphospace, the the
+[0:03:34] space of anatomical um possibilities.
+[0:03:37] And for instance, cells of of particular
+[0:03:39] organisms, they they can detect if
+[0:03:41] something is wrong. So there's organisms
+[0:03:43] which can regenerate very well like um
+[0:03:45] certain lizards or axolotls. So uh for
+[0:03:48] instance, if there's a cut at a
+[0:03:49] particular position, uh then the cells
+[0:03:51] kind of recognize, okay, something is
+[0:03:52] wrong and they need to more or less
+[0:03:55] navigate back to the state they want to
+[0:03:57] be in. So basically this uh fully
+[0:03:59] regrown leg and at some point they then
+[0:04:01] recognize,
+[0:04:02] uh we're done and they stop regrowing
+[0:04:04] and and um the animal is is regenerated.
+[0:04:08] Uh then there's another curious case
+[0:04:10] which I I like a lot for instance, um
+[0:04:12] there's this this Picasso tadpole that
+[0:04:13] has been studied in our lab, uh where um
+[0:04:16] on the right you can see a tadpole with
+[0:04:18] heavily distorted facial organs, um but
+[0:04:21] still during metamorphosis the the
+[0:04:23] organs kind of find their way and uh
+[0:04:25] form a perfectly fine frog face. And at
+[0:04:27] this point you wouldn really know
+[0:04:29] whether uh the the frog developed from a
+[0:04:32] healthy or from a scrambled um tadpole
+[0:04:34] so to say. And then there's this uh this
+[0:04:37] example which actually blew my mind when
+[0:04:39] I learned first about it.
+[0:04:41] Uh so basically scientists in Mike's lab
+[0:04:43] induced the growth of an eye on the tail
+[0:04:45] of a tadpole and you can see it's it's
+[0:04:46] naturally blinded. It it couldn't see
+[0:04:48] otherwise. So this eye did not only grew
+[0:04:50] on its own, but it connected uh to the
+[0:04:52] spinal cord of the animals and
+[0:04:54] eventually the animal could actually see
+[0:04:55] with it.
+[0:04:56] And all of this kind of um underlines
+[0:04:59] that there's this strong and huge
+[0:05:01] structural but also functional
+[0:05:03] plasticity in in living matter, which
+[0:05:05] actually affects how how we should
+[0:05:07] understand development and evolution in
+[0:05:09] a sense.
+[0:05:11] So if you hear about the story of
+[0:05:14] evolution in in high school for
+[0:05:15] instance, it typically goes something
+[0:05:18] like this that uh well you have genes
+[0:05:20] and every gene encodes a particular
+[0:05:21] trait of an organism and depending
+[0:05:24] whether these traits are beneficial or
+[0:05:25] not, the animal has a better or worse
+[0:05:28] probability of surviving and hence a
+[0:05:31] higher or lower probability in passing
+[0:05:33] on its genes to the next generation.
+[0:05:35] Then there can be mutation, crossover
+[0:05:37] events and so on and so forth. So genes
+[0:05:39] might change, which leads to traits that
+[0:05:41] change and um over time basically good
+[0:05:44] trail will prevail because they selected
+[0:05:46] more frequently and bad ones will
+[0:05:47] perish.
+[0:05:49] However, uh genes don't really encode
+[0:05:51] for for phenotypic traits, but actually
+[0:05:54] um they encode proteins which are
+[0:05:55] essentially the the micro level hardware
+[0:05:58] uh which specifies how cells actually
+[0:06:00] interact or how cells are configured.
+[0:06:03] And um it's it's even worse uh you think
+[0:06:07] about what I told you before, that
+[0:06:08] actually cells have this problem solving
+[0:06:09] capabilities. This actually means that
+[0:06:12] uh cells and and also other other
+[0:06:14] components within an organism are
+[0:06:16] actually small agents with an agenda on
+[0:06:18] their own.
+[0:06:19] So a long overlooked um property of of
+[0:06:22] these biological systems is actually
+[0:06:23] that there's this um well entire problem
+[0:06:26] solving layer between the genome and the
+[0:06:28] phenotype of uh of uh the anatomical
+[0:06:31] form and function of of an animal or of
+[0:06:32] an organism.
+[0:06:34] And yeah, if you if you consider all of
+[0:06:36] this, it becomes the more surprising
+[0:06:38] that um well there there's these simple
+[0:06:40] mathematical transformations which
+[0:06:42] actually um bridge or or can can relate
+[0:06:46] the the the form of different different
+[0:06:48] species if if everything within them is
+[0:06:51] basically a little ancient within a
+[0:06:52] gender of their own. So we ask actually
+[0:06:55] how how does a multi-scale component
+[0:06:58] architecture actually allow uh these
+[0:07:00] these morphospace transformations
+[0:07:02] studied by Thompson? And uh actually to
+[0:07:05] to answer this question, we need to
+[0:07:07] reframe what we think about the genome
+[0:07:09] in a sense.
+[0:07:10] So um a species that reproduces through
+[0:07:14] evolutionary development needs to
+[0:07:16] compress its um heritable information
+[0:07:20] through a single cell. So basically um
+[0:07:22] it needs to compress more or less the
+[0:07:24] the building plan into a single cell
+[0:07:26] from where then development can uh
+[0:07:28] reconstruct the the original organism
+[0:07:31] under possibly novel circumstances or
+[0:07:33] novel context.
+[0:07:35] And this has striking similarity to how
+[0:07:37] we currently understand or or do machine
+[0:07:40] learning or well, it's it's already a
+[0:07:42] while back, but um this thing I I I drew
+[0:07:45] here is uh an autoencoder that is often
+[0:07:48] used in the in the image domain. Uh so
+[0:07:50] image image computation so to say. It
+[0:07:54] works like this. So um typically you you
+[0:07:56] have some type of input images. You
+[0:07:59] compress everything through as a a lower
+[0:08:01] dimensional bottleneck. So this is more
+[0:08:03] or less then only a kind of a a list of
+[0:08:06] numbers and from there you reconstruct
+[0:08:08] the image as good as possible. So
+[0:08:10] literally the same thing that is
+[0:08:12] happening here, but here with abstract
+[0:08:13] data. And um the the curious thing here
+[0:08:17] is that uh if you then look into the
+[0:08:21] properties of this latent space, you
+[0:08:22] often see that they are kind of um well
+[0:08:24] behaved when it comes to translating
+[0:08:26] into the features that are actually uh
+[0:08:29] decomposed or decoded after after um
+[0:08:34] after the decoder actually uh
+[0:08:36] regenerates the image so to say.
+[0:08:38] So you can find certain combinations in
+[0:08:40] latent space. Again, it it's kind of a
+[0:08:42] certain directions uh of of a vector
+[0:08:44] space. When you go along this direction,
+[0:08:47] you can for instance change the age how
+[0:08:49] a person looks on a on a picture. You
+[0:08:51] can change the gender without changing
+[0:08:53] anything else in the picture or you can
+[0:08:55] make somebody smile or or um cry or or
+[0:08:58] add a glass add glasses for instance.
+[0:09:00] And this actually shines interesting um
+[0:09:03] light on what this would mean for for um
+[0:09:07] development or evolution. It basically
+[0:09:08] means that if you have um a genome that
+[0:09:11] is organized or into into latent
+[0:09:14] variables for an uh developmental
+[0:09:16] decoder, then uh translations within
+[0:09:20] this latent space would actually allow
+[0:09:22] the developmental process to change
+[0:09:25] modularly features of the the um
+[0:09:27] developing organism so to say.
+[0:09:30] Uh so this is this is quite curious and
+[0:09:32] and currently we understand it as
+[0:09:34] follows that um evolution acts as the
+[0:09:37] encoder. It more or less um compresses
+[0:09:40] survival lessons of the past into the
+[0:09:42] compact form of the genome from where
+[0:09:44] development then um as a problem solving
+[0:09:47] um process, a collective problem solving
+[0:09:49] process kind of uh restores a living
+[0:09:52] organism within the context um of of the
+[0:09:56] developmental organism itself so to say.
+[0:09:58] However, um we also talked before about
+[0:10:02] biology being a multi-scale competency
+[0:10:04] architecture and actually um this this
+[0:10:06] is crucial here because uh biology is is
+[0:10:09] always working with um well unreliable
+[0:10:13] hardware and software. So there can go
+[0:10:14] so many things wrong um starting from
+[0:10:17] the cell going up to multicellular
+[0:10:19] tissue and to an entire organism. So
+[0:10:20] there's there's so many unpredictable uh
+[0:10:22] environmental perturbations that can go
+[0:10:24] on. So even at the cellular level, uh
+[0:10:27] cells cannot really rely on on executing
+[0:10:30] a certain script, a hardcoded script,
+[0:10:32] but they are far better off in
+[0:10:33] interpreting that genome as a kind of
+[0:10:35] prompt. So basically reading out the
+[0:10:37] latent variables in here and then during
+[0:10:40] the developmental process um
+[0:10:43] um unfolding or reconfiguring depending
+[0:10:47] on their their current context. And this
+[0:10:50] is basically where I think this this
+[0:10:51] strong analogy to autoencoders ends
+[0:10:54] because these things here are are more
+[0:10:56] or less only feed forward networks when
+[0:10:57] you talk about the the machine learning
+[0:10:59] autoencoder implementation. So you put
+[0:11:02] something in, you get something out and
+[0:11:03] and that's it. But biology is
+[0:11:05] intrinsically recurrent. It's uh always
+[0:11:07] kind of uh measuring and acting on on
+[0:11:10] all different scales.
+[0:11:12] So basically the question we're asking
+[0:11:13] is how to model such a thing and
+[0:11:15] actually how to um well understand these
+[0:11:19] these um phenotypical variations uh
+[0:11:22] which have been discovered by by uh
+[0:11:25] Darcy Thompson uh Darcy Thompson 100
+[0:11:28] years ago.
+[0:11:29] And um actually an an excellent and
+[0:11:31] minimal model system for understanding
+[0:11:33] this type of organization are so-called
+[0:11:35] multicellular automaton. And these are
+[0:11:38] like regular automatons, uh cellular
+[0:11:40] automatons, more or less cells with um
+[0:11:42] particular states of values on a grid
+[0:11:45] which can interact, uh grow until they
+[0:11:48] reach a certain form.
+[0:11:49] But the difference to cellular automaton
+[0:11:51] is that the the update rule, so how they
+[0:11:54] perceive their their local environment
+[0:11:55] on the grid, so basically their cellular
+[0:11:57] neighbors is implemented by here a
+[0:12:00] neural network.
+[0:12:01] And this is very similar or modeling how
+[0:12:04] basically cells interact with their
+[0:12:05] genome through cell gene regulatory
+[0:12:07] mechanisms. So this is a regulatory
+[0:12:10] network that more or less describes what
+[0:12:12] the cellular local policy is if you
+[0:12:14] think of the cell about uh of an uh like
+[0:12:16] an agent. So, um this network encodes
+[0:12:19] how the cell behaves, how it interacts
+[0:12:21] with its uh local neighbors uh and and
+[0:12:24] they can actually be trained in a way
+[0:12:26] that they uh grow to a particular shape.
+[0:12:29] And this is something with regular
+[0:12:31] cellular automaton, this is uh more or
+[0:12:32] less almost impossible to do, but here
+[0:12:35] with uh with these uh neural networks
+[0:12:38] that encode the cellular behavior, you
+[0:12:40] can actually train them uh how to
+[0:12:42] self-organize.
+[0:12:44] So every cell is only seeing the local
+[0:12:45] local neighbors, how to self-organize in
+[0:12:48] order that the collective really ends up
+[0:12:50] at the morphology, the phenotype you you
+[0:12:52] asked for, so to say.
+[0:12:55] Okay, so this is this is our model
+[0:12:56] system to uh to understand these
+[0:12:59] biological phenomenon. And with these,
+[0:13:01] we are actually well equipped to tackle
+[0:13:04] Darcy Thompson's um morphospace
+[0:13:06] transformations.
+[0:13:07] And the question we're asking is whether
+[0:13:10] uh these morphospace transformations can
+[0:13:11] actually be understood as latent
+[0:13:13] variables in a generative genetic model.
+[0:13:15] So, if you hear start for instance with
+[0:13:17] an NCA that grows one particular
+[0:13:19] phenotype, we actually want to
+[0:13:21] understand can we manipulate the the
+[0:13:23] local interaction rules of uh the single
+[0:13:25] cells in a way that they actually don't
+[0:13:29] grow the original but grow a uh
+[0:13:31] variation of the original phenotype. So
+[0:13:33] for instance the sunfish as you see
+[0:13:34] here. So this one would be the
+[0:13:37] observation, but the causal uh
+[0:13:39] intervention would happen actually at
+[0:13:41] the regulatory network, so basically on
+[0:13:43] the um well cellular behavior if you
+[0:13:46] want so.
+[0:13:47] And uh we did this actually uh in a in a
+[0:13:51] controlled way. So we first train the
+[0:13:53] neural cellular automata to grow this
+[0:13:55] particular fish image. Um this this is
+[0:13:58] relatively basic by now.
+[0:14:00] But then we um kind of applied
+[0:14:03] transformations to this baseline uh
+[0:14:06] baseline target morphology. For
+[0:14:08] instance, we compressed it or stressed
+[0:14:09] it into horizontal or also in vertical
+[0:14:12] direction.
+[0:14:13] [snorts] And then we mapped these
+[0:14:15] transformations to um modulations of the
+[0:14:19] regulatory network. So the the W here
+[0:14:21] you can see it encodes the regulatory
+[0:14:23] network of of uh every single cell.
+[0:14:26] And we modulated in a way that we
+[0:14:28] applied a small adaptation to the
+[0:14:30] weights and we also add a pre-factor,
+[0:14:33] that's a linear pre-factor, just a
+[0:14:34] number, which reflects how much the
+[0:14:36] phenotype was actually um transformed.
+[0:14:40] And um the outcome of this procedure can
+[0:14:44] be seen here. So basically this can be
+[0:14:46] learned perfectly by the NCA, you but
+[0:14:48] the neural cellular automaton, you don't
+[0:14:50] see any any difference to the or very
+[0:14:52] little difference to to what the picture
+[0:14:54] actually should look like by what the
+[0:14:56] automaton actually grew.
+[0:14:58] Uh simply by by tweaking two numbers, so
+[0:15:01] either adding or compressing in x or y
+[0:15:03] direction, this allowed the the cellular
+[0:15:06] system to um scale up or down the the
+[0:15:10] phenotype after development. So this is
+[0:15:12] not scaling down the target but really
+[0:15:15] modulating the rules in order that the
+[0:15:17] target is grown differently. And we also
+[0:15:20] see that this is not only working for
+[0:15:21] the for the um particular shapes we
+[0:15:23] trained this on, but it generalizes more
+[0:15:25] or less perfectly. So that the white
+[0:15:27] circles you can see here are are
+[0:15:29] actually uh the training examples and
+[0:15:31] all the other spots um are experiments
+[0:15:35] where the algorithm never saw this
+[0:15:36] particular scale, but still uh the blue
+[0:15:39] color means that it has been um grown uh
+[0:15:42] it grew the target at this particular
+[0:15:44] scale perfectly.
+[0:15:46] Um and in a sense this this actually
+[0:15:48] implements what has been proposed by by
+[0:15:50] Howard Paty uh also in the in the 70s
+[0:15:53] that um these these um local levers you
+[0:15:56] can see here actually implement uh a way
+[0:15:59] of how to control a hierarchical system
+[0:16:01] very robustly. So um with only for
+[0:16:04] instance here 2% of the weights that are
+[0:16:07] that are uh actually necessary to
+[0:16:09] control the NCA itself. So here these
+[0:16:12] these uh weight deltas only capture
+[0:16:14] roughly 2% of all the parameters.
+[0:16:16] With this we can actually scale uh or or
+[0:16:18] perform these transformations um more or
+[0:16:21] less perfectly and also generalize. Uh
+[0:16:24] here you can see the system in action,
+[0:16:26] so a fish that is growing.
+[0:16:28] And the very curious part is that it
+[0:16:32] applies also to other morphologies which
+[0:16:34] have um more or less the the same
+[0:16:35] baseline network, so the same regulatory
+[0:16:37] network at its base, but uh um actually
+[0:16:40] trained then to grow a different
+[0:16:41] morphology. So here we did not
+[0:16:44] retrain this the scaling operations I
+[0:16:46] showed you before. We simply applied it
+[0:16:48] zero shot and the the um the dynamic
+[0:16:51] still uh unfold in a way that it's
+[0:16:53] really doing what it should, namely
+[0:16:54] scaling the phenotype up or down.
+[0:16:56] And this works more or less across all
+[0:16:58] NCAs we have uh studied, for instance
+[0:17:00] also this lucid NCA or this red um fire
+[0:17:03] extinguisher here you can see.
+[0:17:05] Um and we we think that we have
+[0:17:07] discovered um something like general
+[0:17:11] switches or general handles um for for
+[0:17:14] these type of systems which allow us to
+[0:17:17] to transform the the phenotype that will
+[0:17:21] be going to that will be developed by a
+[0:17:23] cellular collective in a controlled way.
+[0:17:25] So more or less when when we know, okay,
+[0:17:26] we we have this this um control network
+[0:17:29] that grows this zebrafish, we know if we
+[0:17:32] apply this particular um modulation to
+[0:17:35] the cellular rules, we can scale it up
+[0:17:37] or down as as we wish.
+[0:17:39] Um and this actually means that for for
+[0:17:43] this this minimum minimal distributed
+[0:17:46] system of uh cell regulatory dynamics,
+[0:17:49] we we actually found these these
+[0:17:51] tailored modulations um how we could
+[0:17:53] modify the cellular interaction rules uh
+[0:17:56] so that we have controlled anatomical um
+[0:17:59] transformations throughout development.
+[0:18:01] And this frames Darcy Thompson's
+[0:18:03] transformations as reasonable control
+[0:18:05] handles in in developmental regulatory
+[0:18:07] networks.
+[0:18:09] All right, so when when we looked at
+[0:18:11] this, actually Mike asked me a question
+[0:18:13] whether Darcy Thompson might have
+[0:18:14] actually invented the autoencoder
+[0:18:15] because here you can literally see this
+[0:18:17] this um latent variable transformations
+[0:18:20] being being decoded through development.
+[0:18:23] And uh in the first very naive approach,
+[0:18:25] I actually tried this and I trained
+[0:18:27] literally an image autoencoder to
+[0:18:29] reproduce this eight fish um that had
+[0:18:32] been studied by by Darcy Thompson.
+[0:18:34] And on the right, you can actually see a
+[0:18:36] two-dimensional latent space I used. And
+[0:18:38] the the stars here actually correspond
+[0:18:40] to the latent space coordinates a
+[0:18:41] particular species, for instance here
+[0:18:43] the sunfish is is located or or encoded
+[0:18:46] more or less. And from there, the
+[0:18:47] decoder then can reconstruct the
+[0:18:49] original image. Um such a representation
+[0:18:52] actually also allows you to to for
+[0:18:53] instance pick locations in latent space
+[0:18:56] which have not been seen by the decoder.
+[0:18:58] So you can ask, okay, what what
+[0:18:59] phenotype will be drawn between those
+[0:19:01] two? And typically the hope would be to
+[0:19:03] actually have something like um a a
+[0:19:06] chimera organism, so something with both
+[0:19:08] features. But what you actually see is,
+[0:19:09] okay, there's uh a kind of a a basin of
+[0:19:14] stability where certain certain animals
+[0:19:16] or or certain um phenotypes are actually
+[0:19:20] recovered quite well. But when you go to
+[0:19:22] a different phenotype, then at this
+[0:19:24] transition points, the decoder more or
+[0:19:26] less um fails completely because it only
+[0:19:29] overlays what the the final phenotype
+[0:19:30] should be.
+[0:19:31] And that's actually what what people say
+[0:19:35] in machine learning when they have too
+[0:19:36] little data. So here that the model
+[0:19:38] completely overfitted and it give you
+[0:19:39] only kind of the the decoder learned
+[0:19:41] everything by by by heart and it gives
+[0:19:44] you only some some intermediate version
+[0:19:46] uh of the two. So no real um synthesis,
+[0:19:49] but more or less on the overlaying the
+[0:19:51] two outcomes by by certain probability.
+[0:19:54] However, when we then did the same thing
+[0:19:57] as before with the scale
+[0:19:58] transformations, but um actually used a
+[0:20:01] a baseline network that grew a
+[0:20:03] particular fish and then modulated this
+[0:20:05] the the cellular policies um so they
+[0:20:08] grow eight different species instead.
+[0:20:10] Uh the situation changes completely. So
+[0:20:12] here again, we have only eight different
+[0:20:15] um modulations of the of the original
+[0:20:17] fish emoji, uh the the fishancy A.
+[0:20:20] Uh and then we actually used the same
+[0:20:22] latent space as we had before from the
+[0:20:24] autoencoder
+[0:20:26] um and and try to see what will happen
+[0:20:29] if we actually mix the contributions of
+[0:20:31] these weight modulations um by the same
+[0:20:34] fraction as have been um kind of
+[0:20:37] interpolated uh when in the in the
+[0:20:39] autoencoder uh picture so to say.
+[0:20:42] So for instance here this is 100%
+[0:20:44] sunfish um and uh
+[0:20:48] yeah these the the other unicoloured
+[0:20:50] will be the the 100% other other
+[0:20:52] species. Whenever there's a certain
+[0:20:53] other fraction then we we kind of mix in
+[0:20:56] the other uh regulatory modulation of
+[0:20:58] the other species. And when you let
+[0:21:00] these things grow, they actually um make
+[0:21:04] smooth transitions. So all of them
+[0:21:07] formed phenotypes that are that that
+[0:21:10] look healthy I would say. I mean these
+[0:21:11] these are all like synthetic organisms
+[0:21:13] of course, but they show features of
+[0:21:15] both and they have smooth transitions
+[0:21:17] between those. And this actually means
+[0:21:19] that we with with these latent space uh
+[0:21:22] modulations of the cellular policies uh
+[0:21:24] we actually found a latent space for uh
+[0:21:26] developmental modalities in a sense
+[0:21:29] which can then be decoded through
+[0:21:30] developmental uh mechanics.
+[0:21:33] Um here you can see it in a bit larger
+[0:21:35] resolution when we really transformed
+[0:21:37] only between the sun uh the the
+[0:21:38] porcupine fish and the sunfish. And what
+[0:21:40] you can see here is actually the outcome
+[0:21:42] of the development process. Uh it's it's
+[0:21:44] not transforming the images again, it's
+[0:21:46] um modulating the rules with a single
+[0:21:49] parameter. So to the right is 100%
+[0:21:51] starfish, to the left is 100% porcupine
+[0:21:53] fish and in between we linearly combine
+[0:21:56] the different um basically updates to
+[0:21:59] the to the cellular rules.
+[0:22:01] And um I think with this we actually
+[0:22:03] showed that Thompson's grid
+[0:22:05] transformations are this this latent
+[0:22:06] control handles in cellular policies of
+[0:22:08] these these type of systems and they
+[0:22:11] actually can redirect growth of um the
+[0:22:13] right forms in very very reliably.
+[0:22:17] So yeah, what I I showed you before was
+[0:22:19] um us defining what type of
+[0:22:22] transformations you want to um encode
+[0:22:25] and uh in the next stage of this
+[0:22:26] project, we actually asked can we also
+[0:22:29] search for for such um basically
+[0:22:31] semantic directions in a uh in a larger
+[0:22:34] set of of uh of phenotypes. So basically
+[0:22:37] we wanted to look at uh if we have rules
+[0:22:39] that that grow into these different
+[0:22:41] shapes, can we actually understand uh or
+[0:22:43] or learn particular uh developmental
+[0:22:46] rules from them.
+[0:22:48] So we we picked a bunch of um emojis,
+[0:22:50] 20,000 roughly. We then trained um these
+[0:22:53] these regulatory modulations to grow
+[0:22:56] actually these different emojis, but we
+[0:22:57] also extracted certain features.
+[0:22:59] And we then did an analysis on how this
+[0:23:02] uh how the weight space actually looks
+[0:23:04] like when you do something like um um
+[0:23:08] dimensional reduction. So if you look at
+[0:23:09] it like uh from a a high variance um
+[0:23:12] direction perspective, so principal
+[0:23:14] component analysis or UMAP. And what you
+[0:23:16] see is actually that um these weights
+[0:23:18] they they cluster for instance by by
+[0:23:20] style, uh by by features and so on. And
+[0:23:23] you can even find directions in this in
+[0:23:25] this space of weights uh which are
+[0:23:27] independently trained that correspond to
+[0:23:29] to scaling directions again, very
+[0:23:31] similar to to Darcy Thompson. So when
+[0:23:32] you follow these these directions, you
+[0:23:34] can actually scale down or scale up
+[0:23:36] particular particular phenotypes, which
+[0:23:38] is uh rather amazing. We also found
+[0:23:40] directions for changing the style. We
+[0:23:42] found directions for splitting or
+[0:23:44] segmenting different uh phenotypes in
+[0:23:46] there and this works quite uh reliably.
+[0:23:49] Okay, so with this I'm coming to an end
+[0:23:53] with my talk. Um the the big questions
+[0:23:55] here are actually whether um the the
+[0:23:58] regulatory machinery of organismal
+[0:23:59] development contains these um reusable
+[0:24:03] control handles to to navigate
+[0:24:04] morphospace.
+[0:24:05] And if there is such handles, how does
+[0:24:08] evolution or how can we actually make
+[0:24:11] use of of these control knobs um or of
+[0:24:14] such a reference frame for for um well
+[0:24:17] organismal variation.
+[0:24:19] And what I showed you today is that uh
+[0:24:21] well we actually found those uh control
+[0:24:24] handles in the cell automaton. So this
+[0:24:26] this minimal model systems for
+[0:24:28] phenotypic variation, they they work
+[0:24:30] very reliably. They generalize to unseen
+[0:24:33] transformations and also transfer across
+[0:24:35] anatomies.
+[0:24:37] Um we saw that the the compose in this
+[0:24:40] autoencoder example, so you can
+[0:24:41] literally merge between two different uh
+[0:24:43] outcomes.
+[0:24:45] And uh in this model, Thompson's grid
+[0:24:48] transformations appear as latent
+[0:24:49] variables in in the actually well
+[0:24:53] cellular behavior space.
+[0:24:55] Um as next steps, we actually want to
+[0:24:59] understand whether we can more
+[0:25:00] systematically understand what type of
+[0:25:02] hyper directions are in such a semantic
+[0:25:04] weight space.
+[0:25:05] Whether we can make predictions uh for
+[0:25:08] uh what will actually grow by looking at
+[0:25:10] either the the regulatory network or the
+[0:25:13] modulation to a regulatory network.
+[0:25:15] And also a big thing on our agenda is to
+[0:25:18] bring this closer to biological systems
+[0:25:20] because all of this is um is in silico
+[0:25:23] at the moment and going to to real gene
+[0:25:25] regulatory or physiological networks
+[0:25:26] would be would be great.
+[0:25:28] And actually, uh the last thing I wanted
+[0:25:30] to mention is that one big thing we want
+[0:25:32] to achieve is actually to go towards
+[0:25:33] inverse design. So, um imagine a system
+[0:25:36] where you draw a particular phenotype,
+[0:25:38] you then can then put this through an
+[0:25:40] anatomical compiler and this spits you
+[0:25:43] out the precise rules or updates to an
+[0:25:45] existing system, which then lets
+[0:25:47] development carry out the dynamics in a
+[0:25:49] way that you actually achieve what you
+[0:25:50] or will grow what you have been drawing
+[0:25:52] in a sense.
+[0:25:54] So this this is this
+[0:25:56] one one large goal for for these systems
+[0:25:59] and would be uh an even larger and and a
+[0:26:02] more important goal if we manage to do
+[0:26:03] this in in biological systems.
+[0:26:06] Okay, with this, of course, I I I want
+[0:26:08] to thank all my my collaborators,
+[0:26:10] especially Mike who who always motivates
+[0:26:13] me and and uh let's work in this amazing
+[0:26:15] projects and of course the John
+[0:26:17] Templeton Foundation for um their their
+[0:26:19] funding to actually make these type of
+[0:26:21] projects uh possible.
+[0:26:23] Uh okay, thank you. Um take questions if
+[0:26:27] there are any.
+[0:26:28] >> Super, thanks Ben. Okay, Are there any
+[0:26:31] questions?
+[0:26:41] Anybody?
+[0:26:42] >> Okay. That was great. I raised my hand.
+[0:26:43] I couldn't find the button.
+[0:26:45] >> Go for it, Al.
+[0:26:46] >> Thanks. This is fantastic. Thanks. So,
+[0:26:47] uh yeah, um I think the um bottleneck,
+[0:26:51] single cell bottleneck thing is is is
+[0:26:53] brilliant. So, so I had just been
+[0:26:55] thinking about the first talk from last
+[0:26:57] week on neurocellular automata and
+[0:26:59] aging, and I think this this really
+[0:27:02] helps put some pieces together. So, um
+[0:27:06] I think uh so so in that work, I guess
+[0:27:08] you could think of essentially instead
+[0:27:10] of an autoencoder, the neural network
+[0:27:13] that you're learning is this recurrent
+[0:27:14] function that basically guides
+[0:27:17] development up to a certain point,
+[0:27:19] right? So, and I think you you pointed
+[0:27:21] out that the autoencoder is not quite
+[0:27:22] enough to explain what happens in
+[0:27:24] organisms because we need this more uh
+[0:27:27] faster time scale updating to deal with
+[0:27:29] um distortions and stuff.
+[0:27:32] Um so I think yeah, if you think of this
+[0:27:35] as as sort of a recurrent function in
+[0:27:36] phenotype space with like this prior
+[0:27:39] input that you've talked about here as
+[0:27:40] um prior input from the genome, uh like
+[0:27:44] right? So, it's like a recurrent
+[0:27:45] function in phenotype space with this,
+[0:27:46] this prior step, more or less static
+[0:27:48] knowledge let's say from the thing
+[0:27:50] that's learned on the evolutionary time
+[0:27:52] scale, then then I would expect that,
+[0:27:54] like, so, so from the point of view of
+[0:27:56] understanding, like, "Well, why can some
+[0:27:59] organisms develop to a certain point but
+[0:28:01] not maintain that goal?" I'd say the
+[0:28:03] more work is done by the prior static
+[0:28:05] genetic knowledge, the less is going to
+[0:28:07] be done by the recurrent function in
+[0:28:09] phenotype space, which could that
+[0:28:11] information could be encoded at in
+[0:28:13] something on that faster time scale,
+[0:28:15] right? So to the to the extent that the
+[0:28:16] DNA, let's say doesn't encode that
+[0:28:19] function, uh like in a planaria like in
+[0:28:21] planaria, it would have to be encoded.
+[0:28:24] So if you intervene in phenotype space,
+[0:28:26] right?
+[0:28:27] An organism whose more of whose work is
+[0:28:29] being done by something encoded at in
+[0:28:30] that space is going to be able to
+[0:28:32] recover from a wider range of of
+[0:28:34] perturbations. So I anyway, I think this
+[0:28:37] is um a really really fascinating
+[0:28:41] perspective on things.
+[0:28:44] >> Yes, uh thanks. I I fully agree. It's
+[0:28:46] always a bit tricky where where the most
+[0:28:49] agencies basically encoded, right? And
+[0:28:51] in a sense in the planaria, it's it's
+[0:28:53] it's not literally in the genome, please
+[0:28:55] correct me if I'm wrong, Mike, because
+[0:28:57] it it's so robust even if it has one of
+[0:28:59] the messiest genomes in the animal
+[0:29:00] kingdom, right? So that the agency needs
+[0:29:02] to be on on another basically
+[0:29:04] self-organizing unit in this sense. So
+[0:29:06] it's not the genome that that dictates
+[0:29:07] what will happen, but uh not not only,
+[0:29:10] but more the cellular collective in a
+[0:29:12] sense.
+[0:29:13] I yeah, I hope this this roughly makes
+[0:29:15] sense. And yeah, we we're trying to
+[0:29:16] study exactly the same things here with
+[0:29:18] uh with neural cell automata because
+[0:29:20] they give us a model system which we can
+[0:29:22] tweak and uh try not to say abuse.
+[0:29:26] But it's it's uh it gives us a kind of a
+[0:29:30] minimal system with very rich um
+[0:29:32] behavior in a sense. So that's it's
+[0:29:36] often also a discussion point with with
+[0:29:37] biologists. It's uh very general and and
+[0:29:39] really map it to the real biology is
+[0:29:41] actually a challenge because it it
+[0:29:42] covers so many uh layers internally. So
+[0:29:46] this this is actually quite quite
+[0:29:47] interesting, yeah.
+[0:29:53] >> Yeah, actually um both both Ben and
+[0:29:53] and and and I have a [clears throat]
+[0:29:55] number of papers on this on this topic
+[0:29:57] on the planaria stuff. So if you're
+[0:29:59] interested, just uh say so in the chat
+[0:30:01] and I'll I'll throw up the I'll throw up
+[0:30:02] the links to the papers. Uh great. Uh
+[0:30:05] David.
+[0:30:08] >> So I have a question about um how the
+[0:30:12] phenotypes are characterized. Um
+[0:30:16] are they you showed the emojis on the
+[0:30:18] the drawing with all the different
+[0:30:20] emojis and everything. Are are those um
+[0:30:23] can those be characterized
+[0:30:25] mathematically like in in terms of
+[0:30:27] shapes? I mean, is it would would each
+[0:30:30] one of those have a mathematical
+[0:30:32] function describing those shapes?
+[0:30:35] >> Um
+[0:30:37] you
+[0:30:38] >> could, but it's probably not what you
+[0:30:40] would expect. So you can put them
+[0:30:42] through an autoencoder, then they will
+[0:30:44] have a latent encoding and the decoder
+[0:30:46] would more or less be the mathematical
+[0:30:47] function that that goes from there, from
+[0:30:49] the parameters in the latent space.
+[0:30:51] Um that it's probably not not the way to
+[0:30:54] go. So one thing actually to do is to
+[0:30:57] come up for instance with with a
+[0:31:00] particular type of variation. So there's
+[0:31:02] there's other data types for instance
+[0:31:03] which have a certain um like facial
+[0:31:05] structure, they add or remove glasses,
+[0:31:07] change the hair color, something like
+[0:31:08] this is definitely doable. Uh so there's
+[0:31:11] definitely ways to to make mathematical
+[0:31:15] construction maps for for these things.
+[0:31:17] Um but but those we used here, they're
+[0:31:20] more or less drawn by I think by artists
+[0:31:22] and then published through their their
+[0:31:24] um their licenses.
+[0:31:26] >> So I guess I'm just sort of connecting
+[0:31:29] this up with some of Thompson's other
+[0:31:31] work, you know, the work on spirals and
+[0:31:33] the Fibonacci series and things like
+[0:31:35] that.
+[0:31:36] That there, you know, he's very clearly
+[0:31:40] saying that the mathematics
+[0:31:42] uh basically defines the structure,
+[0:31:44] right?
+[0:31:45] Um
+[0:31:46] >> Mhm.
+[0:31:47] >> so I don't know if it's worth doing, but
+[0:31:49] it's just an interesting um spin.
+[0:31:52] >> Yeah, yeah. So so here in these
+[0:31:54] experiments, I think this was the most
+[0:31:56] clearest. So we we simply upscale or
+[0:31:59] downscale this this um the the targets
+[0:32:01] in a particular way uh with a very
+[0:32:04] simple mathematical transformation. So
+[0:32:05] it's it's literally only only scaling
+[0:32:07] these these things up or down.
+[0:32:09] Um we've we've tried a couple of other
+[0:32:12] things and actually going for these
+[0:32:14] mathematical um targets is is fruitful.
+[0:32:18] But I think an interesting question
+[0:32:19] would be whether whether the um
+[0:32:25] symmetries or spatial constraints of
+[0:32:25] physics actually give you those
+[0:32:28] transformations kind of for free because
+[0:32:30] that's what what um the physics
+[0:32:32] constrain and constrains an organism how
+[0:32:35] to grow in a particular environment. So
+[0:32:37] apply pressure, remove pressure for
+[0:32:38] instance and the animal will be bigger
+[0:32:40] or larger, roughly speaking. And um also
+[0:32:43] when you think about growth itself, uh
+[0:32:45] the Fibonacci series, it also often is
+[0:32:47] constrained simply by by space being
+[0:32:50] already occupied, right?
+[0:32:52] And these types of things actually
+[0:32:53] become very interesting when you go away
+[0:32:55] from these neural particle uh neuro
+[0:32:57] cellular automata and go towards
+[0:32:58] particle systems where actually
+[0:32:59] particles move around and occupy
+[0:33:01] physical space.
+[0:33:02] Uh and then you you would have
+[0:33:05] situations or or uh things like
+[0:33:07] differential growth appearing. That's
+[0:33:09] actually what we are trying to go for in
+[0:33:10] the next in the next um chapter of the
+[0:33:13] study.
+[0:33:14] >> All right, thank you so Oh, thank you so
+[0:33:16] much for
+[0:33:17] >> I mean just quickly, I mean the the
+[0:33:19] physics gives you something for free,
+[0:33:21] but the math too, right?
+[0:33:22] >> Yeah, yeah, yeah. Yeah, definitely.
+[0:33:23] >> Yeah, right. Yeah.

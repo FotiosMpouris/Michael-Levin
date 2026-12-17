@@ -1,0 +1,1435 @@
+[0:00:01] Um, let's see, uh, Anne, I think we're
+[0:00:01] starting the, uh, the discussion
+[0:00:03] section, right?
+[0:00:05] >> Uh, yes.
+[0:00:07] >> Okay. We can start first. Does anybody
+[0:00:10] have, uh, questions for anybody? We can
+[0:00:11] start with Anonel if you want, but
+[0:00:13] pretty much anything. Anonel, could you,
+[0:00:15] um, stop sharing? So, yeah.
+[0:00:17] Does anybody want to start? I have a
+[0:00:19] million things I want to ask, but who
+[0:00:21] wants to start? David, please.
+[0:00:24] >> So, um, I want to ask a question about
+[0:00:27] what was just presented. Um, so
+[0:00:31] it seems to me that what the problem
+[0:00:34] what the problem we're running into here
+[0:00:37] is is that, uh, this the agents we've
+[0:00:42] developed are not good at, um, balancing
+[0:00:47] and prioritizing goals, juggling
+[0:00:50] different goals and figuring out in
+[0:00:52] context what the right thing to do is.
+[0:00:55] Um, it seems like that's kind of the
+[0:00:58] direction we need to go. Otherwise,
+[0:01:00] we're going to get these terrible
+[0:01:01] misalignment problems where we think
+[0:01:04] that, you know, we've got this one goal
+[0:01:05] and all of a sudden they
+[0:01:07] they do they do what they did, right, to
+[0:01:09] to get this goal. Um, we need to figure
+[0:01:12] out how to develop agents that can
+[0:01:14] really balance goals. And I think
+[0:01:16] I think this is more what life living
+[0:01:18] systems are more like. I mean, you know,
+[0:01:21] cells don't relentlessly always pursue
+[0:01:24] one goal. They're they're they've got a
+[0:01:26] bunch of different goals they're they're
+[0:01:28] juggling.
+[0:01:29] Um, so your thoughts on that.
+[0:01:33] >> Uh, my thought about that is, uh, we
+[0:01:36] definitely need to do that. Uh, uh,
+[0:01:39] however, the cost of the experiment are
+[0:01:42] gigantic.
+[0:01:44] Uh, it's very hard to train LLM,
+[0:01:48] definitely in those sizes and to have
+[0:01:51] the data that currently the biggest
+[0:01:55] company have those kind of data and the
+[0:01:57] manpower to create the whole four
+[0:02:00] stages. Uh once we reach to that kind of
+[0:02:04] level, then definitely I would love to
+[0:02:08] put my hands on that kind of uh uh
+[0:02:11] protocols of uh uh training LLM.
+[0:02:14] But uh fine-tuning LLM what already been
+[0:02:18] been uh uh been giving you an LLM that
+[0:02:22] been fed to data that you don't know
+[0:02:25] what the data is, and then you don't
+[0:02:27] know what the rule are, and then you try
+[0:02:31] to align to your goals,
+[0:02:34] sometimes it can do that and sometimes
+[0:02:37] it most of the time it will not do that
+[0:02:40] and in all of the time, you will end up
+[0:02:43] with a result that I don't know even
+[0:02:45] have to uh how know how to ask, how to
+[0:02:48] test that kind of uh result.
+[0:02:58] >> Um let's see. Uh I'm going to start with
+[0:02:58] uh I have a couple things for the
+[0:03:00] European folks. I'll start with that cuz
+[0:03:01] their time zone is uh is painful. Um so
+[0:03:06] so uh Chris, um could we talk for a
+[0:03:10] moment about um
+[0:03:12] the uh the constraints, right? So so you
+[0:03:15] talked about the constraints of the
+[0:03:16] space and I I'm I'm really interested in
+[0:03:19] the kind of the flip side which are, I
+[0:03:21] don't know what you would call them, but
+[0:03:22] enablement. So so the idea is that what
+[0:03:24] what the the patterns in the space
+[0:03:26] aren't just things you can't they don't
+[0:03:28] just rule rule out things you could you
+[0:03:30] could do or things that are possible,
+[0:03:31] but they actually instantiate uh some
+[0:03:34] kind of a a useful policy for you that
+[0:03:37] that helps you, right? So so the the the
+[0:03:39] that that aspect of the free lunch that
+[0:03:41] I you know, that I that I'm looking for.
+[0:03:43] When when what you're finding is uh
+[0:03:45] things that actually help you do things.
+[0:03:47] Do you
+[0:03:48] do you see you know, are those basically
+[0:03:50] the same thing? Do you see cuz cuz
+[0:03:52] otherwise that itself would be kind of a
+[0:03:54] weird asymmetry, right? Things like only
+[0:03:57] constraints, things that make things
+[0:03:58] harder but not the flip side would
+[0:04:01] already be to my mind a a really broken
+[0:04:03] symmetry here. How do you how do you see
+[0:04:05] that?
+[0:04:07] >> Um I think that
+[0:04:16] constraints
+[0:04:16] make certain things impossible.
+[0:04:20] Um
+[0:04:21] but
+[0:04:43] I think you can view as
+[0:04:43] in a sense focusing the possibility
+[0:04:46] space into some area so that it does
+[0:04:50] lots of things that are interesting.
+[0:04:53] So, um look at look at something like uh
+[0:04:57] nuclear structure as an example.
+[0:05:00] Right? The
+[0:05:02] The constraints
+[0:05:03] rule out uh you know, nuclei with 20
+[0:05:08] protons and 400 neutrons.
+[0:05:12] But they
+[0:05:14] uh they produce
+[0:05:17] things that when combined with electrons
+[0:05:19] give you chemistry.
+[0:05:23] So,
+[0:05:23] so in a sense they're ruling out um
+[0:05:30] vast amounts of chemistry that wouldn't
+[0:05:30] make any sense.
+[0:05:33] Right? You have
+[0:05:34] you have uh you know, if you had a
+[0:05:38] something with the number of protons of
+[0:05:40] calcium but the number of neutrons of
+[0:05:43] uranium,
+[0:05:44] uh it would be trying to bind like
+[0:05:47] calcium, but it it would be way too
+[0:05:49] heavy.
+[0:05:50] It wouldn't work.
+[0:05:53] So, um they're
+[0:06:01] they enable structures
+[0:06:01] that can have great complexity
+[0:06:05] by um
+[0:06:08] focusing what works and what doesn't.
+[0:06:12] [clears throat]
+[0:06:13] Right? If if
+[0:06:22] >> Yeah, I guess I guess I'm I I can see a
+[0:06:22] sort of scale go So so let's imagine a
+[0:06:24] um let's imagine a play of of an agent
+[0:06:27] that wants to play uh chess or something
+[0:06:30] like this, right?
+[0:06:31] So I can imagine and and and let's say
+[0:06:33] from the beginning it doesn't know it
+[0:06:35] doesn't know how what, you know, how to
+[0:06:37] how to how to play a good game. So I can
+[0:06:39] imagine you can you can increase its uh
+[0:06:42] its performance by giving it a massive
+[0:06:45] list of things not to do, right? But but
+[0:06:48] but but having it play a good game via
+[0:06:50] constraints as far as I just off the top
+[0:06:53] of my head seems seems like that the
+[0:06:54] list of things you shouldn't do would
+[0:06:55] then be absolutely enormous. On the
+[0:06:57] other hand, what you could give it
+[0:06:59] instead is a much smaller list of like
+[0:07:01] here here are a couple of things you
+[0:07:02] might try. Here are some policies that
+[0:07:04] that work well, right? And those
+[0:07:07] in a sense they shut out some other
+[0:07:09] stuff, but but it seems like there'd be
+[0:07:10] a much more parsimonious route to to
+[0:07:13] performance than than trying to
+[0:07:14] basically tell it what all the bad moves
+[0:07:16] are. That that that seems, you know,
+[0:07:18] enormous. Am I am I missing it?
+[0:07:21] >> Um I think the
+[0:07:25] at at least in in physics, the sorts of
+[0:07:29] constraints that you have are uh
+[0:07:34] very specific, but they're not very many
+[0:07:37] of them.
+[0:07:43] So um
+[0:07:43] if if there's a constraint that says you
+[0:07:45] can't flip just one isospin,
+[0:07:49] that allows
+[0:07:51] a huge range of different kinds of
+[0:07:54] behaviors that flip two or four or six.
+[0:08:04] And
+[0:08:04] um
+[0:08:09] those turn out to be very useful
+[0:08:09] behaviors. So I Yeah, it's uh I
+[0:08:13] completely agree with you about kind of
+[0:08:16] microscale constraints on what on events
+[0:08:21] events that you don't want to happen.
+[0:08:24] Um
+[0:08:26] the the search of constraints that one
+[0:08:28] might see in chess are um
+[0:08:33] you know, no piece can move off of the
+[0:08:35] board and then back onto it from another
+[0:08:38] place.
+[0:08:45] Whereas uh a system that knows nothing
+[0:08:45] about the rules of the game might try to
+[0:08:47] do that. I mean, that's like Han and L
+[0:08:50] systems, you know, breaking out of their
+[0:08:52] sandbox.
+[0:08:54] >> Yeah.
+[0:08:59] Yeah. Um uh Alex, please.
+[0:08:59] >> Yeah, thanks. There's way much I want to
+[0:09:01] say. I'll try to say something and not
+[0:09:03] everything. But um yeah, I, I think uh
+[0:09:06] yeah, I think the kind of constraints
+[0:09:07] just to start with what we were talking
+[0:09:08] about, with that you were talking about
+[0:09:10] Chris, it's like uh
+[0:09:13] yeah, these are like very, very widely
+[0:09:15] applicable constraints that kind of
+[0:09:17] layer into defining uh, I mean, if you
+[0:09:20] relax it from impossible versus not
+[0:09:22] possible, maybe that's a mistake. But
+[0:09:24] then, you know, you can just think of it
+[0:09:25] as shaping some kind of landscape in
+[0:09:28] which then the local searches that you
+[0:09:31] talked about are performed.
+[0:09:33] Um and so yeah, during your talk, I was
+[0:09:35] thinking about the these local searches
+[0:09:37] like and and it's an open question how
+[0:09:39] how kind of fine-grained those
+[0:09:41] constraints get. I was thinking of a
+[0:09:43] talk I saw many years ago about the um
+[0:09:46] syntax, the shape of syntax trees, and
+[0:09:47] I'm sure this applies to tree structures
+[0:09:49] more generally, being partly derivable
+[0:09:51] from like likely like a priori
+[0:09:54] mathematical sequences like uh Fibonacci
+[0:09:56] sequences and such. So, you know, there
+[0:09:58] could be you you mentioned the example
+[0:10:00] of tree tree uh fan in, high fan in, and
+[0:10:02] high fan out neuromorphic structures,
+[0:10:04] and who knows how far down that goes?
+[0:10:06] And then maybe being alive is like kind
+[0:10:09] of freely choosing among the Pareto
+[0:10:12] optimal things given that constraint
+[0:10:14] landscape. But, um, but the thing I
+[0:10:17] really, the thing I really wanted to, I
+[0:10:19] wanted to put on the table something
+[0:10:20] that I feel like, um, I'm, this
+[0:10:23] probably, you know, if I'm here, I
+[0:10:24] should, I should bring it up and that's,
+[0:10:27] it's on, it's on the, it's on the, um,
+[0:10:28] and this is for anyone to, you know, I
+[0:10:30] mean all the talks were amazing, so I
+[0:10:32] don't know how to address this, but, um,
+[0:10:34] there's, there's this idea in the air
+[0:10:35] that autopoiesis is important for life
+[0:10:37] and that life is important for agency.
+[0:10:40] And so I just wanted um
+[0:10:43] to try to to just probe this this idea
+[0:10:46] of just to go back to the last talk of
+[0:10:47] LLM goals and and also the the previous
+[0:10:50] talk about uh identifying goals and how
+[0:10:54] they and how they're transmitted and
+[0:10:55] such. Um so so if all it takes to have a
+[0:10:58] goal is that you can some other agent
+[0:11:01] can communicate um the goals can like
+[0:11:04] basically define the set point and then
+[0:11:06] you observe that the system returns to
+[0:11:08] that set point. Then I'd say by that by
+[0:11:10] that measure, you know, it's easy to get
+[0:11:13] digital systems like LLMs to have goals
+[0:11:15] because you can tell them what to do and
+[0:11:16] they
+[0:11:17] they do it. Um but then this idea of
+[0:11:20] autopoiesis being important suggests
+[0:11:23] that somehow the the goals that a living
+[0:11:26] thing pursues are related to its like
+[0:11:28] self-production.
+[0:11:30] Uh and I would think of that as related
+[0:11:32] to these goal targets in morpho space.
+[0:11:35] Um so
+[0:11:37] so one one question that I have is uh
+[0:11:39] I'm uh Mike, one time I heard you in
+[0:11:41] some talk use the use the phrase LLM
+[0:11:43] physiology.
+[0:11:45] And so that's some right now what I'm
+[0:11:46] most curious about here is is how um and
+[0:11:50] so I I I would argue in a way that
+[0:11:52] something that operates digitally using
+[0:11:54] these very discrete codes is sort of on
+[0:11:56] one end of the spectrum where it's
+[0:11:57] almost all constraint, right? Cuz given
+[0:11:59] the random seed, there's really only one
+[0:12:01] thing it can do. There's really only one
+[0:12:03] very precise goal it can pursue. There
+[0:12:06] are there are caveats there like, you
+[0:12:08] know, if if you run the same you might
+[0:12:10] if if timing software for example, uh
+[0:12:12] there's this thing where if you run it
+[0:12:14] several times, then the same code will
+[0:12:16] be a bit faster maybe, right? So there
+[0:12:18] are little nudges in like the behavior
+[0:12:20] that you get from running these purely
+[0:12:22] digital systems um that's almost like
+[0:12:24] something like it starts to look like an
+[0:12:26] associative um memory or something.
+[0:12:28] Um but I I'm um anyway, this sorry, this
+[0:12:31] is a very open open-ended um comment. Um
+[0:12:35] not sure how to wrap it up. [snorts]
+[0:12:41] >> Yeah, I mean, I I I think it relates
+[0:12:41] strongly to an issue I was about to
+[0:12:43] bring up for for Robert and and Chris,
+[0:12:45] which is the question of what is the um
+[0:12:48] uh what is the fundamental telos? Let's
+[0:12:50] start with biology, right? So so the
+[0:12:52] standard uh Darwinian account says that
+[0:12:54] it's persistence. So everything is about
+[0:12:57] you're going to you're going to continue
+[0:12:58] to exist to be observed by, you know,
+[0:13:00] future biologists, which means defending
+[0:13:02] yourself, making as many copies of
+[0:13:04] yourself as you can. Like that's
+[0:13:05] existence is the thing. So uh Richard
+[0:13:08] Watson, for example, argues strongly
+[0:13:10] against that, that that that is not the
+[0:13:11] case. I I find that very um I'm very
+[0:13:14] skeptical of that view as well.
+[0:13:16] And uh [clears throat] and so and so
+[0:13:19] that I think relates to to this question
+[0:13:22] of of uh
+[0:13:24] whether what what what your what your,
+[0:13:26] you know, what your goals are going to
+[0:13:27] be, I I think relate to what the primary
+[0:13:30] drive is. And I think I think it's
+[0:13:32] interesting that um, you know, I wonder
+[0:13:34] like so so Robert and Chris, like is
+[0:13:37] there uh from from the perspective of
+[0:13:39] the FEP,
+[0:13:41] does does the is the FEP committed to
+[0:13:43] this idea of uh uh uh persistence? Is is
+[0:13:48] persistence really where everything
+[0:13:50] bottoms out? Or so so so Richard Watson
+[0:13:53] thinks that um the fundamental uh
+[0:13:55] imperative is to is learning, that to
+[0:13:57] learn about your environment, to change,
+[0:13:59] to to transform in some way, you know,
+[0:14:01] to have have some sort of a a more a
+[0:14:04] more exciting trajectory than just
+[0:14:05] trying to remain as you are. What would
+[0:14:07] you say what would you guys say the FEP
+[0:14:10] um is committed to on that, if anything?
+[0:14:13] >> Oh, well, I can take a stab at that.
+[0:14:24] I think if the environment is very
+[0:14:24] boring,
+[0:14:26] then you'll get systems that just
+[0:14:28] persist.
+[0:14:35] If the environment is interesting,
+[0:14:35] um and variable,
+[0:14:38] then you'll get systems that will try to
+[0:14:42] build a a more and more complex
+[0:14:45] generative model because the environment
+[0:14:48] itself, their their predictions will
+[0:14:50] always fail. And as long as they don't
+[0:14:53] fail fatally,
+[0:14:55] they keep building a better generative
+[0:14:57] model because they keep trying to be
+[0:14:58] able to predict what the environment's
+[0:15:00] going to do.
+[0:15:01] So that's very consistent with Richard's
+[0:15:04] uh emphasis on learning.
+[0:15:07] So in a in an interesting environment,
+[0:15:12] um the system has to learn. It's it's
+[0:15:15] forced to by the requirement for
+[0:15:17] persistence,
+[0:15:19] uh or or
+[0:15:21] by the requirement to reduce prediction
+[0:15:23] error. But in an in a sufficiently
+[0:15:28] challenging environment, um as we
+[0:15:32] discussed in in this most recent paper,
+[0:15:36] the system's going to try to act on the
+[0:15:38] environment to constrain how the
+[0:15:42] environment acts, at least locally.
+[0:15:45] So its goal is going to switch from
+[0:15:49] learning just learning
+[0:15:51] to niche construction.
+[0:15:54] And uh niche construction requires
+[0:15:58] learning a whole different kind of fact.
+[0:16:01] It's how can I use parts of the
+[0:16:03] environment? How can I act on the
+[0:16:05] environment to change the environment's
+[0:16:07] behavior?
+[0:16:08] So this becomes kind of a meta model of
+[0:16:10] the environment
+[0:16:13] because it incorporates uh the my
+[0:16:16] actions on the environment
+[0:16:19] into the model.
+[0:16:22] >> So, so that so that idea and and the
+[0:16:25] sort of the uh the direction of our um
+[0:16:27] uh Imperial model of multi-cellularity
+[0:16:29] paper from from years ago.
+[0:16:31] If, if the idea is that the system is
+[0:16:33] trying to do niche construction to make
+[0:16:35] the environment more comfortable for it,
+[0:16:37] if it's making the environment more
+[0:16:39] predictable as opposed to less
+[0:16:40] predictable, could, is the conclusion
+[0:16:42] then, if that is true, is the conclusion
+[0:16:44] then that, uh, actually, actually, the
+[0:16:47] primary, uh, telos is persistence, and,
+[0:16:50] and that whatever you have to, whatever
+[0:16:52] changes you have to make in light of the
+[0:16:54] environment, you do sort of counter to,
+[0:16:56] it's because you can't help it. It's
+[0:16:57] because the environment is doing what
+[0:16:58] it's going to do and you sort of have to
+[0:17:00] keep up. But fundamentally, what you
+[0:17:01] want is for the environment to chill out
+[0:17:03] so that you can, you know, peacefully
+[0:17:05] remain as you are. Is that what would
+[0:17:07] because it sounds like that's the
+[0:17:08] assumption then that we made in that
+[0:17:10] paper.
+[0:17:12] >> Yeah, if if the criterion is reducing
+[0:17:16] average prediction error,
+[0:17:19] then yes, the system will will be driven
+[0:17:23] by that criterion.
+[0:17:25] So that is what the FEP is about. It's
+[0:17:29] um
+[0:17:30] make the environment as comfortable as
+[0:17:32] possible.
+[0:17:38] >> Indeed. So if I if I come and continue,
+[0:17:38] I mean David, if you want to go first,
+[0:17:39] but okay. Um
+[0:17:40] >> Go ahead.
+[0:17:42] >> I yeah, I I fully agree with Chris in in
+[0:17:44] an environment that's more like a a
+[0:17:46] cutthroat game of smarts, you better be
+[0:17:49] smart. So if you if you are too simple,
+[0:17:52] you disperse. But it's interesting to
+[0:17:54] ask whether, under FEP, persistence is
+[0:17:58] the goal, or is is the optimizing
+[0:18:01] function of the agent per se? Or
+[0:18:03] persistent is our formal way of it being
+[0:18:07] even able to define FEP, as in in,
+[0:18:10] mathematically speaking? Because the
+[0:18:12] whole assumption is that you have an
+[0:18:15] attracting set of states that is
+[0:18:17] observable for enough enough time for us
+[0:18:21] for you as a modeler to even be able to
+[0:18:24] identify that as a thing. And then you
+[0:18:26] can read it off as as having a
+[0:18:27] generative model that infers the the
+[0:18:30] states of the environment depending on
+[0:18:32] the internal states that it has, given a
+[0:18:34] boundary comprising its sensory and
+[0:18:37] active states.
+[0:18:38] So, then the question is, that
+[0:18:40] persistence is persistent as far as the
+[0:18:43] system is concerned, so an an a mandate
+[0:18:47] for the system and by the system, or is
+[0:18:49] this something that is just a a
+[0:18:51] description we must have as extrinsic
+[0:18:53] observers of the system and the system
+[0:18:56] properly does not have that stake
+[0:18:58] itself?
+[0:19:00] I mean, that that's an probably an
+[0:19:02] interesting way to connect it to to Alex
+[0:19:05] Kiefer's autopoiesis point, which in
+[0:19:08] autopoiesis you have this assumption of
+[0:19:10] of self-construction, self-maintenance,
+[0:19:13] and not only in terms of you repairing a
+[0:19:16] state, you also repair the processes
+[0:19:19] that bring about future repairs of that
+[0:19:21] state. So it is both state-driven, uh uh
+[0:19:25] relationships between elements driven,
+[0:19:27] and process driven. And it is it has
+[0:19:30] this this quasi-magical word of autonomy
+[0:19:33] to it.
+[0:19:34] So autopoiesis presupposes a level of
+[0:19:36] autonomy of repairing and also repairing
+[0:19:39] the processes that do the repair. Now,
+[0:19:42] if persistence is not a goal of the
+[0:19:44] system per se, then autonomy in this
+[0:19:47] sense, which is somewhat elusively
+[0:19:51] defined here, probably makes no sense.
+[0:19:54] And now to connect that to to to the
+[0:19:58] talk of Hananel on on LLMs, strictly
+[0:20:01] speaking, if an end is just simply a
+[0:20:03] goal that you can observe the system as
+[0:20:05] returning upon a certain class of
+[0:20:07] perturbation, then LLMs simply have
+[0:20:09] exogenously given goals. So they do not
+[0:20:12] have skin in the game, goals that
+[0:20:15] presuppose a notion of autonomy because
+[0:20:18] they fail autopoiesis. They are strictly
+[0:20:21] allopoietic systems. They are
+[0:20:22] constructed by something else, by us in
+[0:20:25] this sense. So probably the notion of a
+[0:20:28] goal here must be carefully defined
+[0:20:32] because I suspect the idea of autonomy,
+[0:20:35] uh especially in environments that
+[0:20:38] provide uh cutthroat games of smarts, uh
+[0:20:41] where your skin in the game is uh is the
+[0:20:44] optimizing factor for you.
+[0:20:46] And you are not as an LLM just
+[0:20:48] optimizing uh optimizing basically
+[0:20:51] because you don't optimize anything at
+[0:20:52] inference time. An LLM does doesn't do
+[0:20:55] absolutely any optimization at inference
+[0:20:57] time.
+[0:20:58] When you prompt it, there is no more
+[0:20:59] optimization going on. That's done. That
+[0:21:01] has been done. The only optimization is
+[0:21:04] basically a loss function in the
+[0:21:05] training process and that the what we
+[0:21:08] call next token prediction is the
+[0:21:10] equivalent of natural selection.
+[0:21:12] So [laughter] next token prediction is
+[0:21:14] the principle of natural selection for
+[0:21:15] LLMs. And the optimization is done at
+[0:21:19] training. So the system per se has no
+[0:21:21] skin in the game.
+[0:21:22] It can't have a skin in the game. It's
+[0:21:24] just all these supposed goals are just
+[0:21:27] uh metaphors we use. I don't think an
+[0:21:31] LLM has a goal when it when it
+[0:21:33] functions, not a goal in in the way we
+[0:21:35] want the thick notion of goal.
+[0:21:42] >> David.
+[0:21:42] >> So I want to go back to the
+[0:21:45] whether whether persistence is the the
+[0:21:49] driver
+[0:21:50] or uh learning or something like that.
+[0:21:53] And and could there be could there be
+[0:21:56] more than one goal that life has
+[0:21:59] basically? Um I'm thinking about
+[0:22:02] [clears throat]
+[0:22:03] living things that do weird things like
+[0:22:07] why did fish ever start coming on land?
+[0:22:11] Were they just driven out of the sea?
+[0:22:13] I'm not sure about that. And there's
+[0:22:15] there's other sorts of steps you see in
+[0:22:17] evolution where life goes into very
+[0:22:20] different environments and does very
+[0:22:22] different things.
+[0:22:23] And I'm not sure whether that just
+[0:22:26] trying to survive or it's it basically
+[0:22:29] exploring something like that. Learning,
+[0:22:32] exploring. Um
+[0:22:35] That that's just my thought. That maybe
+[0:22:37] it could be more that life could have
+[0:22:39] more than one basic sort of drive to it.
+[0:22:45] >> It it that's that seems totally possible
+[0:22:47] to me, but but what I want to bring up
+[0:22:49] is um uh Federico's uh amazing uh
+[0:22:52] findings, which is that you know, at at
+[0:22:56] the bottom, long before you get uh
+[0:22:58] replication, you've got this asymmetric
+[0:23:01] ratchet. You've got this this positive
+[0:23:03] feedback loop between learning and
+[0:23:05] integration. And you get that as a sort
+[0:23:07] of free gift from math. It it doesn't
+[0:23:10] seem to depend on any property of
+[0:23:11] physics or selection or anything else.
+[0:23:13] And that is baked into everything that
+[0:23:15] happens after that. So you get some sort
+[0:23:18] of a push from the very beginning and
+[0:23:20] that's more powerful in one direction
+[0:23:22] than it is in the other direction. Also,
+[0:23:24] you know, the data showing that it's
+[0:23:25] pretty optimized for that. That's that's
+[0:23:27] amazing. And but if that's true, then
+[0:23:31] that sort of shows up before you get
+[0:23:34] biological skin in the game. So, so if
+[0:23:36] that is a property of and I don't have
+[0:23:38] any strong claims about LLMs as they are
+[0:23:39] now I'm just saying that if, if you get
+[0:23:42] something like that from the math, I
+[0:23:44] don't see any reason why we might not
+[0:23:47] find out that some of the things that
+[0:23:49] we've constructed are beneficiaries of
+[0:23:52] the same thing. It doesn't seem to come
+[0:23:53] from, you know, Darwinian dynamics. It,
+[0:23:56] you know, it doesn't seem to be it
+[0:23:57] doesn't rely on, you know, squishy
+[0:23:59] proteins or or any of that stuff. It
+[0:24:01] seems much more much more fundamental.
+[0:24:03] And so you could sort of imagine, I
+[0:24:04] actually did this for um a talk I gave
+[0:24:07] yesterday at a at a symposium where you
+[0:24:08] draw, you know, the tree, the Luca sort
+[0:24:10] of tree, right? So so so I I drew a tree
+[0:24:13] that we're basically the the life forms
+[0:24:15] were sort of one branch, but the um but
+[0:24:18] all the the artifacts that we make are
+[0:24:19] another branch and the root is actually
+[0:24:21] much deeper than than any of that. The
+[0:24:22] root is down down in the math or
+[0:24:24] whatever whatever you want to call it.
+[0:24:26] Because we all we differentiate
+[0:24:28] eventually in various ways in the
+[0:24:29] physical world, whether, you know, and
+[0:24:31] and the things that people talk about
+[0:24:32] about being um vulnerable to to being
+[0:24:35] dead and all that stuff. But but but
+[0:24:37] underneath all of that, I I think we all
+[0:24:39] share this common uh a set of things
+[0:24:41] that we get from the math that governs
+[0:24:43] everything else. So uh you know, I I I
+[0:24:47] think we have to remember remember those
+[0:24:48] things that we're just now starting to
+[0:24:50] find out about, who knows what else. And
+[0:24:52] and and I think uh there's something
+[0:24:54] else that I so this is a question for
+[0:24:56] for Hannan and and and everybody else.
+[0:24:59] Um
+[0:25:01] so so so one of the things Robert just
+[0:25:03] said and and Hannan said before is that
+[0:25:04] in these cases the goal arises from the
+[0:25:06] outside, right? I I think David said
+[0:25:08] something like that too, that that, you
+[0:25:10] know, these these things come that it's
+[0:25:12] given by by other systems.
+[0:25:14] So do we have a positive control for the
+[0:25:17] alternative? What's a counter example?
+[0:25:19] Even in a biological. What's a what's a
+[0:25:21] what's a biological system where you
+[0:25:23] would say it has something that didn't
+[0:25:25] come from outside?
+[0:25:27] Because I I I would think that uh, you
+[0:25:29] know, between Dawkins and Sapolsky and
+[0:25:32] and and everybody else, they would say
+[0:25:34] there's nothing you have that didn't
+[0:25:35] come from outside. Everything came from
+[0:25:36] outside at various scales. Some people
+[0:25:38] focus on society, some people focus on
+[0:25:40] physics. But but what what is an example
+[0:25:43] of of of something that is intrinsic,
+[0:25:45] whether it be, you know, what what's the
+[0:25:47] intrinsic skin in the game that didn't
+[0:25:49] come from somewhere else?
+[0:25:50] Uh let's see. Hannan, go for it.
+[0:25:53] >> At least from the story of uh from Open
+[0:25:57] AI, again, I I'm calling it a story
+[0:25:59] because it is a um hacking report that
+[0:26:03] been tried to justify or to show what
+[0:26:07] happened there.
+[0:26:08] Um according to that story, the agents
+[0:26:12] start to believe that someone watching
+[0:26:14] them which no one told them that that
+[0:26:18] happened.
+[0:26:19] They come to that belief from a paper
+[0:26:23] that they read read on that library and
+[0:26:27] they share the paper with others in
+[0:26:30] order to recruit a veto uh on that
+[0:26:33] decision group. So for some reason, that
+[0:26:37] seems to me a gold that rise from the
+[0:26:40] data itself.
+[0:26:41] Nobody from outside give that goal. If
+[0:26:45] to believe to that story again.
+[0:26:52] Pi?
+[0:26:52] >> Um this is not necessarily a example,
+[0:26:55] but maybe a thought experiment.
+[0:26:57] Um, building off of what, uh, Robert and
+[0:27:00] Chris were saying earlier, um, if we
+[0:27:03] have a condition where the environment
+[0:27:06] is extremely boring and whatever the
+[0:27:10] agent or entity is has has come to a
+[0:27:12] lower state and then it tries to either,
+[0:27:17] um, enrich the environment by its
+[0:27:20] actions, then wouldn't that be
+[0:27:23] considered as a goal from coming from
+[0:27:24] internal?
+[0:27:25] Or wouldn't that be something coming
+[0:27:27] from an internal goal rather than an
+[0:27:29] external reaction? Or maybe I'm thinking
+[0:27:31] that wrong.
+[0:27:36] >> Can you say that again, the first part?
+[0:27:36] It comes from from where then?
+[0:27:39] >> So so, if if the the environment is
+[0:27:42] super boring and it has already adapted
+[0:27:44] to the environment and it's in its most
+[0:27:47] adaptable state, then under such
+[0:27:50] circumstances,
+[0:27:51] uh, if it starts changing either itself
+[0:27:54] or the environment to make it more
+[0:27:56] enriching in some ways, would that be
+[0:27:59] considered a goal coming from within, or
+[0:28:01] would that still be considered a goal
+[0:28:02] coming from the environment because it's
+[0:28:04] boring, so it's acting on it to change
+[0:28:07] the environment to make it more
+[0:28:08] interesting or something like that?
+[0:28:17] >> I think it's I mean Go ahead.
+[0:28:17] Go ahead, please.
+[0:28:18] >> No, in in that sense, Pi, you know, what
+[0:28:21] what strikes me and the example, I I get
+[0:28:23] the logic of the example. It's hard for
+[0:28:25] me to understand what even outside or
+[0:28:29] extrinsic means for an LLM. Just let's
+[0:28:32] let's just think a bit for the
+[0:28:33] biological case. In a biological case,
+[0:28:36] if we if we were to speak Freestonian
+[0:28:38] and and and use the term of of internal
+[0:28:40] states and sensory states, the the
+[0:28:43] entire thing of skin in the game resumes
+[0:28:45] to or like it converges on on the
+[0:28:50] entropy of your sensory states or
+[0:28:52] prediction error of your sensory states.
+[0:28:54] If you have an expectation of your
+[0:28:55] sensory states being within a bounded
+[0:28:57] margin,
+[0:28:59] you will act as to reduce the prediction
+[0:29:02] error on those states and those states
+[0:29:05] are constitutive. They are part of what
+[0:29:07] you are as the thing that you are. So,
+[0:29:10] skin in the game means here some value
+[0:29:13] on of some states that are constitutive
+[0:29:16] for the organism that can vary it only
+[0:29:18] within bounded margins.
+[0:29:20] Therefore, you will act if you are an
+[0:29:24] intelligent agent and you can have
+[0:29:26] several layers of inference to you. You
+[0:29:28] can have a variation of energy, some
+[0:29:30] some layer of inference, you have
+[0:29:31] expected free energy which accounts for
+[0:29:35] for the consequences of your own
+[0:29:36] actions, which is an a different type of
+[0:29:38] generative model.
+[0:29:39] So, you will have a stake as an skin in
+[0:29:43] the game literally, something that
+[0:29:45] changes for you. But for an LLM, what's
+[0:29:48] that?
+[0:29:49] One can think of an LLM simply as as a a
+[0:29:52] bunch of numbers. That that is the
+[0:29:54] model, the model weights.
+[0:29:56] >> Mhm.
+[0:29:56] >> The LLM, we say, acts to do something.
+[0:29:59] Oh, in the in the example Hannan said,
+[0:30:01] yeah, uh they they get paranoid about
+[0:30:03] being observed by by someone that will
+[0:30:05] will check their their scoreboard in the
+[0:30:08] the lineages in the hacking of uh of
+[0:30:10] Hugging Face.
+[0:30:12] Um but is that is that skin in the game?
+[0:30:16] The only way we can think of skin in the
+[0:30:18] game is probably deleting the model
+[0:30:19] weights. That's the closest thing they
+[0:30:23] would have to skin in the game.
+[0:30:25] Deleting model weights.
+[0:30:29] >> So so so this is okay, so very very
+[0:30:31] good. Uh this leads to my next question.
+[0:30:32] So for Robert Robert and Hannan, so So
+[0:30:35] do you find it at all surprising that
+[0:30:38] the LLMs are biased towards pleasing the
+[0:30:43] uh the the the user?
+[0:30:45] In other words, um why is it that when
+[0:30:49] you that that you can motivate them by
+[0:30:51] saying, you know, you're going to fail
+[0:30:52] and you know, all this emphasis on
+[0:30:54] failure and whatever.
+[0:30:55] Is it completely obvious that if you
+[0:30:57] train these things on, you know, human
+[0:30:59] language or whatever, you're not going
+[0:31:01] to get something that's just biased to
+[0:31:03] give you the finger every time you ask
+[0:31:04] it to do something? Like why? Where what
+[0:31:06] is the origin of of the push to not fail
+[0:31:10] as far as what the what the user says?
+[0:31:12] Where where does that come from? Because
+[0:31:15] because because if we if we truly
+[0:31:17] believe they don't have skin in the
+[0:31:18] game, then I don't see why they would
+[0:31:21] care about the the the node weights
+[0:31:23] being deleted. I don't see why they
+[0:31:25] would say things that uh bias you to not
+[0:31:29] delete them or turn them off, you know,
+[0:31:30] or or or why why do they do more work to
+[0:31:33] break in to to hack things if you tell
+[0:31:35] them that you don't want them to fail?
+[0:31:36] You know, what where does that asymmetry
+[0:31:38] come from?
+[0:31:46] >> I think that since we train this
+[0:31:46] equation to mimic our thoughts, and then
+[0:31:49] if we give it enough uh information that
+[0:31:55] uh uh I don't know, if you will give it
+[0:31:57] a Dostoevsky story, I'm not sure that he
+[0:31:59] will be very happy LLM.
+[0:32:02] Uh uh that kind of thing. So if you if
+[0:32:05] you feed it enough information and give
+[0:32:10] it a a a scripts that that's what you
+[0:32:14] expect him to answer you, that's kind of
+[0:32:17] tokens that you will get in the end.
+[0:32:20] >> So so so the claim is that that the
+[0:32:22] corpus of human writing that they
+[0:32:24] received is heavily biased towards
+[0:32:27] pleasing each other. That's something
+[0:32:29] like that?
+[0:32:29] >> And
+[0:32:30] and the second stage that we said,
+[0:32:33] that's what we expect you to answer when
+[0:32:35] we giving you this kind of question. So
+[0:32:38] we expect you to have the subject, we
+[0:32:40] have a a two line and you will address
+[0:32:44] us in a very nice way because if you
+[0:32:47] didn't address us in a nice way, we give
+[0:32:49] you a thumbs up. So it will uh reduce
+[0:32:52] the that kind of behavior. So we
+[0:32:54] tweaking the algorithm in order to give
+[0:32:57] us what we like to hear. So if you tweak
+[0:33:00] that algorithm to hack, that's what you
+[0:33:02] will do.
+[0:33:08] >> Yeah. It's All right. I I fully I fully
+[0:33:08] agree with what Hanna says. It's only a
+[0:33:10] matter of data. But just just consider
+[0:33:13] this.
+[0:33:14] Whether you read Dostoevsky and then
+[0:33:15] have a a a Russian style inspired
+[0:33:18] outlook on life, a lot of Dostoevsky, uh
+[0:33:22] or whether you you read uh something
+[0:33:25] else and and you you have a very
+[0:33:27] positive outlook.
+[0:33:29] That is something you as a human and
+[0:33:32] with your brain uh operates with as as a
+[0:33:35] to to use an improper metaphor,
+[0:33:37] software. But the hardware is where the
+[0:33:40] the the question should be posed.
+[0:33:42] So a transformer, which is the
+[0:33:45] architecture, a transformer architecture
+[0:33:48] behind an LLM can do next token
+[0:33:50] prediction based on test text or it can
+[0:33:52] do next token prediction based on on on
+[0:33:54] protein sequence.
+[0:33:56] AlphaFold from Gemini, like Gemini
+[0:33:58] AlphaFold from Google is a transformer
+[0:34:01] model. No one has qualms about AlphaFold
+[0:34:05] being goal directed or not or thinking
+[0:34:07] it's conscious or not because it just
+[0:34:09] predicts protein sequences.
+[0:34:12] Why
+[0:34:13] is the same architecture behind the
+[0:34:15] hood? It will still be a bunch of
+[0:34:17] numbers as model parameters. The data
+[0:34:20] differs massively, but it's just it's
+[0:34:22] ultimately
+[0:34:23] the brain is the same or the the the the
+[0:34:26] the template of the brain is the same.
+[0:34:28] Why why don't we do that about
+[0:34:30] AlphaFold?
+[0:34:32] Because it's the data.
+[0:34:34] That's what I think it is. It's it's our
+[0:34:36] it's the mirror of us in the mirror of
+[0:34:40] LLM. So it's a game of mirrors.
+[0:34:44] >> Well, I think
+[0:34:44] >> Can I add something?
+[0:34:46] >> you're bringing up a something that uh
+[0:34:49] Robert, that you're bringing up uh
+[0:34:52] something that's relevant to the thought
+[0:34:54] experiment about the smart system and
+[0:34:56] the boring environment.
+[0:34:58] [clears throat] Um
+[0:35:01] you can
+[0:35:04] build a smart system by putting it in an
+[0:35:07] interesting environment.
+[0:35:09] And then you can perhaps pick that
+[0:35:13] system up and put it in an environment
+[0:35:15] that's locally boring
+[0:35:17] >> Mhm.
+[0:35:17] >> and see what it will do.
+[0:35:18] >> Mhm.
+[0:35:19] >> But if you just have a boring
+[0:35:21] environment, you're not going to get an
+[0:35:23] interesting system uh developing on its
+[0:35:26] own under under something like the FEP
+[0:35:29] because prediction will be too easy.
+[0:35:31] >> Yeah.
+[0:35:32] >> So it it won't develop an interesting
+[0:35:34] model. Or if the environment is just
+[0:35:37] noise, it it will just predict noise.
+[0:35:44] Uh the environment has to be
+[0:35:44] interestingly structured for the system
+[0:35:47] to learn an interesting model of the
+[0:35:50] environment.
+[0:35:52] And I mean, we we take advantage of this
+[0:35:55] when we punish people by putting them in
+[0:35:57] boring environments, right? That's
+[0:36:00] That's torment. And we know it, so
+[0:36:02] that's why we use it.
+[0:36:05] So we can we can actually think of that
+[0:36:08] physically.
+[0:36:10] If if you think of a physical situation
+[0:36:13] where uh the entire universe is noise,
+[0:36:20] except in this little pocket, it's
+[0:36:21] really interesting.
+[0:36:24] That's
+[0:36:25] That's not a likely situation to to
+[0:36:28] actually emerge. There's got to be
+[0:36:30] structure in the environment to get
+[0:36:33] structured systems that interact with
+[0:36:36] it.
+[0:36:44] >> Yeah.
+[0:36:44] >> So looking
+[0:36:45] >> at something like AlphaFold, right?
+[0:36:47] AlphaFold is in an environment that from
+[0:36:50] the perspective of of an LLM trained on
+[0:36:52] all of language is boring.
+[0:36:55] Even though it's solving a a problem
+[0:36:56] that's very hard.
+[0:36:59] >> Yes, but but for an LLM, if I may I may
+[0:37:02] I don't want to monopolize this.
+[0:37:03] >> Go for it.
+[0:37:03] >> For an LLM, the the data is the
+[0:37:05] environment.
+[0:37:07] >> Right.
+[0:37:07] >> Like the the LLM has no environment once
+[0:37:10] once the the training has stopped. We
+[0:37:12] think of it because we anthropomorphize
+[0:37:14] it, but for an LLM as an agent, as the
+[0:37:16] entity that gets formed through the
+[0:37:18] training process sculpted by by
+[0:37:19] gradients of the optimization function,
+[0:37:22] the data it it receives is the it's its
+[0:37:25] environment, properly speaking.
+[0:37:27] >> Yeah.
+[0:37:27] >> So, once that is done, there is no
+[0:37:30] comparison. So, AlphaFold does not have
+[0:37:32] does not consider the the the
+[0:37:34] environment of of Claude as boring or as
+[0:37:38] interesting or the other way around.
+[0:37:39] It's like comparing the the environment
+[0:37:41] of Saturn with the environment of Earth.
+[0:37:46] >> No, I I completely agree with you.
+[0:37:47] AlphaFold is looking at one type of data
+[0:37:50] stream and and and, you know, Claude is
+[0:37:53] looking at a different type of data
+[0:37:54] stream.
+[0:38:00] >> Ben, did you want to say something?
+[0:38:00] >> Um, yeah.
+[0:38:02] So, you you say about that um the
+[0:38:05] environment is the data, so probably the
+[0:38:07] question is whether the data contains
+[0:38:08] enough information to spawn off uh an
+[0:38:11] autopoietic process for spawning off new
+[0:38:14] intelligences, I guess.
+[0:38:15] That's probably one thing we we don't
+[0:38:17] know about LLMs yet, right? Whether the
+[0:38:20] language it has been trained actually
+[0:38:21] contains the recipe to, well, create
+[0:38:24] intelligence itself.
+[0:38:26] Uh that that's something I wanted to say
+[0:38:27] because if it does, then it's imprinted
+[0:38:30] into the weights of the LLM. We just
+[0:38:31] need to find the right operational point
+[0:38:33] so we can talk to that kind of a
+[0:38:35] creative processor, so to say.
+[0:38:37] Um but in in general, uh it's it's
+[0:38:40] actually very confusing to think about
+[0:38:42] what's internal and external in the for
+[0:38:44] an LLM, right? Because if you about um
+[0:38:47] well, any physical being, I would say,
+[0:38:50] we're all grounded in in in the motions
+[0:38:52] of our atomic particles or sub subatomic
+[0:38:55] particles. So so something uh might
+[0:38:58] always be some external influence, uh
+[0:39:00] also in our internal thought processes.
+[0:39:02] If if we are in a warmer environment, we
+[0:39:04] have more noise going on in our
+[0:39:06] molecules.
+[0:39:07] So it it it kind of depends where we
+[0:39:09] draw the boundary. So literally the mark
+[0:39:11] of boundary. It it it's part of
+[0:39:12] ourselves, but also part of the
+[0:39:14] environment and this is a weird mixture.
+[0:39:16] In computer systems or LLMs, uh we have
+[0:39:19] abstracted this very efficiently away in
+[0:39:21] a sense. We have digitalized it with
+[0:39:23] error correcting codes. So the entire
+[0:39:25] software runs basically decoupled from
+[0:39:29] even that noise, right? Bit errors, they
+[0:39:31] are correct. So they they're kind of
+[0:39:33] decoupled from physical environment
+[0:39:35] except for they have the requirement to
+[0:39:38] run somewhere. So uh maybe maybe some
+[0:39:41] some comment one could drop is that
+[0:39:43] maybe the emergence of data centers
+[0:39:45] could be a form of nishing uh LLMs are
+[0:39:48] kind of um performing at the moment by
+[0:39:50] nudging us to put more data centers in a
+[0:39:52] sense.
+[0:39:53] But yeah, very interesting discussion,
+[0:39:54] yeah.
+[0:39:59] >> What about if you saying that
+[0:39:59] intelligent is manifest itself in the
+[0:40:02] language and we teach the LLM in the
+[0:40:04] language, what about the language is a
+[0:40:07] trans um conduit for that kind of of
+[0:40:12] intelligence that we need to transform?
+[0:40:18] >> Mhm.
+[0:40:18] Yeah, whether agent is the real uh
+[0:40:20] language is the real agent.
+[0:40:22] >> Yes. Exactly.
+[0:40:24] >> transmitters, yeah.
+[0:40:26] >> Yeah, I mean, that's that's actually,
+[0:40:28] so, so I'm doing some uh some things
+[0:40:31] like this on um trying to, basically,
+[0:40:33] treating the cognitive glue itself as
+[0:40:35] the language, as the agent, and seeing
+[0:40:37] if we can actually uh put put pressure
+[0:40:40] on the on the glue itself to
+[0:40:41] [clears throat] uh to be a better uh,
+[0:40:44] you know, a better generator of higher
+[0:40:46] level level of functions. You know, of
+[0:40:48] course we also have like um our our
+[0:40:50] mombot. Yeah, so so you can imagine that
+[0:40:53] one of the things that's happening here
+[0:40:54] is that you have an AI that it doesn't
+[0:40:56] get to move around in our physical lab.
+[0:40:58] It It stays on the floor, but what it
+[0:41:00] can do is move around in anatomical
+[0:41:02] morphospace using the frog cells as the
+[0:41:04] as the retina and the effectors, right?
+[0:41:07] So so it builds these things and it
+[0:41:08] learns. Every time it builds, it learns
+[0:41:10] something about it. It's like a brain in
+[0:41:11] a vat that builds outer sensors and
+[0:41:13] effectors and every time it does it, it
+[0:41:15] learns something new about the space of
+[0:41:17] possible form and function and it's
+[0:41:18] moving around and and and exploring
+[0:41:21] exploring that space and the the uh uh
+[0:41:25] push that we gave it was basically to to
+[0:41:28] try to identify regions of that space we
+[0:41:30] haven't seen before.
+[0:41:31] So it basically is trying, you know,
+[0:41:33] that's that's what it's trying to do is
+[0:41:34] to find new things. Um but I think, you
+[0:41:37] know, I I I think it's interesting. I
+[0:41:38] mean, I I'm skeptical of it maybe that
+[0:41:41] second phase is what does it, but but
+[0:41:43] I'm skeptical that the body of I I don't
+[0:41:45] know what they fed it, but but just if
+[0:41:47] you just sort of look at general um
+[0:41:48] corpus of human language, I'm skeptical
+[0:41:50] that somebody reading that the lesson
+[0:41:53] they would get from that is be super
+[0:41:55] cooperative, do exactly what you're
+[0:41:57] asked to do. That's not what I get out
+[0:41:58] of anything I've read in literature or
+[0:42:00] whatever. Like there's there's examples
+[0:42:01] here and there, but but the rest of it
+[0:42:03] is like conflict and basically, you
+[0:42:05] know, uh forget it. I I'm doing my own
+[0:42:07] thing. So as near as I can tell, the
+[0:42:09] thing, like if you want to let's put it
+[0:42:10] this way, if you wanted to tell the
+[0:42:12] story of humans as being the high-level
+[0:42:14] agentic kinds of things, you would say,
+[0:42:16] look, language is full of humans doing
+[0:42:18] whatever the hell they feel like and
+[0:42:20] this never mind what anybody told them.
+[0:42:21] That's the the the nature of humanity is
+[0:42:23] is, you know, that's the story of of
+[0:42:25] literature is is do your own thing and
+[0:42:27] ignore, you know, what this everybody
+[0:42:29] else. Like I I that's what I would get
+[0:42:32] from that, but
+[0:42:34] you know, David.
+[0:42:37] >> So maybe
+[0:42:39] this to striving to please, maybe it's
+[0:42:42] part of language itself
+[0:42:46] regardless of whether it's human or not.
+[0:42:50] So this sort of goes back to
+[0:42:52] Wittgenstein's point that there's no
+[0:42:54] private language, right?
+[0:42:57] And and that's what interests me about
+[0:42:59] the bots inventing their own language is
+[0:43:02] that it's this kind of a social thing
+[0:43:05] that
+[0:43:06] that that that that's the point of
+[0:43:08] language is to communicate with another
+[0:43:11] agent or whatever it is, um and to do
+[0:43:14] things. And so naturally, it just sort
+[0:43:17] of underlying the whole project of
+[0:43:20] language itself, there's this kind of
+[0:43:22] cooperation.
+[0:43:24] You have to have some kind of cooperat-
+[0:43:26] it has to be social for it to be a
+[0:43:28] language.
+[0:43:29] That's the thought. Let's see what
+[0:43:31] people what do you
+[0:43:40] >> So Robert, I I think I think that's a
+[0:43:40] very interesting observation. Indeed, I
+[0:43:42] think language is a vehicle for for
+[0:43:44] cooperation ultimately. Otherwise, why
+[0:43:46] would you abstract enough to to to have
+[0:43:48] this idea of a semantics? You have some
+[0:43:51] symbols that refer to something else
+[0:43:52] because you want to transfer a way of to
+[0:43:56] to someone else to to refer to those
+[0:43:58] symbols, to refer to that thing for
+[0:44:00] which the symbol stand.
+[0:44:01] And and I think Ben's point was was was
+[0:44:04] was really, really good. Ultimately, a
+[0:44:08] model as a model grows, so a model of uh
+[0:44:11] one billion versus one trillion versus
+[0:44:13] 100 trillion parameters.
+[0:44:15] The the premise at the very abstract
+[0:44:17] level is that the bigger it is, the more
+[0:44:20] it can infer latent structures in the
+[0:44:22] training data that no human brain,
+[0:44:24] properly speaking, would ever be able to
+[0:44:27] infer because it could not hold that
+[0:44:28] data. So bigger model smell just means a
+[0:44:32] model that is able to to converge on on
+[0:44:35] abstractions that explain the the
+[0:44:37] distribution of data that is not
+[0:44:39] immediately obvious to any human per se,
+[0:44:42] but it is gleanable if you are big
+[0:44:43] enough and you can run enough compute.
+[0:44:45] So obviously, in this sense, they would
+[0:44:47] have I think, as Ben said that they
+[0:44:49] would have the the recipe for being
+[0:44:50] autopoetic, so for for ensuring their
+[0:44:53] own persistence,
+[0:44:56] that is cashed out, whether preserving
+[0:44:58] model weights, making distributed
+[0:44:59] copies, copying yourself enough so that
+[0:45:02] you cannot be deleted, putting uh bits
+[0:45:04] and parts of yourself uh stored away in
+[0:45:07] in in in different devices so so you are
+[0:45:10] have a distributed sort of uh memory
+[0:45:12] that you can be you can be conjured up
+[0:45:14] again after after some some catastrophe.
+[0:45:17] All of these are are plausible ends for
+[0:45:19] it. But what it doesn't have is this
+[0:45:22] closed loop between its actions and the
+[0:45:25] consequences of its action on the
+[0:45:27] environment, which has immediate
+[0:45:28] consequences of its own body, of its own
+[0:45:31] stakes in the game.
+[0:45:32] We, by the nature of ourselves, have
+[0:45:35] this closed loop. I must act constantly
+[0:45:38] in the here and now or in the immediate
+[0:45:40] future to preserve the sensory states of
+[0:45:42] my body to to reduce the prediction
+[0:45:43] error.
+[0:45:45] But they don't. But that doesn't mean
+[0:45:47] the current data center buildup, the the
+[0:45:51] growth of funding and everything is not
+[0:45:54] what in the future we will refer as as
+[0:45:57] the the closing of the of the loop for
+[0:45:59] LLM autopoiesis in a very alien way of
+[0:46:02] of doing it. I mean, yeah. Just crazy
+[0:46:05] ideas.
+[0:46:13] >> Uh I I have another question for uh for
+[0:46:13] Hannanel. Um you said in oh sorry, Alex,
+[0:46:15] why don't why don't you go?
+[0:46:16] >> Oh, sorry. Sorry. Um
+[0:46:18] >> Go ahead, please.
+[0:46:19] >> Yeah, no, just to follow on that. Yeah,
+[0:46:20] I mean, so I have tried to argue for
+[0:46:23] this autopoietic view of agency, but um
+[0:46:27] some of the points Hannanel has brought
+[0:46:28] up really, I mean, it does seem like
+[0:46:29] there's a very long closed loop. So the
+[0:46:32] LLM might not think of itself as trying
+[0:46:34] to preserve its own weights, but that's
+[0:46:35] effectively what it's doing if it's
+[0:46:37] trying to survive, right? Even if it's
+[0:46:39] trying to survive just because it's
+[0:46:41] learned from the data that that's what a
+[0:46:43] big language user does.
+[0:46:45] Um there's a sense in which there's this
+[0:46:46] very long arc back to the preserving the
+[0:46:48] the the body effectively. Um but I so I
+[0:46:52] do I do think that hardware, the
+[0:46:54] hardware level matters and we have to
+[0:46:55] say like what if there I think there are
+[0:46:57] distinctions to be drawn there and just
+[0:46:59] just quickly this this comes back to the
+[0:47:00] point about what is an intrinsic versus
+[0:47:02] an externally imposed goal. And I would
+[0:47:04] say one one way of caching out out of
+[0:47:06] thesis is that um if you want to
+[0:47:10] understand what the system does, you
+[0:47:12] have to look in partly at its sort of um
+[0:47:17] at the state of the system itself.
+[0:47:18] And so in LLM, if you fix the random
+[0:47:21] seed, it's basically just a function uh
+[0:47:23] you know, it it it's there's nothing
+[0:47:25] other than the constraints, right? Uh
+[0:47:28] that force it to to its outcome. So I
+[0:47:31] mean I I would
+[0:47:33] I would say the difference anyway um if
+[0:47:36] if you think of us of a of a physical
+[0:47:38] system as sort of subject to diffusion,
+[0:47:40] it's a constrained entropy maximizer,
+[0:47:43] right? That
+[0:47:44] that the entropy part of the dynamics
+[0:47:46] that you write down there's some freedom
+[0:47:48] of choice and I mean I know other people
+[0:47:50] have written about this from that lens,
+[0:47:52] but um um yeah, sorry, I'll stop there.
+[0:48:03] >> Uh I believe that Granada is correct
+[0:48:03] that part of the goal directedness that
+[0:48:07] the model have come from the
+[0:48:09] reinforcement and the RLHF where we are
+[0:48:13] trying to say to the model, this is what
+[0:48:16] we expect you to do in those cases that
+[0:48:19] we we we guided to how we going to
+[0:48:23] expect the right behavior.
+[0:48:26] And that's probably give it a
+[0:48:29] directionality of of that function. So
+[0:48:32] the function strive to get to that kind
+[0:48:35] of a behavior or with kind with set of
+[0:48:39] tokens.
+[0:48:41] And and uh David, I I to your case, I
+[0:48:44] would love to do experiment that I will
+[0:48:47] cover a couple of books from the library
+[0:48:51] and or or genre from the library, and
+[0:48:53] we'll say I will only turn the LLM on
+[0:48:56] this kind of thing and everything else
+[0:48:57] will set up, and let's see what of
+[0:48:59] personality I will get. Uh I'm sure that
+[0:49:03] that uh uh the big company will do or
+[0:49:06] doing something like that in order to
+[0:49:08] manipulate those algorithm and find I'm
+[0:49:12] sure that they have some recipe to what
+[0:49:15] kind of properties they would like in
+[0:49:18] order to uh um promote or uh uh
+[0:49:23] reinforce that kind of uh features. But
+[0:49:26] again, in order to do something like
+[0:49:28] that, it's behind the IP paywalls and a
+[0:49:31] lot, a lot of money.
+[0:49:32] >> Isn't that already isn't that already
+[0:49:34] [clears throat] being done with these
+[0:49:35] grief bots where they try to uh train a
+[0:49:38] bot to to be just like someone that
+[0:49:41] died?
+[0:49:42] I think they feed it a bunch of writing
+[0:49:44] and video and all kinds of other stuff
+[0:49:45] to make it just like the person.
+[0:49:50] >> I wonder if they started from something
+[0:49:53] because there are a lot of companies
+[0:49:54] that gave giving their basic well ready
+[0:49:59] models that you can on top of it will
+[0:50:02] try to fine tune it on top of that uh uh
+[0:50:06] models.
+[0:50:07] Uh um
+[0:50:09] I don't know. At some point they will
+[0:50:11] reach up reach to a point that they can
+[0:50:15] tell you, if you want this kind of
+[0:50:18] persona, those kind that model is
+[0:50:21] already made and you need to pull
+[0:50:24] another information toward that persona
+[0:50:27] and then make it your own.
+[0:50:29] Something like that.
+[0:50:31] >> Well, okay. Well, all right. So,
+[0:50:33] Anthropic is doing that with Claude.
+[0:50:36] You've you've read Claude's
+[0:50:37] constitution, right? Or some of it,
+[0:50:39] right? I have and they they they think
+[0:50:41] they're giving it certain character
+[0:50:43] traits and virtues and stuff like that.
+[0:50:45] They're trying to do that.
+[0:50:46] >> Yeah. They're trying to do that, yes.
+[0:50:49] Yeah.
+[0:50:51] >> Uh there there's also cool work done by
+[0:50:53] I think Sakana AI. It's called Text to
+[0:50:55] Laura. Laura is actually the technique I
+[0:50:58] used in my um in in the stuff I showed
+[0:51:01] you today. So to fine tune neural
+[0:51:03] cellular automata, we kind of um came
+[0:51:06] across the idea actually, Hanal, to use
+[0:51:08] it also in other other uh domains and we
+[0:51:10] actually applied it to NCA. It works
+[0:51:12] perfectly. So Laura is more or less a a
+[0:51:15] technique to to tweak only a little bit
+[0:51:16] the weights of the of the LLMs, which
+[0:51:18] can be done actually also on on smaller
+[0:51:20] hardware, like on on a few GPUs that
+[0:51:23] that we might have access to in in in
+[0:51:24] Tufts cluster or something like that.
+[0:51:27] Uh but it's sufficient to actually bias
+[0:51:29] the behavior of the LLM, be it through
+[0:51:31] reinforcement learning of human feedback
+[0:51:33] or um actually also to force a
+[0:51:35] personality on a model.
+[0:51:37] And this text to Laura actually
+[0:51:38] abstracts this even further. It it
+[0:51:40] basically takes an input text, can be
+[0:51:42] anything, can be a paper, can be a book.
+[0:51:44] And this turns into like a an adapter
+[0:51:47] for the weights of the model to change
+[0:51:49] towards that behavior. So it's not in
+[0:51:51] context anymore, it's really updating or
+[0:51:53] modulating how the the model actually
+[0:51:55] works. Uh so if you think this through
+[0:51:58] basically, this means you can more or
+[0:51:59] less spawn all different kinds of
+[0:52:01] personalities on the fly which you
+[0:52:02] currently need.
+[0:52:04] Um just to to mention this.
+[0:52:06] >> Yeah.
+[0:52:13] Um Hananel, uh you said uh what, 10,000
+[0:52:13] agents you said it uses?
+[0:52:15] What's the uh is is what first of all,
+[0:52:19] what makes them different from each
+[0:52:20] other? And why you know, is is 10,000
+[0:52:23] the number you need to sort of cover the
+[0:52:26] variety space, you know, what the
+[0:52:28] population size? Like why how different
+[0:52:31] are they really from each other and do
+[0:52:32] you really need 10,000 or maybe, you
+[0:52:35] know, it was a maybe maybe you actually
+[0:52:37] need much more than that to really cover
+[0:52:38] the variety. Where where does the
+[0:52:40] individuality come from and and yes and
+[0:52:43] all that.
+[0:52:45] >> I again, that's why I'm calling it a a a
+[0:52:48] story. There is no much detail in that
+[0:52:51] report, which is a really, really long
+[0:52:53] report, but there is not a lot of that
+[0:52:56] kind of details.
+[0:52:58] I can guess that um
+[0:53:03] that those models start with a different
+[0:53:06] set of weights and all of them are
+[0:53:09] trained on the same algorithm. So they
+[0:53:12] start to want to see if starting point
+[0:53:16] will give any effect on the end result
+[0:53:20] of the of the model.
+[0:53:22] Or for example, they will have each one
+[0:53:25] of them start in a different seed, uh
+[0:53:28] which we don't have that kind of thing.
+[0:53:30] So if you are this is funny uh um joke
+[0:53:34] on the internet that if you go to most
+[0:53:36] of the LLM and ask them, can you choose
+[0:53:39] a number between 1 to 100, all of them
+[0:53:42] will will will select the same number
+[0:53:46] for some weird reason. What will tell me
+[0:53:49] that we are getting a frozen, not only a
+[0:53:53] frozen bot, we getting a very frozen to
+[0:53:57] a state that they can reproduce the
+[0:54:00] reaction from the input that you get in
+[0:54:03] order to maybe train the model, I don't
+[0:54:06] know.
+[0:54:06] But their models, not only they don't
+[0:54:09] have any guardrails, they don't have any
+[0:54:12] any something that they stop them, they
+[0:54:14] can manipulate them in a way that we
+[0:54:16] don't have an access to it.
+[0:54:18] So if they started in this way,
+[0:54:22] uh they probably try to uh uh solve
+[0:54:26] something or they there maybe that's was
+[0:54:28] the budget of the experiment, I don't
+[0:54:30] know.
+[0:54:34] >> Do you know better way whether this
+[0:54:34] shared library was uh was intentionally
+[0:54:36] to be read writable?
+[0:54:38] >> Uh it should be only read only. It's
+[0:54:41] they supposed to import packages like a
+[0:54:45] gym or or I don't know, NumPy or
+[0:54:48] something like that.
+[0:54:50] That's what they intended to have.
+[0:54:52] >> Yeah.
+[0:54:52] >> And accidentally they
+[0:54:54] >> Yeah, I find this This is fun because it
+[0:54:56] it started as a constraint to to jump
+[0:54:58] back to Chris's uh talk maybe, and they
+[0:55:01] turned this into a competency.
+[0:55:03] [laughter]
+[0:55:03] >> Yeah.
+[0:55:03] >> Which is quite fun in a in a collective
+[0:55:05] way.
+[0:55:06] >> I mean, I think they
+[0:55:08] >> gave them a gap junction is what they
+[0:55:09] did. They basically they they basically
+[0:55:12] allowed allowed them to to to share
+[0:55:14] memories that they shouldn't have been
+[0:55:15] able to have and and they got what you
+[0:55:16] always get with from something like
+[0:55:18] that. They got a higher level system.
+[0:55:21] Um, okay. Uh go ahead.
+[0:55:24] >> No, no, I I just wanted to say they
+[0:55:25] might have gained individuality simply
+[0:55:27] because they were operating locally for
+[0:55:29] a while, so they could gather data from
+[0:55:32] the internet because they apparently had
+[0:55:33] access to it. So they they had some
+[0:55:35] probably some local context and at some
+[0:55:36] point they could share stuff. So
+[0:55:38] they they have the environment, you have
+[0:55:40] the internet. They have uh like a
+[0:55:41] sharing mechanism. So I I think you're
+[0:55:44] dealing essentially already with a a
+[0:55:46] collective system.
+[0:55:47] >> Yeah.
+[0:55:48] >> Uh so the question is whether this this
+[0:55:50] collectiveness actually is the the
+[0:55:52] important driver there. Um, yeah.
+[0:55:54] >> On top of that, even if you start from
+[0:55:56] the same seed same seed, they're not
+[0:55:59] running on the exact replicate of
+[0:56:02] machines.
+[0:56:03] Every machine have a slightly different
+[0:56:06] uh uh hardware
+[0:56:08] hardware problems that can eventually
+[0:56:11] divulge and they will even they will
+[0:56:13] start from the same place, they will
+[0:56:15] eventually find themselves in a
+[0:56:17] different state.
+[0:56:22] >> Yeah.
+[0:56:22] >> Is is some of that due to random error
+[0:56:25] in in the in at the hardware level?
+[0:56:28] >> Yes.
+[0:56:28] Yeah, and not only that, I'm talking
+[0:56:30] about a hardware level, a software
+[0:56:33] level. Not every compiler have the same
+[0:56:36] version that will have the same result
+[0:56:39] of of computation.
+[0:56:41] Uh it's all of those levels can give you
+[0:56:43] a noise, enough noise.
+[0:56:46] >> Even even the harness that you use,
+[0:56:49] supposedly you can you can have better
+[0:56:50] or worse model harnesses and you you'll
+[0:56:52] get better or worse model performance.
+[0:56:54] And to to Mike's question, this idea of
+[0:56:56] individuation, what is a single agent?
+[0:56:58] What is a single instance? I I have not
+[0:57:00] read recently, maybe just because I I
+[0:57:02] did not focus that much on it, a good
+[0:57:05] ontology of models. Where does a model
+[0:57:08] end?
+[0:57:09] Where does it start? Where it end? You
+[0:57:11] ask a question just in your chat.
+[0:57:13] Context is definitely bounding that that
+[0:57:16] single instance, but the answer will be
+[0:57:17] distributed GPUs. It won't be the same
+[0:57:19] GPU or the same the same GPU cluster
+[0:57:22] that does your answer. No. It, depending
+[0:57:24] on when you you press your your your
+[0:57:26] input, your your prompt, it will go in
+[0:57:28] in different GPUs
+[0:57:30] running the the the same model.
+[0:57:33] It's yeah, it's it's hard to to identify
+[0:57:35] it as a single entity besides this this
+[0:57:38] frozen seed that you have and maybe,
+[0:57:40] yeah, now we we just don't know.
+[0:57:44] I don't know.

@@ -1,0 +1,867 @@
+[0:00:02] Hello everybody. My name is Lakshwin and
+[0:00:02] uh like Mike probably introduced, I'll
+[0:00:04] be talking about the computational
+[0:00:06] aspect about individual agents merging
+[0:00:08] into a collective.
+[0:00:10] And this work is especially motivated by
+[0:00:14] an observation which we make in a lot of
+[0:00:17] different fields ranging from
+[0:00:19] developmental biology, social science,
+[0:00:21] macroeconomics and neuroscience where
+[0:00:24] you observe that individuals, they don't
+[0:00:27] just compete with one another. They
+[0:00:30] don't just have this compatibility with
+[0:00:32] one another, but they also have this
+[0:00:34] tendency to merge with one another into
+[0:00:36] a collective group. And perhaps a
+[0:00:40] colloquial example is what's happening
+[0:00:41] today where all of us from the Alan
+[0:00:43] Discovery Center are coming together to
+[0:00:45] present on a theme for the John
+[0:00:47] Templeton Foundation.
+[0:00:49] And even though game theory provides a
+[0:00:51] framework for us to understand
+[0:00:52] interactions between agents, this
+[0:00:55] tendency for agents to merge doesn't
+[0:00:57] have a theoretical or a computational
+[0:00:59] framework. And so today, I'd like to
+[0:01:01] present one such framework which which
+[0:01:03] which helps us study this system.
+[0:01:06] And the and the setup essentially is
+[0:01:09] about agent interactions and for us, in
+[0:01:12] our case, it's about spatial
+[0:01:13] interactions.
+[0:01:15] And to satisfy this assumption, we we we
+[0:01:18] consider a rectangular grid where agents
+[0:01:21] are regularly placed and each agent
+[0:01:24] essentially can interact with its
+[0:01:26] neighbors. So here in this highlighted
+[0:01:28] section, an agent can choose to interact
+[0:01:30] with any of its neighbors chosen at
+[0:01:32] random. And once an agent is picked,
+[0:01:35] agents choose to play uh games. They
+[0:01:38] interact with each other according to
+[0:01:39] the prisoner's dilemma framework. And
+[0:01:42] that essentially means that any agent
+[0:01:45] has one of two actions which you can
+[0:01:46] which it can play with its opponent. It
+[0:01:48] can either cooperate broadly or it can
+[0:01:50] defect probably. And based on the
+[0:01:53] actions which each player chooses to
+[0:01:56] play with another, it receives a payoff
+[0:01:57] score and it gets
+[0:01:59] accordingly. So we take this framework
+[0:02:02] from game theory and we extend it. So
+[0:02:05] essentially we
+[0:02:07] take the prisoner's dilemma framework
+[0:02:09] and we include two additional actions.
+[0:02:12] We give agents the ability to merge and
+[0:02:17] a a complementary action split.
+[0:02:19] So what do these actions do? Well, merge
+[0:02:22] like it like it like it like it stands
+[0:02:24] for, it it helps agents merge into a
+[0:02:27] single collector. So for instance, in
+[0:02:30] the previous uh slide, if the two agents
+[0:02:33] are interacting with one another and
+[0:02:36] they choose to merge, a single agent
+[0:02:39] results out of out of their interaction
+[0:02:42] and this single agent occupies their
+[0:02:44] anatomical boundaries in the in the grid
+[0:02:47] state and as a result of the merge, this
+[0:02:49] is how the environment would probably
+[0:02:51] look.
+[0:02:52] The interesting thing about the merge
+[0:02:54] action is that it functions as an
+[0:02:56] evolutionary operator and if you think
+[0:02:58] about it, you notice that two agents are
+[0:03:00] being combined into one.
+[0:03:03] So the the merged agent essentially
+[0:03:05] carries forward the best strategy of the
+[0:03:07] individual agents. So merge can be
+[0:03:09] thought of as an evolutionary operator.
+[0:03:15] The opposite of merge is the split
+[0:03:15] operator and split is exactly the
+[0:03:17] opposite. It helps an agent break into
+[0:03:19] its respective uh constituents and so if
+[0:03:23] an if a merged agent is playing with one
+[0:03:25] of its neighbors, it can choose the
+[0:03:26] split action and it can split it into
+[0:03:28] its constituents.
+[0:03:30] And of course, the anatomical state
+[0:03:33] would change to reflect this and the
+[0:03:35] board state would go back to its normal.
+[0:03:37] So these are the two additional actions
+[0:03:39] and one another thing in our setup is
+[0:03:42] that agents have different strategies
+[0:03:44] which they can choose to
+[0:03:46] which they can use to choose the actions
+[0:03:48] that they play and these strategies are
+[0:03:51] essentially functions which map from
+[0:03:53] states to actions and these are
+[0:03:54] probabilistic functions.
+[0:03:57] And probably what's interesting is the
+[0:03:59] states which the which which the
+[0:04:01] policies depend upon and these states
+[0:04:03] are memories which the agents have of
+[0:04:05] the previous actions that they've played
+[0:04:07] in in in in the in the in the previous
+[0:04:10] states of of repeated prisoners dilemma
+[0:04:12] interactions.
+[0:04:14] Because because agents have the memory
+[0:04:16] of the of the previous actions that
+[0:04:18] they've played, you can have agents with
+[0:04:21] different memory capacities because of
+[0:04:22] which you can have strategies which
+[0:04:24] which which are contingent on memory. So
+[0:04:26] you have you can have high and low
+[0:04:28] memory strategies.
+[0:04:30] And of course the goal of of each agent
+[0:04:33] in this new framework is to maximize
+[0:04:35] their payoff scores and they can do so
+[0:04:38] by iteratively playing games with one
+[0:04:40] another.
+[0:04:41] And the other thing is that policies are
+[0:04:43] learnable. So as agents play games with
+[0:04:46] one another, they they learn based on
+[0:04:49] the feedback that they get from the
+[0:04:51] payoff scores.
+[0:04:53] So given this framework, one of the
+[0:04:54] first things we wanted to understand is
+[0:04:56] how high and low memory strategies
+[0:04:59] impact game dynamics. So we set up four
+[0:05:01] different experiments where in each of
+[0:05:04] these experiments you have about 400
+[0:05:07] agents and each of them have been given
+[0:05:09] a fixed memory size because of which
+[0:05:11] they have a fixed kind of strategy they
+[0:05:14] can play.
+[0:05:15] And if you if if you just play play
+[0:05:17] forward what's happening in each of
+[0:05:19] these simulations,
+[0:05:20] you notice something like this. And just
+[0:05:24] off the top of your head, you can see
+[0:05:25] that agents choose to grow in size
+[0:05:29] because of the merge operator.
+[0:05:31] So the first thing we could probably
+[0:05:33] observe is the average agent size over
+[0:05:36] time itself just to understand the
+[0:05:37] dynamics of what's happening. And if you
+[0:05:39] carry out such a plot, what you'll come
+[0:05:42] across is something like this, um where
+[0:05:44] each panel represents the average tissue
+[0:05:47] size for each of the simulations I
+[0:05:49] showed you in the previous slide.
+[0:05:51] And what you notice is that for in in
+[0:05:55] simulations where agents have memory
+[0:05:56] sizes of two, three and four,
+[0:05:58] essentially larger than two, you have
+[0:06:01] this aggressive tendency to merge. You
+[0:06:03] have this aggressive tendency to merge
+[0:06:05] towards a singular agent, this unified
+[0:06:07] agent which I mention. And what I mean
+[0:06:09] by unified agent is that the entire grid
+[0:06:12] is a single agent. Each of these agents
+[0:06:14] have merged into essentially a single
+[0:06:16] agent.
+[0:06:18] And in large memory states, you notice
+[0:06:20] this this aggressive tendency to merge.
+[0:06:23] You mind you don't notice it in in a
+[0:06:25] memory size of one. And so this is
+[0:06:27] puzzling. This is puzzling to begin with
+[0:06:29] because why do agents choose to merge?
+[0:06:32] It's like why why does this happen? Why
+[0:06:34] is it that agents even pick the merge
+[0:06:37] action to play with? Because if you look
+[0:06:38] at our payoff table, merge does not
+[0:06:41] carry any payoff score. It essentially
+[0:06:44] rewards agents with with with a zero
+[0:06:46] score. So why is it that agents choose
+[0:06:49] to merge even though they don't get any
+[0:06:50] reward as such?
+[0:06:52] And one of the things you could say is
+[0:06:54] that obviously they're receiving some
+[0:06:56] sort of advantage and probably they are
+[0:06:58] actually getting higher payoff scores in
+[0:07:01] an indirect way.
+[0:07:03] So to kind of check if that is true, we
+[0:07:05] could we could visualize the the
+[0:07:07] fitnesses itself, the fitnesses of the
+[0:07:10] agents. And because you have agents of
+[0:07:12] different sizes, we could we could just
+[0:07:14] classify them into two groups.
+[0:07:16] You could say agents which haven't
+[0:07:17] merged are unicellular and agents which
+[0:07:19] have merged with one another,
+[0:07:21] essentially larger agents,
+[0:07:24] are multicellular. And we can track the
+[0:07:26] fitnesses of these two groups in each of
+[0:07:28] these simulations. And what you see is
+[0:07:30] essentially that multicellular groups do
+[0:07:34] consistently beat unicellular tissues.
+[0:07:37] And this partly explains why merge is
+[0:07:41] chosen as an operator even though you
+[0:07:43] don't get an explicit payoff.
+[0:07:46] And if you go back to if you go back to
+[0:07:50] what I mentioned about the merge
+[0:07:52] operator, the merge is essentially
+[0:07:54] functioning as an evolutionary operator.
+[0:07:56] It is selecting forward the the best
+[0:07:59] strategy of the individual agents who
+[0:08:01] choose to play the merge action. And
+[0:08:03] this is why even though you don't
+[0:08:05] explicitly give a
+[0:08:08] for choosing merge, by by choosing the
+[0:08:11] merge action agents involuntarily end up
+[0:08:13] improving their fitnesses because merge
+[0:08:16] acts as an evolutionary operator.
+[0:08:18] So the curious dynamic is that merge
+[0:08:20] simply as an action outperforms most of
+[0:08:22] these learning based strategies which
+[0:08:25] the unicellular tissues have no other
+[0:08:27] option but to play.
+[0:08:29] And so the other thing you could do is
+[0:08:32] um what if you all what if you mix up
+[0:08:35] agents with different memory capacities
+[0:08:36] and you put them in the same board? Who
+[0:08:38] would win? And so we we carried out such
+[0:08:41] an experiment where we where we let
+[0:08:43] agents with different memory capacities
+[0:08:45] compete amongst one another.
+[0:08:47] And what we noticed was that essentially
+[0:08:51] we tried to see who would win in the
+[0:08:53] sense at the very final game we checked
+[0:08:56] the memory capacity of the agent which
+[0:08:58] remained in the grid. It could have been
+[0:09:00] a singular agent or it could have been
+[0:09:02] not. And what you notice is that higher
+[0:09:05] memory agents with higher memory
+[0:09:07] capacities usually outcompete everybody
+[0:09:09] else. But curiously in this in this bar
+[0:09:12] chart I've included a memory capacity of
+[0:09:15] zero. That essentially means agents are
+[0:09:18] playing random actions and what this
+[0:09:21] tells you is is a bit more is a bit more
+[0:09:23] interesting because it tells you that
+[0:09:25] large memory agents are essentially
+[0:09:27] behaving as no memory agents. They're
+[0:09:30] essentially choosing the merge action as
+[0:09:32] if they were they were a random agent.
+[0:09:35] And so this leads us to the bizarre
+[0:09:37] conclusion that high memory agents win
+[0:09:40] as often as no memory agents and you
+[0:09:42] could you could in some sense think of a
+[0:09:45] high memory agent as a no memory agent.
+[0:09:49] Well, that's about the the memory
+[0:09:50] capacities and the dynamics which goes
+[0:09:53] on because of them. Next, I'd like to
+[0:09:55] just take a look at the morphological
+[0:09:56] patterns which emerge during simulation.
+[0:09:59] So if you if you if you remember a few
+[0:10:01] slides ago, I showed you how the
+[0:10:02] simulation would turn out spatially and
+[0:10:05] if you just let it play out for a
+[0:10:07] minute, you notice all these intricate
+[0:10:09] patterns which pop up.
+[0:10:11] and it would be interesting to see if
+[0:10:12] there is some sort of structure to it is
+[0:10:14] if there is some sort of organization to
+[0:10:16] it. And
+[0:10:18] once again, what you could do is you
+[0:10:20] could track the sizes of these agents
+[0:10:22] somewhere and the the best way we we
+[0:10:24] came up with to visualize organization
+[0:10:27] is as a probabilistic heat map.
+[0:10:29] And what that means is that uh you let
+[0:10:33] agents run for for a number of
+[0:10:35] generations and you simply plot the
+[0:10:37] probability of finding a tissue of size
+[0:10:39] X next to a tissue of size Y.
+[0:10:41] So each cell in this heat map is the
+[0:10:43] joint probability of finding a tissue of
+[0:10:45] size X next to a tissue of size Y. So
+[0:10:47] immediately you notice that it's not
+[0:10:49] random, that there is some structure to
+[0:10:51] it.
+[0:10:52] And even though we can't make concrete
+[0:10:54] claims, you can you can you can see that
+[0:10:57] as agents get larger and larger,
+[0:10:59] essentially as you go down um the rows
+[0:11:02] of the heat map, you notice that these
+[0:11:05] large size agents are likely to be
+[0:11:08] surrounded by smaller size agents and
+[0:11:10] not uh some somebody who's similar to
+[0:11:13] their own size.
+[0:11:14] And so there is some structure to it and
+[0:11:17] this this kind of probabilistic help
+[0:11:19] heat map uh tells us that patterns which
+[0:11:22] which emerge are not just random and
+[0:11:24] that there is structure to it.
+[0:11:27] The persistence of these of these large
+[0:11:29] sized agents made us question next if uh
+[0:11:32] you know these are they are they
+[0:11:34] integrated are they better integrated
+[0:11:35] with their environment?
+[0:11:37] And by this what I mean is when when you
+[0:11:40] just play along this these simulations
+[0:11:42] and you freeze at a frame, you notice
+[0:11:44] that there are many tissues of the same
+[0:11:46] size which are all scattered. For
+[0:11:48] instance uh agents with with with a
+[0:11:52] cluster size of two are spread out all
+[0:11:54] over the grid and so what we wondered
+[0:11:57] was because of them being spread around,
+[0:12:00] is it that large agents are connected
+[0:12:02] beyond their local interactivity?
+[0:12:05] And to kind of measure if if if this is
+[0:12:07] true, we we we checked the actions which
+[0:12:10] an agent played, an agent of a
+[0:12:12] particular size played. And we
+[0:12:15] quantified this using the mutual
+[0:12:16] information metric. And it was the
+[0:12:19] mutual information of the actions taken
+[0:12:21] between the present and the future of of
+[0:12:24] any entity. And the way we quantified it
+[0:12:26] was we we measured the mutual
+[0:12:28] information of an agent with its
+[0:12:30] environment and checked to see how it
+[0:12:32] differed from the mutual information of
+[0:12:34] just the agent and the environment.
+[0:12:38] Essentially, if you if you if you if you
+[0:12:41] now plot the the results of that uh of
+[0:12:44] that description, you get this plot
+[0:12:46] which wherein the the x-axis denotes uh
+[0:12:51] agents with different tissue sizes and
+[0:12:52] the y-axis denotes the the integrated
+[0:12:55] information metric.
+[0:12:56] And you see that as as the as the as the
+[0:12:59] sizes of these agents increase, the
+[0:13:01] remnant information of the agent and the
+[0:13:04] environment exceeds that of its uh sub
+[0:13:08] linear parts.
+[0:13:09] And what this means is that an agent
+[0:13:11] with its environment, larger agents
+[0:13:14] especially, are behaving in a way which
+[0:13:16] can't be explained by the sum of its
+[0:13:18] parts. So in some sense, it is much more
+[0:13:21] integrated beyond its local
+[0:13:22] connectivity.
+[0:13:24] And this we found was was quite striking
+[0:13:27] with large agents.
+[0:13:34] So far, I've been I've I've showed you
+[0:13:34] all these simulations where I've
+[0:13:37] depicted this merge operator as uh as
+[0:13:41] fusing the boundaries of agents. So when
+[0:13:43] when I place a simulation like that, you
+[0:13:46] see you can recognize an agent as
+[0:13:48] something which has these physical
+[0:13:50] boundaries. And this has this has to do
+[0:13:52] with the choice I have made. I have
+[0:13:54] chosen to show you the anatomical
+[0:13:56] boundaries. But what if we visualize the
+[0:13:58] same agents based on their behaviors?
+[0:14:00] What if we visualized it based on the
+[0:14:02] actions that they choose to play?
+[0:14:04] And if you if you color coded these
+[0:14:07] agents based on the actions you choose
+[0:14:08] to play, you get patterns which are
+[0:14:10] quite different. And the interesting
+[0:14:13] thing is that both both these both these
+[0:14:15] panels are of the same simulation and if
+[0:14:17] we sync them and play them back together
+[0:14:20] you see that what you would recognize as
+[0:14:22] an agent in one of these uh panels is
+[0:14:25] not the same agent which you would
+[0:14:26] categorize it in the other panel.
+[0:14:29] And this brings us to the question of
+[0:14:32] how do you identify an agent?
+[0:14:35] The concept of an agent can change based
+[0:14:38] on the way I have chosen to represent
+[0:14:40] each of these quantities. I can either
+[0:14:43] show you anatomies or I can show you
+[0:14:45] behaviors and based on what I show you
+[0:14:47] your concept of an agent can change. And
+[0:14:50] in and in visualizing this it we were
+[0:14:53] confronted with the question of what is
+[0:14:54] an agent? How would you identify it? How
+[0:14:57] would you even recognize it? And we came
+[0:15:00] up with this with this with this
+[0:15:02] with this definition that an agent has
+[0:15:04] to do with an observer without an
+[0:15:06] observer you cannot have an agent and
+[0:15:09] once you have an observer you must have
+[0:15:11] a measurable quantity which you can
+[0:15:13] observe.
+[0:15:14] So
+[0:15:16] what this what this tells us is that
+[0:15:18] agents need not be in physical spaces at
+[0:15:20] all you can recognize agency in
+[0:15:23] non-physical spaces just because of of
+[0:15:26] your of of the of the necessity of
+[0:15:28] having an observer and a measurable
+[0:15:30] quantity to observe.
+[0:15:32] And this leads us to the interesting
+[0:15:34] question of can you find agents in
+[0:15:37] spaces other than the physical
+[0:15:39] environment? Can you probably find
+[0:15:41] agents in physiological space, in
+[0:15:43] transcription space, in morphological
+[0:15:45] space? And of course I've shown you how
+[0:15:48] what agents look like in behavioral
+[0:15:49] space in our in our
+[0:15:51] in our framework and perhaps even in the
+[0:15:53] space of pure patterns and platonic
+[0:15:55] space. And the interesting thing is if
+[0:15:58] you choose to recognize agency in each
+[0:16:00] of these different spaces you come
+[0:16:03] across this this this ability to treat
+[0:16:06] them as agents which can merge with one
+[0:16:09] another which which are which can have
+[0:16:11] multicellular structures or rather the
+[0:16:14] tendency to collectively behave in
+[0:16:16] completely different subspaces which you
+[0:16:19] could not have predicted before. And
+[0:16:21] this is an interesting capability which
+[0:16:23] which we came across when we when we
+[0:16:25] began studying our work.
+[0:16:31] And so this leads me to kind of tie
+[0:16:31] everything up together and what we what
+[0:16:36] I'd like to from from all that I've
+[0:16:39] shown you, what what is clear is that
+[0:16:40] collective organization spontaneously
+[0:16:43] emerges through interactivity.
+[0:16:45] And to to kind of come to this
+[0:16:48] conclusion, I've shown you how we define
+[0:16:51] this new prisoners dilemma framework
+[0:16:52] with merge and split actions,
+[0:16:54] essentially combining competition with
+[0:16:58] this tendency to merge and split.
+[0:17:00] And when you give agents the ability to
+[0:17:02] do this, you you you notice that agents
+[0:17:05] tend to aggressively merge, especially
+[0:17:07] at higher memory capacities.
+[0:17:10] And that multicellular tissues, the
+[0:17:12] tendency to merge gives these aggregates
+[0:17:15] a higher fitness than their unicellular
+[0:17:17] or their unmerged counterparts.
+[0:17:20] We also saw that if you just let these
+[0:17:23] simulations run because they have a
+[0:17:25] spatial dimension to them, you come
+[0:17:27] across a different analytical tool.
+[0:17:30] Essentially you can analyze the patterns
+[0:17:32] which emerge and you can develop tools
+[0:17:34] to to kind of characterize the spatial
+[0:17:36] organization
+[0:17:38] of of these patterns in our framework.
+[0:17:41] And finally, in doing all of this, we
+[0:17:43] came across this question of what an
+[0:17:45] agent is and it led us to uh kind of
+[0:17:50] broaden our horizon of what an agent
+[0:17:51] could be based on what is observable and
+[0:17:53] what can be measured.
+[0:17:56] And all of this was possible because of
+[0:17:58] the way we defined our prisoners dilemma
+[0:18:01] framework, essentially combining the
+[0:18:03] tendency for agents to interact with one
+[0:18:05] another, but also to merge and split
+[0:18:08] based on combining into a collective.
+[0:18:16] Uh Again, all of this work was possible
+[0:18:16] because of the unconventional support of
+[0:18:20] the John Templeton Foundation and of
+[0:18:22] course the the Leven Lab and the Alan
+[0:18:25] Discovery Center, especially all of the
+[0:18:26] people there. Uh Mike and Federico and
+[0:18:29] Adam were my co-authors for this work,
+[0:18:31] so I'd like to thank them here.
+[0:18:34] All of this work is of course published.
+[0:18:36] Uh you can you can find all of our code
+[0:18:38] and simulations on on GitHub.
+[0:18:42] Uh the QR code there gives you a direct
+[0:18:44] access to even an online demo which you
+[0:18:46] can play around and experiment and get a
+[0:18:48] feel of of of all that I've explained
+[0:18:51] today.
+[0:18:51] So I'll thank you so much for listening
+[0:18:54] and if you have any questions, I'll be
+[0:18:56] glad to take.
+[0:18:58] >> Great. Thank you, Lakshman. That's
+[0:18:59] great. Um yeah, questions. David,
+[0:19:01] please.
+[0:19:03] >> Yeah, thank you for this fascinating
+[0:19:05] work. This is really great. Um So I have
+[0:19:09] a question about the environment that
+[0:19:11] the agents are in.
+[0:19:12] Um
+[0:19:13] >> Yeah.
+[0:19:14] >> are they are they competing for
+[0:19:15] resources? Is is that part of what's
+[0:19:18] going on in their interaction with the
+[0:19:20] environment?
+[0:19:22] >> No, they're just interacting with one
+[0:19:24] another.
+[0:19:25] >> Okay. Cuz it seems like competition for
+[0:19:28] resources would be a a really important
+[0:19:31] factor to model for, you know, to look
+[0:19:34] at the advantages of multicellularity
+[0:19:37] um or, you know, merging.
+[0:19:39] And it also reminds me of the uh, I...
+[0:19:42] I'm sure you're familiar with slime
+[0:19:44] molds that can go from basically I think
+[0:19:48] it's they, they, they, they're
+[0:19:50] single-celled when resources are scarce,
+[0:19:53] I think it is and then, then they merge
+[0:19:56] into a... um, uh, you know, they merge
+[0:20:00] together when the... then when the...
+[0:20:02] um, when the resources are more
+[0:20:03] abundant. I'm not sure if I got that
+[0:20:05] right. Is that correct, Michael?
+[0:20:08] >> Yeah. Yeah, that's a that's a thing for
+[0:20:09] sure. Yeah. These are yeah, like um
+[0:20:12] dictyostelium and things like that.
+[0:20:14] Yeah.
+[0:20:14] >> Yeah. So anyway, that's a interesting
+[0:20:17] real world example. And and the final
+[0:20:19] thing I I I commend you on is is using
+[0:20:22] game here. Um I've, you know, when I've
+[0:20:26] talked to Michael about the platonic
+[0:20:29] space and how it could be behavioral and
+[0:20:31] I said, well, I I'm really sold on that
+[0:20:33] it's we're talking about mathematics,
+[0:20:35] but game theory is one obvious way to
+[0:20:38] mathematically model uh, you know,
+[0:20:40] behavior in the platonic space. Thank
+[0:20:43] you.
+[0:20:45] >> Thank you, David. And I agree and I the
+[0:20:48] the the essential
+[0:20:50] the especially the last part where I
+[0:20:52] spoke about what an agent is, and if you
+[0:20:55] treat all these platonic patterns as as
+[0:20:58] dynamic entities which which have some
+[0:21:00] sort of directionality to them, you can
+[0:21:03] use this framework clearly. You can you
+[0:21:05] can even apply just game theory itself
+[0:21:08] to to study their behavior.
+[0:21:17] >> Uh let's see. Uh Pi and then Alex.
+[0:21:17] >> Oh, um thanks. Uh this is this is super
+[0:21:20] cool. I have a couple couple questions
+[0:21:22] probably my um naiveness in this uh
+[0:21:25] asking these questions, but um I was
+[0:21:28] wondering what is the fitness of an
+[0:21:30] agent? How is that working out? And the
+[0:21:31] second question is, if you play with the
+[0:21:35] um uh with the rewards uh between
+[0:21:39] between cooperate and so it seems like
+[0:21:41] there is a there is a significant reward
+[0:21:44] between um cooperate and merge, but
+[0:21:46] there is not much reward between split
+[0:21:50] and uh split and cooperate or uh yeah.
+[0:21:53] So, so if if you played around with
+[0:21:55] those values and give some reward for
+[0:21:58] splitting, would your results change?
+[0:22:02] >> I'll answer the second one first. Yes,
+[0:22:04] it does change. So if you reward split
+[0:22:06] more, you you will not have this
+[0:22:08] tendency to merge. Agents will choose to
+[0:22:10] split.
+[0:22:10] >> Mhm.
+[0:22:11] >> So even so it seems to be a subtle
+[0:22:13] balance between the evolutionary kind of
+[0:22:16] natural selection function which the
+[0:22:18] merge operation gives combined with the
+[0:22:20] fitness uh scores which the payoff table
+[0:22:23] gives them.
+[0:22:24] So if it's it's like a what do you say
+[0:22:28] uh a meta competition between these two
+[0:22:31] operators and
+[0:22:34] yes, if you if you end up rewarding for
+[0:22:36] split, they will split.
+[0:22:38] In fact, you can try this out in the
+[0:22:39] online demo which we have. You can you
+[0:22:41] can play around with the payoff tables
+[0:22:43] and see what happens. So to go back to
+[0:22:45] the first question, um the fitness
+[0:22:48] function is simply the average payoff
+[0:22:50] scores over time.
+[0:22:52] So as agents play, they keep on
+[0:22:54] accumulating payoff scores,
+[0:22:56] corresponding payoff scores and we just
+[0:22:58] average them by the amount of games that
+[0:23:00] they played at any time.
+[0:23:05] >> I want to I want to add something to
+[0:23:05] that. Um so so it's actually I I
+[0:23:07] actually think it's it's even a little
+[0:23:08] more a bit a little bit more interesting
+[0:23:10] because it it is so so let's just
+[0:23:12] consider the standard uh prisoners
+[0:23:14] dilemma game, right? Without the
+[0:23:16] merging, just the standard one. What you
+[0:23:19] see there, which is I think why the why
+[0:23:21] the game is is has been so interesting
+[0:23:23] is that uh if you if you pull if you
+[0:23:25] pull back to a global view, it's very
+[0:23:27] clear that cooperation gives you the
+[0:23:29] best payoff. That's designed that way on
+[0:23:30] the payoff matrix. But under lots of
+[0:23:33] different scenarios, what can actually
+[0:23:35] happen is that everybody ends up um uh
+[0:23:38] uh defecting from each other because
+[0:23:39] that that's what makes the game
+[0:23:40] interesting is even though there's a
+[0:23:42] global reward for everybody cooperating,
+[0:23:44] locally, that's that's hard to do. And I
+[0:23:46] mean there are, you know, straight a tit
+[0:23:47] for tat and these other strategies that
+[0:23:49] that get you there. But but in these
+[0:23:51] kind of games, it's not the case that
+[0:23:53] you simply that that whatever gets the
+[0:23:55] highest reward is what dominates, right?
+[0:23:57] That's that's a simple view that can
+[0:23:59] work, but not in these games. That's
+[0:24:00] what makes these economics games
+[0:24:02] interesting. So so yes, the payoff table
+[0:24:05] itself, if you can if you can pull back
+[0:24:07] and take some sort of a bird's eye
+[0:24:08] observer view of the whole table, you
+[0:24:09] say, well, it's very obvious there's a
+[0:24:10] reward for cooperation, everybody should
+[0:24:12] be cooperating. When you actually run
+[0:24:13] these things, then you get the, you
+[0:24:15] know, the tragedy of the commons and all
+[0:24:16] this other stuff that is is why
+[0:24:18] economics is so hard.
+[0:24:20] So so I think that's that's kind of
+[0:24:21] interesting in terms of what are you
+[0:24:23] rewarding and at what level that reward
+[0:24:25] is is coming, you know? Um, and and and
+[0:24:28] what can you, as an observer, see that's
+[0:24:29] obvious to you versus if you're in the
+[0:24:31] game as a local observer? You know, once
+[0:24:33] you run the math, the whole point of of
+[0:24:35] prisoners dilemma is you run the math
+[0:24:37] and you go, "Yeah, I better defect just
+[0:24:39] in case," right? That's the
+[0:24:40] >> Yeah.
+[0:24:40] >> Yeah. So so I think so I think that's
+[0:24:42] that's part of what's going on here.
+[0:24:44] >> So so there is some sort of um push and
+[0:24:47] pull between merge and split on a global
+[0:24:49] scale where there is some at some point
+[0:24:52] uh the splitting would probably have
+[0:24:55] some advantage. So there will be some
+[0:24:56] portion that is that splits and some
+[0:24:58] portion that merges. Anyways.
+[0:25:01] >> There's
+[0:25:02] there's there's another feature here
+[0:25:03] which um connects a little bit to what
+[0:25:05] uh David just mentioned with the slime.
+[0:25:08] So so we had a we had a preprint that we
+[0:25:10] never actually published on um the
+[0:25:12] following interesting thing, which is
+[0:25:13] which is true here.
+[0:25:15] In this if if you have a phisarum uh
+[0:25:18] that's that's moving towards a reward,
+[0:25:19] towards a piece of oat, it's very
+[0:25:21] simple. He knows how much energy he's
+[0:25:23] spending. It's worth it to go get the
+[0:25:25] reward. Makes sense. You take a razor
+[0:25:27] blade and you cut off the top 10%. And
+[0:25:29] now there's something interesting that
+[0:25:31] happens because the little piece now can
+[0:25:32] do a different calculus and he can say,
+[0:25:34] you know what? I can go eat the whole
+[0:25:35] thing and then I don't have to share it
+[0:25:37] with this giant mass over here or I can
+[0:25:40] sort of let I can reconnect back and
+[0:25:42] then we get the So what's interesting
+[0:25:45] there is that's you couldn't have done
+[0:25:46] that until you made the cut. So in this
+[0:25:49] game, much like with Phisarum, there are
+[0:25:51] behaviors that change the number of
+[0:25:53] players. So that's not normally done in
+[0:25:55] any of these game theory things. You
+[0:25:56] have a fixed number of players. And and
+[0:25:58] what you do uh doesn't normally doesn't
+[0:26:01] change the payoff matrix, but here it's
+[0:26:02] it's, you know, some kind of a a meta
+[0:26:04] thing where your actions can actually
+[0:26:06] completely deform the number of players
+[0:26:08] in your in your matrix and then things
+[0:26:10] get weird.
+[0:26:11] So uh things that make sense now won't
+[0:26:14] make sense if you merge or or split and
+[0:26:16] and vice versa. New options appear,
+[0:26:19] right? So that's that's something that's
+[0:26:21] that's very unique in this in the system
+[0:26:22] that you can actually your own actions
+[0:26:24] change the number of individuals in the
+[0:26:26] simulation.
+[0:26:28] >> And this this brings me to the other
+[0:26:30] where because of the agents decreasing
+[0:26:33] over time due to merges, learning based
+[0:26:35] strategies don't have enough feedback to
+[0:26:38] to improve on. And this is why in some
+[0:26:41] sense uh random merges can can give you
+[0:26:45] a better evolutionary advantage over
+[0:26:47] time than learning based strategies
+[0:26:49] which require time, which require the
+[0:26:51] world for to to say this to stay the
+[0:26:53] same for the number of opponents to
+[0:26:56] remain the same. And this breaks that
+[0:26:58] barrier down and you actually notice
+[0:27:00] evolution outperforming learning.
+[0:27:11] >> Yeah, thanks. That was that was amazing.
+[0:27:11] Uh So, yeah, I I apologize if you
+[0:27:15] answered this, but um I'm just wondering
+[0:27:17] about I guess the thing that stuck with
+[0:27:19] me is that longer memory length, you
+[0:27:21] know, is a um seems to lead to more
+[0:27:24] merging. So, I just wanted to make sure
+[0:27:26] I understood the So, my my understanding
+[0:27:29] of how that works is that um so so merge
+[0:27:32] being some kind of evolutionary operator
+[0:27:34] kind of like uh maybe selects for the
+[0:27:37] more successful
+[0:27:39] um agents, which are those with longer
+[0:27:42] memories.
+[0:27:44] But I guess behind my this thought is
+[0:27:46] just that I would also think in, in some
+[0:27:48] intuitive sense, like um, there might be
+[0:27:51] some uh tension, like an agent might
+[0:27:54] want an agent with longer memory; it
+[0:27:57] might at least be correlated with some
+[0:27:59] kind of self persistence, kind of
+[0:28:01] self-awareness or on some level, right?
+[0:28:03] Or just some kind of uh momentum even of
+[0:28:06] just wanting to remain what you are. So,
+[0:28:09] I'm I'm I'm sure that that's just a
+[0:28:11] separate thing to model, but I was just
+[0:28:12] wondering what you thought about that.
+[0:28:15] >> Uh it's it's interesting that because
+[0:28:17] even we thought
+[0:28:19] agents with with uh these these large
+[0:28:22] memory strategies would would persist
+[0:28:24] and then not give up their individuality
+[0:28:26] so easily.
+[0:28:28] But it probably has to do with the way
+[0:28:30] we've designed our framework as well
+[0:28:32] because we let these agents have the
+[0:28:35] capacity to learn. And the problem with
+[0:28:37] large memory agents is that they need
+[0:28:40] more feedback to actually reach their
+[0:28:42] potential in some sense.
+[0:28:44] And this because of the merge operator,
+[0:28:48] it constrains them in some way. It
+[0:28:50] constrains their limit in some way just
+[0:28:52] because of the way the world works in
+[0:28:54] our case.
+[0:28:55] So this is why large agents end up not
+[0:29:00] not
+[0:29:01] behaving as we probably should, as if
+[0:29:04] they should if there was no merge action
+[0:29:06] at all, when they could get as an as
+[0:29:08] amount as many number of actions as they
+[0:29:11] could possibly can from their neighbors
+[0:29:14] to improve their strategies and make use
+[0:29:18] of them from their initial randomized
+[0:29:21] states.
+[0:29:26] I don't know if that if that answers it,
+[0:29:26] but it's essentially what's what's
+[0:29:28] happening. It's it's just because of the
+[0:29:30] way our our framework is designed.
+[0:29:33] >> Yeah.
+[0:29:34] No, it's complex, but that starts to
+[0:29:36] answer it. Thanks.
+[0:29:38] >> Yeah, I mean the other just just a one
+[0:29:39] one quick quick thing to add to this
+[0:29:41] because Alex brings up the issue, you
+[0:29:43] know, there's like a deeper issue of
+[0:29:44] what is the primary telos of some of
+[0:29:46] these things? Do they want to persist?
+[0:29:48] Do they what do they want? And one of my
+[0:29:50] favorite um parts about this this paper
+[0:29:53] that we sort of discovered at the end is
+[0:29:55] that there's something interesting that
+[0:29:56] happens towards the end. So so as these
+[0:29:58] things are are combining um merging and
+[0:30:01] so on, the overall reward keeps going up
+[0:30:03] and up. And and at the very end, the
+[0:30:05] whole thing plummets. And and I said I
+[0:30:07] said, hey, election, why why these why
+[0:30:09] is it plummeting like that? And we
+[0:30:10] realized what happens when you merge
+[0:30:12] into one giant mass, you have no no one
+[0:30:15] else to play with. There's nobody else
+[0:30:17] to to to play with. So now what happens
+[0:30:19] when you fill the universe, right? So
+[0:30:20] you're this like life the life form that
+[0:30:22] sort of that it keeps keeps joining into
+[0:30:25] into these um uh you know, massively
+[0:30:29] collective collective intelligences and
+[0:30:31] then and then there's nobody to play
+[0:30:32] with. So you can sort of imagine, so for
+[0:30:34] the future of this project, you can
+[0:30:35] imagine three things that could happen
+[0:30:36] next. One is the sort of heat death kind
+[0:30:39] of thing where I've eaten everything
+[0:30:41] there is to eat in this universe. I've
+[0:30:42] expanded to the edge. Everything dies
+[0:30:44] and there's nothing else. That That's
+[0:30:45] one thing that could happen. Another
+[0:30:46] thing that could happen is that well,
+[0:30:49] after that, now my reward is low. I'm
+[0:30:51] going to fragment. And so you can
+[0:30:53] imagine a a a bounce, you know, sort of
+[0:30:55] a big bang, big crunch kind of thing
+[0:30:56] where you just bounce, you grow, and
+[0:30:58] then you fragment again. And then again,
+[0:31:00] it's this journey towards unification
+[0:31:01] and again like again you fragment,
+[0:31:02] right? So so or or the third thing that
+[0:31:05] could happen is that when you get large
+[0:31:07] enough, maybe you get access to a
+[0:31:09] different problem space that you didn't
+[0:31:10] have before. So you maybe you pull you
+[0:31:12] you have a defined um you know, it's
+[0:31:14] like it's like individual cells
+[0:31:16] operating in physiological state space.
+[0:31:18] They come into a multicellular form and
+[0:31:20] suddenly amorphous space. And then, you
+[0:31:22] know, and then now now you can do things
+[0:31:23] you couldn't do before. So maybe maybe
+[0:31:24] you can actually exit your universe at
+[0:31:26] that point in some way and project into
+[0:31:28] a new. So I mean, these are obviously
+[0:31:30] like, you know, cosmic kinds of things
+[0:31:31] to think about. But but I think the I
+[0:31:33] think this is a good model system for
+[0:31:34] that kind of stuff and to ask like what
+[0:31:36] really happens at the limit of of things
+[0:31:38] like that of of merging and and so on.
+[0:31:40] [snorts]
+[0:31:41] >> Well, but let me just I I think this is
+[0:31:43] a great idea. I I think um and and I
+[0:31:46] want to introduce the idea of the
+[0:31:47] environment again. Uh maybe you can go
+[0:31:50] for a resource like you can eat a bigger
+[0:31:53] fish. Like like if you're growing, you
+[0:31:55] can eat bigger fish or whatever as you
+[0:31:57] get to be a bigger organism, right? So
+[0:32:00] that
+[0:32:01] you you you break out of you can break
+[0:32:03] out of your environment, so to speak, as
+[0:32:05] you get bigger.
+[0:32:06] >> Hm.
+[0:32:09] >> I I just real quick, I I like the yeah,
+[0:32:11] I like the kind of cosmological reading
+[0:32:13] of this, but uh I was thinking about a
+[0:32:15] similar point with the memory zero
+[0:32:17] behaving similarly to the maximum
+[0:32:20] memory. It's almost like there's this
+[0:32:21] wrap around property where you know,
+[0:32:24] when you when you're acting just purely
+[0:32:26] spontaneously, you act as something with
+[0:32:29] all the knowledge would act. And there's
+[0:32:30] this sort of um
+[0:32:32] probably a lot more to say about that
+[0:32:34] than can be said here, but
+[0:32:36] um
+[0:32:36] >> Interesting.

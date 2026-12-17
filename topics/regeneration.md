@@ -1,10 +1,10 @@
 ---
 title: "Regeneration and anatomical memory"
 created: 2026-10-15
-updated: 2026-12-10
+updated: 2026-12-17
 type: topic
 tags: [#topic, #regeneration]
-sources: [raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-05-zsK5KFoQv1Y.txt, raw/transcripts/2026-12-05-IgigYVV01wo.txt, raw/transcripts/2026-09-21-BWgJPmeW5g0.txt, raw/transcripts/2026-10-28-t_Yhcd52LHo.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt]
+sources: [raw/transcripts/2026-12-13-iOo-4nyqtzI.txt, raw/transcripts/2026-12-13-kH-pGld8rH4.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-05-zsK5KFoQv1Y.txt, raw/transcripts/2026-12-05-IgigYVV01wo.txt, raw/transcripts/2026-09-21-BWgJPmeW5g0.txt, raw/transcripts/2026-10-28-t_Yhcd52LHo.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt]
 ---
 
 # Regeneration and anatomical memory
@@ -13,6 +13,8 @@ Planaria, axolotls and frogs show that bodies know their target shape and work b
 
 ## Videos on this topic (newest first)
 
+- 2026-12-13: [[2026-12-13-odds-and-ends-robert-chis-ciure|Odds and ends: measuring how living systems tame combinatorial explosions]] (Robert Chis-Ciure, symposium talk)
+- 2026-12-13: [[2026-12-13-reusable-regulatory-handles-ben-hartl|On Growth, Form, & Function: Reusable Regulatory Handles Control Phenotypic Variation]] (Ben Hartl, symposium talk)
 - 2026-12-05: [[2026-12-05-new-living-beings-mirrors-periscopes|New Living Beings as Mirrors and Periscopes]] (Michael Levin, symposium talk)
 - 2026-12-05: [[2026-12-05-transcriptional-solutions-planaria-stefania-kapsetaki|Transcriptional solutions of planaria regenerating in a chemical stressor]] (Stefania Kapsetaki, symposium talk)
 - 2026-12-05: [[2026-12-05-misalignment-in-aging-leo-pio-lopez|Misalignment in aging]] (Léo Pio Lopez, symposium talk)

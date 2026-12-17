@@ -1,10 +1,10 @@
 ---
 title: "Mind, body and brain"
 created: 2026-10-15
-updated: 2026-12-10
+updated: 2026-12-17
 type: topic
 tags: [#topic, #mind-body]
-sources: [raw/transcripts/2026-12-08-SGJGcIUpp4s.txt, raw/transcripts/2026-12-03-eTyAMdqjiro.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-09-21-BWgJPmeW5g0.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-09-24-mMspSM9IRVg.txt, raw/transcripts/2026-09-13-3OYrFiUEuSs.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
+sources: [raw/transcripts/2026-12-13-Lv9lXXVyk1g.txt, raw/transcripts/2026-12-08-SGJGcIUpp4s.txt, raw/transcripts/2026-12-03-eTyAMdqjiro.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-09-21-BWgJPmeW5g0.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-09-24-mMspSM9IRVg.txt, raw/transcripts/2026-09-13-3OYrFiUEuSs.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
 ---
 
 # Mind, body and brain
@@ -13,6 +13,7 @@ Clinical and developmental cases where mind and brain do not line up as expected
 
 ## Videos on this topic (newest first)
 
+- 2026-12-13: [[2026-12-13-fundamental-symmetries-chris-fields|How much can we get from fundamental symmetries]] (Chris Fields, symposium talk)
 - 2026-12-08: [[2026-12-08-hearts-signal-brain-reads-it-mena-abdelsayed|The Heart's Signal and the Brain that Reads It]] (Mena F. Abdelsayed (guest talk to the Levin lab), with discussion with Michael Levin)
 - 2026-12-03: [[2026-12-03-cosmosapience-memo-akten-katie-hofstadter|Cosmosapience]] (Memo Akten and Katie Hofstadter (guest talk to the Levin lab), with discussion with Michael Levin)
 - 2026-11-26: [[2026-11-26-percepia-patricia-craja|Percepia]] (Patricia Craja (guest talk to the Levin lab), with discussion with Michael Levin)

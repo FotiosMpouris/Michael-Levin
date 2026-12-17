@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10",
- "checked_at": "2026-12-10 9:28 AM ET",
+ "updated": "2026-12-17",
+ "checked_at": "2026-12-17 9:28 AM ET",
  "sources": {
   "video": "yt-dlp flat playlist of youtube.com/@drmichaellevin/videos + per-video upload_date; guest interviews and talks on other channels found by YouTube search and checked by hand (item has appearance: guest)",
   "paper": "Crossref works filtered by ORCID 0000-0001-7292-8084 (only works where his ORCID is attached)",
@@ -8,6 +8,155 @@
   "blog": "thoughtforms.life RSS feed"
  },
  "items": [
+  {
+   "kind": "paper",
+   "date": "2026-12-16",
+   "title": "“God Might Give It to Prince”: On the Origin of Talent and the Receiver Theory of Genius",
+   "url": "https://doi.org/10.20944/preprints202612.1538.v1",
+   "source": "Preprint server",
+   "status": "preprint",
+   "authors": "Kaufman, Levin",
+   "note": "Preprint, not yet peer-reviewed",
+   "date_basis": "DOI registered"
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-15",
+   "title": "\"There it is! The preprint is out. If you wonder what the basal precursors of human genius could have been, and what talent vs. genius look like in diverse intelligences, here are our thoughts. Thanks @sbkaufman !!\" (quotes a post by @sbkaufman about their new preprint)",
+   "url": "https://x.com/drmichaellevin/status/2132878152217051265",
+   "source": "X @drmichaellevin",
+   "note": "The preprint is \"“God Might Give It to Prince”: On the Origin of Talent and the Receiver Theory of Genius\" (Kaufman and Levin, preprint, not yet peer-reviewed): https://doi.org/10.20944/preprints202612.1538.v1"
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-15",
+   "title": "Shares his blog post \"A few quotes on top of my nature photos:\" (a link only, no words of his own)",
+   "url": "https://x.com/drmichaellevin/status/2132831038338711719",
+   "source": "X @drmichaellevin",
+   "note": "Link in the post: https://thoughtforms.life/a-few-quotes-on-top-of-my-nature-photos/"
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-15",
+   "title": "\"Final version is out, with @GiovanniPezzulo \n\nhttps://www.sciencedirect.com/science/article/pii/S1571064526001065\n\n\"Bootstrapping life-inspired machine intelligence: the biological route from chemistry to cognition and creativity\"\"",
+   "url": "https://x.com/drmichaellevin/status/2132820468692287763",
+   "source": "X @drmichaellevin",
+   "note": "The final published version of the Pezzulo and Levin paper in Physics of Life Reviews (peer-reviewed): https://doi.org/10.1016/j.plrev.2026.12.002"
+  },
+  {
+   "kind": "paper",
+   "date": "2026-12-14",
+   "title": "It Doesn’t Take Much: Latent Computation and Basal Cognition in Minimal Systems",
+   "url": "https://doi.org/10.20944/preprints202612.1381.v1",
+   "source": "Preprint server",
+   "status": "preprint",
+   "authors": "Levin, Bongard",
+   "note": "Preprint, not yet peer-reviewed",
+   "date_basis": "DOI registered"
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-14",
+   "title": "\"New #preprint with @DoctorJosh :\n\n\"It Doesn’t Take Much: Latent Computation and Basal Cognition in Minimal Systems\"\n\nhttps://www.preprints.org/manuscript/202612.1381\"",
+   "url": "https://x.com/drmichaellevin/status/2132558742382321718",
+   "source": "X @drmichaellevin",
+   "note": "Preprint with Josh Bongard, not yet peer-reviewed: https://doi.org/10.20944/preprints202612.1381.v1"
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-14",
+   "title": "\"The first post explaining Anthrobots:\nhttps://thoughtforms.life/meet-the-anthrobots-a-new-living-entity-with-much-to-teach-us/\"",
+   "url": "https://x.com/drmichaellevin/status/2132461856153600210",
+   "source": "X @drmichaellevin",
+   "note": "Links his blog post \"Meet the Anthrobots: a new living entity with much to teach us\"."
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-13",
+   "title": "Group Discussion #2 after presentations of day 2 in our symposium on biological goals",
+   "url": "https://www.youtube.com/watch?v=oE4L8kJjZDc",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 57:46. Day 2 of the JTF goals symposium",
+   "page": "2026-12-13-group-discussion-2-biological-goals"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-13",
+   "title": "\"Extending Iterated, Spatialized Prisoners' Dilemma and Multicellularity\" by Lakshwin Shreesha",
+   "url": "https://www.youtube.com/watch?v=FKL0v7CnmzA",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 32:38. Day 2 of the JTF goals symposium",
+   "page": "2026-12-13-prisoners-dilemma-multicellularity-lakshwin-shreesha"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-13",
+   "title": "\"Odds and ends: measuring how living systems tame combinatorial explosions\" by Robert Chis Ciure",
+   "url": "https://www.youtube.com/watch?v=iOo-4nyqtzI",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 28:20. Day 2 of the JTF goals symposium",
+   "page": "2026-12-13-odds-and-ends-robert-chis-ciure"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-13",
+   "title": "\"How much can we get from fundamental symmetries\" by Chris Fields",
+   "url": "https://www.youtube.com/watch?v=Lv9lXXVyk1g",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 25:47. Day 2 of the JTF goals symposium",
+   "page": "2026-12-13-fundamental-symmetries-chris-fields"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-13",
+   "title": "\"On Growth, Form, & Function: Reusable Regulatory Handles Control Phenotypic Variation\" by Ben Hartl",
+   "url": "https://www.youtube.com/watch?v=kH-pGld8rH4",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 33:26. Day 2 of the JTF goals symposium",
+   "page": "2026-12-13-reusable-regulatory-handles-ben-hartl"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-13",
+   "title": "\"The Functional Agency Ratchet\" by Federico Pigozzi",
+   "url": "https://www.youtube.com/watch?v=tJ-hbgKFuxA",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 21:07. Day 2 of the JTF goals symposium",
+   "page": "2026-12-13-functional-agency-ratchet-federico-pigozzi"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-13",
+   "title": "\"Do LLMs Pursue Goals? Evidence from behavior and training\" by Hananel Hazan",
+   "url": "https://www.youtube.com/watch?v=70F3qeeosn4",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 30:53. Day 2 of the JTF goals symposium",
+   "page": "2026-12-13-do-llms-pursue-goals-hananel-hazan"
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-13",
+   "title": "\"Second set of talks (and general discussion at the end) from our symposium has been posted:\nhttps://youtube.com/playlist?list=PLbQqfNtutDjY\nthis 2nd day was more the computational stuff (1st day was more the wetlab data).\"",
+   "url": "https://x.com/drmichaellevin/status/2132254348742955354",
+   "source": "X @drmichaellevin",
+   "note": "Posted 6:20 PM ET. The playlist \"JTF Goals Project Workshop 2026\" holds both days of the symposium; the day-2 videos are in this week's feed."
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-12",
+   "title": "\"Just added a link to my list of interesting people and labs: (https://drmichaellevin.org/resources/otherlabs.html):\n\nhttps://scholar.google.com/citations?hl=en&user=RoAXDw0AAAAJ&view_op=list_works&sortby=pubdate\n\nAndrea Roli's corpus of papers - super cool. Can't believe I'm only now getting acquainted with it. He's got lots of great stuff.\"",
+   "url": "https://x.com/drmichaellevin/status/2131799740937289842",
+   "source": "X @drmichaellevin",
+   "note": "The second link is Andrea Roli's Google Scholar page."
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-11",
+   "title": "Shares his blog post \"On artificial beings\" (a link and a picture, no words of his own)",
+   "url": "https://x.com/drmichaellevin/status/2131372967657668843",
+   "source": "X @drmichaellevin",
+   "note": "Link in the post: https://thoughtforms.life/on-artificial-beings/"
+  },
   {
    "kind": "post",
    "date": "2026-12-09",
@@ -913,6 +1062,30 @@
    "url": "https://thoughtforms.life/book-suggestions/",
    "source": "thoughtforms.life",
    "note": "First published 2023-12-13 (last updated 2023-12-28); he shared it on X on 2026-12-09."
+  },
+  {
+   "kind": "blog",
+   "date": "2023-12-09",
+   "title": "On artificial beings",
+   "url": "https://thoughtforms.life/on-artificial-beings/",
+   "source": "thoughtforms.life",
+   "note": "First published 2023-12-09; he shared it on X on 2026-12-11."
+  },
+  {
+   "kind": "blog",
+   "date": "2023-11-30",
+   "title": "Meet the Anthrobots: a new living entity with much to teach us",
+   "url": "https://thoughtforms.life/meet-the-anthrobots-a-new-living-entity-with-much-to-teach-us/",
+   "source": "thoughtforms.life",
+   "note": "First published 2023-11-30 and updated 2026-12-14, the day he shared it on X."
+  },
+  {
+   "kind": "blog",
+   "date": "2023-11-21",
+   "title": "A few quotes on top of my nature photos:",
+   "url": "https://thoughtforms.life/a-few-quotes-on-top-of-my-nature-photos/",
+   "source": "thoughtforms.life",
+   "note": "First published 2023-11-21 (last updated 2026-08-17); he shared it on X on 2026-12-15."
   },
   {
    "kind": "blog",

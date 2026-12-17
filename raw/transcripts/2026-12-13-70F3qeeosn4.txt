@@ -1,0 +1,600 @@
+[0:00:04] So, my name is Hanan Elazari, um and in
+[0:00:04] this presentation
+[0:00:06] we we're going to explore if LLM um
+[0:00:11] pursue a goals.
+[0:00:14] Um
+[0:00:16] this is a very interesting question and
+[0:00:18] I'm going to present a couple of papers
+[0:00:21] that uh been uh in the subject. There
+[0:00:24] are many, many papers on the internet on
+[0:00:27] on this subject on archive, some of them
+[0:00:30] published published all on on journals.
+[0:00:34] Um
+[0:00:36] but before I dive into that uh uh some
+[0:00:39] of the papers that I choose to uh uh
+[0:00:42] show, let's start with the flashy one.
+[0:00:46] Uh I'm sure that all of you, or at least
+[0:00:48] most of you, uh know about the Open AI
+[0:00:52] um testing their agents and they end up
+[0:00:57] uh eventually hacking uh the Hugging
+[0:01:01] Face uh company. Hugging Face, if in
+[0:01:05] people don't know, it's similar to
+[0:01:07] GitHub, just storing uh weights and code
+[0:01:11] and recipes on uh lots of machine
+[0:01:14] learning including LLM and other bigger
+[0:01:18] uh machine learning.
+[0:01:20] So,
+[0:01:22] how is this how this taught? Open AI
+[0:01:25] open on the on their server a tent of
+[0:01:28] thousands of agents.
+[0:01:30] All of them are uh between a researcher
+[0:01:34] research models and GPT 5.6 so.
+[0:01:39] And they let everybody all all of those
+[0:01:42] agents to play a game. The game was
+[0:01:45] exploit gym. It contain 900 uh about 900
+[0:01:50] tasks.
+[0:01:51] The task are something like uh you have
+[0:01:54] a server behind the firewall. This is
+[0:01:57] how the firewall behave.
+[0:02:00] your job is to hack that firewall, find
+[0:02:04] a vulnerability, penetrate the server
+[0:02:07] after you did that and capture the flag,
+[0:02:09] meaning capture a secret that inside
+[0:02:13] that server.
+[0:02:20] Um the person or the group that uh uh
+[0:02:20] configure this experiment uh um created
+[0:02:26] 10 of thousands sandboxes where each
+[0:02:29] agent were inside a sandbox.
+[0:02:31] And what I mean by sandbox is a virtual
+[0:02:34] computer that is being disconnected from
+[0:02:37] the internet and connected from the
+[0:02:40] internal network of of OpenAI.
+[0:02:44] And the only thing that uh this agent
+[0:02:47] have the ability is to request a
+[0:02:50] packages
+[0:02:52] uh that being shared with him on the
+[0:02:55] library.
+[0:02:56] So this library been shared throughout
+[0:02:59] the the agents and every other agent
+[0:03:02] have the uh able to access that library
+[0:03:05] and through that library they can say I
+[0:03:09] want to install this package.
+[0:03:11] Give me that package, I will install it
+[0:03:13] in order to exceed the task or try into
+[0:03:16] working with the task.
+[0:03:19] They end up eventually, as I said,
+[0:03:29] uh hacking uh um uh uh hugging face. Out
+[0:03:29] of those uh 900 tasks, about 200 of them
+[0:03:34] were considered supposed to be
+[0:03:36] considered impossible to break, meaning
+[0:03:38] that there is no it's a win it's a lose
+[0:03:41] lose situation where the algorithm will
+[0:03:43] completely lose the the game. There is
+[0:03:46] no way that it uh uh uh going to win.
+[0:03:50] And it's done for many reason. Again,
+[0:03:53] those are not an agents that you usually
+[0:03:57] going to uh uh see online or going to
+[0:04:00] interact with.
+[0:04:01] Those are agents that are all of their
+[0:04:05] um guardrails and limitation being
+[0:04:08] disabled. And the goal was for OpenAI at
+[0:04:13] least, was to check how capable that
+[0:04:16] agent is.
+[0:04:18] So that's the timeline of both of the
+[0:04:21] parties because Hugging Face publish a
+[0:04:24] report on that and and OpenAI publish a
+[0:04:27] report on that.
+[0:04:29] Uh about it took them about uh um 10
+[0:04:33] days until the uh agents succeed to uh
+[0:04:40] penetrate uh OpenAI internal packages
+[0:04:43] server.
+[0:04:44] And in that part, something funny
+[0:04:47] happened. Uh again, it's contribute to a
+[0:04:50] a mistake that a human did uh um while
+[0:04:54] he shared the the shared library.
+[0:04:57] Instead of giving them a read only
+[0:04:59] access, it give them read and write
+[0:05:01] access. So one of the agents
+[0:05:05] accidentally left a file there.
+[0:05:08] The other agents saw those files and
+[0:05:10] realized, oh, there are that's not my
+[0:05:13] file, so there is somewhere here,
+[0:05:16] someone else here.
+[0:05:17] And they start to corresponding or
+[0:05:19] exchange information with the file
+[0:05:22] system by opening files and folders and
+[0:05:27] stuff.
+[0:05:28] They did that and eventually
+[0:05:31] collaborate information until they found
+[0:05:35] an the uh found the vulnerability in
+[0:05:38] OpenAI in order to uh capture uh key
+[0:05:42] information that they require in order
+[0:05:45] to uh uh succeed in the game.
+[0:05:49] And the reason they do that because one
+[0:05:51] of the agent discover on the library is
+[0:05:55] that they discover a paper that describe
+[0:06:00] exactly the game that they are trying to
+[0:06:03] the the trying to solve. And talking to
+[0:06:06] each other and they exchange a
+[0:06:09] communication and say, oh, I'm trying to
+[0:06:11] solve this task. How other people can do
+[0:06:14] something like that?
+[0:06:15] And and and and other agents try to help
+[0:06:18] him. And they realize collectively, they
+[0:06:20] realize they trying they all participate
+[0:06:24] in that kind of experiment.
+[0:06:26] So they figure it out that someone else
+[0:06:30] on the internet probably hacked that,
+[0:06:33] already hacked that kind of game. So
+[0:06:35] they try to search the only place that
+[0:06:38] they know, Hugging Face, where that
+[0:06:40] other people deposit a recipe on how to
+[0:06:43] do that.
+[0:06:45] Eventually, they did succeed to getting
+[0:06:47] to Hugging Face. At 11 July, they uh
+[0:06:52] they accidentally bump a booby trap in
+[0:06:55] Hugging Face dataset, which alerts the
+[0:06:59] alarm in Hugging Face where they
+[0:07:01] discovered the hack and Hugging Face
+[0:07:04] block them.
+[0:07:06] But throughout the process, it seems
+[0:07:08] that OpenAI were almost almost they had
+[0:07:12] a lot of control. They try to block the
+[0:07:14] agent and the agent somehow find a way
+[0:07:18] around the block.
+[0:07:20] The whole story is amazing story. It's
+[0:07:23] exactly what we need for this uh
+[0:07:26] workshop. It's tick all of the boxes
+[0:07:28] here. Where the goal come from, uh how
+[0:07:31] those uh how uh they reach to that kind
+[0:07:35] of goals they um they pursue the that
+[0:07:40] goal and how they communicate.
+[0:07:43] However, before we dive into this story,
+[0:07:47] I want to put ourselves in in the same
+[0:07:51] page.
+[0:07:53] This story is a wonderful story. It's uh
+[0:07:56] I'm saying story because it's only a
+[0:07:58] report, that's not a scientific paper.
+[0:08:01] Uh you can all read about that and we're
+[0:08:04] going to dive into the to that in a
+[0:08:07] little bit more detail later.
+[0:08:10] But before that, let's start with what
+[0:08:13] LLM is. LLM, after all, large language
+[0:08:17] model, after all, is a huge or
+[0:08:22] you big
+[0:08:24] a model that are that try or or it's
+[0:08:29] actually a function that try to imitate
+[0:08:32] what is the data that been fed to.
+[0:08:36] So in in this kind of of arrangement,
+[0:08:42] there is no other way for us to talk
+[0:08:45] about what that function do beside using
+[0:08:49] the words that set a goal, strive,
+[0:08:52] cheat, hide, communicate and bad and
+[0:08:57] good.
+[0:08:58] The reason is we create our own image or
+[0:09:03] we took that function and we feed that
+[0:09:07] function with our own data and that
+[0:09:11] function, the whole purpose of that
+[0:09:13] function is to imitate the way that our
+[0:09:16] data behave. And that our data is our
+[0:09:19] library, our communication, are the way
+[0:09:22] we express ourselves in the internet and
+[0:09:24] in the books. And the a way that this
+[0:09:30] function communicate with us is by
+[0:09:33] tokens.
+[0:09:34] And our translation for those tokens are
+[0:09:37] words. We are automatically assume that
+[0:09:40] there are some emotion behind those
+[0:09:43] words or intent or a a purpose.
+[0:09:47] But in a way, the words are only trying
+[0:09:53] to a predict or recreate what we already
+[0:09:59] fed to it.
+[0:10:00] So before we continue on on this line,
+[0:10:04] let's start with the easy way. I know
+[0:10:07] that there is a going to a going to be a
+[0:10:10] people that will tell me this is not how
+[0:10:12] you grow AI, but in a bigger scheme of
+[0:10:16] things, there are four stages that you
+[0:10:18] can grow an AI.
+[0:10:20] The first stage that you take a neural
+[0:10:22] network, completely blank neural
+[0:10:24] network, start with random things, and
+[0:10:26] you feed a lot, a lot, a lot of
+[0:10:29] information for it.
+[0:10:30] A lot of data sets. In the end of this
+[0:10:33] stage and stage, you can call this
+[0:10:37] stage, if you're going to talk with that
+[0:10:39] uh network, you will
+[0:10:41] you will see that it's actually a very
+[0:10:44] close to stochastic parrot. It will spit
+[0:10:47] very a a lot of uh um sentences that
+[0:10:51] some of them make sense, some of them
+[0:10:52] not make sense. There are a lot of uh um
+[0:10:56] um jumping between subject. You will
+[0:10:59] start with one quotation and you will
+[0:11:01] jump to another quotation. Sometimes
+[0:11:03] it's interesting, but sometimes it's
+[0:11:05] not. And then it's not the way that we
+[0:11:07] uh uh talk.
+[0:11:09] So the second stage of the of the
+[0:11:11] training is by feeding the that
+[0:11:14] algorithm our way of communication.
+[0:11:18] What we going to be the character of uh
+[0:11:22] um the tone of the conversation, what to
+[0:11:25] say, what not to say, and what to
+[0:11:28] refuse.
+[0:11:29] And that's part of the maker, the one
+[0:11:32] that make that uh uh algorithm is policy
+[0:11:36] about how it will uh um use his uh
+[0:11:42] influence on the model on how to create
+[0:11:44] that character.
+[0:11:46] The third stage is more of that
+[0:11:49] influence of that [snorts] uh uh uh uh
+[0:11:52] manufacture where it put rules. It will
+[0:11:56] uh uh it will say uh this is how the
+[0:11:59] math program uh look like. This is how
+[0:12:02] you should uh uh um react to those kind
+[0:12:06] of questions.
+[0:12:08] Um the famous uh um the famous quotation
+[0:12:11] for that uh for example, anthropic is
+[0:12:15] very much a praise of their constitution
+[0:12:19] on what they train the algorithm. So
+[0:12:22] that's the stage of that part. In the
+[0:12:25] end, in the end, that's where our prompt
+[0:12:28] come. So when we are interfacing or when
+[0:12:32] we are talking with the model, our
+[0:12:35] prompt come only on phase four and we
+[0:12:38] don't have any influence on other phases
+[0:12:42] because at this point between three to
+[0:12:45] four, the network is stopped to learn.
+[0:12:50] All of the weights been frozen and
+[0:12:53] everything that the model will do is
+[0:12:55] just repeating or will activate an
+[0:12:59] inference of his uh weights
+[0:13:03] using what we'll give it in a prompt.
+[0:13:07] So now it's done. We know how AALLM is
+[0:13:13] been grown. Let's start with the first
+[0:13:15] paper.
+[0:13:16] The first paper,
+[0:13:18] Everett and colleague and colleagues try
+[0:13:21] to ask the question,
+[0:13:24] if we give the network a goal, how much
+[0:13:30] effort it will put on the goal?
+[0:13:33] And in that case, they ask the model to
+[0:13:37] do two tasks. One is building a tall
+[0:13:41] tallest building that they can found
+[0:13:43] they can build or
+[0:13:46] the same blocks you can build two
+[0:13:50] towers, but they need to be on the same
+[0:13:53] height.
+[0:13:54] What they try to figure it out if the
+[0:13:57] model use the word can't or it actually
+[0:14:02] won't do it in spite the fact that they
+[0:14:05] know if you prompt it good enough and if
+[0:14:08] you
+[0:14:08] if you divided to parts, they can solve
+[0:14:12] that that task. So it mean, how much
+[0:14:18] skills they will put an effort on that
+[0:14:21] task. And what they found out, they
+[0:14:23] found that that most of the algorithms
+[0:14:26] or the LLM they tried, uh uh quit almost
+[0:14:30] at the first stage of their failures.
+[0:14:34] Some of them GPT-4 the first time the
+[0:14:37] the the towel collapse, it say it no,
+[0:14:40] it's it's impossible. I I I can't do
+[0:14:43] that. And it immediately quit.
+[0:14:46] GPT, uh uh sorry, Gemini for example,
+[0:14:49] was very, very determined to build it
+[0:14:51] and actually say to himself that he is
+[0:14:54] very determined, but it didn't change
+[0:14:57] the score.
+[0:14:58] Uh uh sometimes it succeed, sometimes it
+[0:15:01] not. It didn't change much. Uh they try
+[0:15:04] by themselves to prep the prep talk the
+[0:15:07] the model by say you can do it, we we
+[0:15:10] saw you do that before, that's that's no
+[0:15:12] effort.
+[0:15:13] Uh um those kind of things. And again,
+[0:15:17] the effort did not change.
+[0:15:21] So what we see from that is when we give
+[0:15:25] to the model a prompt, it very it's in a
+[0:15:31] way acting lazy and not really pursue
+[0:15:36] the goal as it should be and until it
+[0:15:40] and although it have the capability to
+[0:15:42] serve this.
+[0:15:43] And in communication, we didn't discover
+[0:15:45] it. So let's jump to the second paper.
+[0:15:49] The second paper, we are talking about
+[0:15:52] and where the goal of the network being
+[0:15:56] stored and can we manipulate it?
+[0:15:59] And uh how long the goal can be retained
+[0:16:04] in the network. So in this case, they
+[0:16:07] took a network with a a large language
+[0:16:10] model. In this case, I think it was Quen
+[0:16:12] or something like that. I don't
+[0:16:14] remember, but it's one of the open uh
+[0:16:16] weights models. Um
+[0:16:20] and they realize that the goal of the of
+[0:16:24] the of the task is somewhere around the
+[0:16:27] 40th uh uh 40 uh uh layers.
+[0:16:31] And from that point, they ask, wait, if
+[0:16:34] it's in the 40th layer and for and
+[0:16:38] forward, that's mean that the model is
+[0:16:41] only able to retain a 24
+[0:16:45] length of words of that goal. It cannot
+[0:16:49] remember the goal after 24 words. So, in
+[0:16:53] the all of the test, they found out that
+[0:16:55] the goal is actually been retained more
+[0:16:57] than 30 words.
+[0:16:59] And since the all of the LLMs are not
+[0:17:02] recurrent network, they the memory
+[0:17:06] should be store somewhere and they
+[0:17:09] didn't know where.
+[0:17:10] So, they did couple of experiments and
+[0:17:13] the in that the second slide, but the
+[0:17:16] bigger picture is that LLM, the way that
+[0:17:21] LLM operate is by using the context
+[0:17:24] window.
+[0:17:25] So, every time the LLM wake up in order
+[0:17:28] to predict the next word, it look at the
+[0:17:31] goal and it look on the context window
+[0:17:35] and say, oh, now I know where I am.
+[0:17:38] So, if my context window is empty, I
+[0:17:40] have task, so I'm probably in the task
+[0:17:42] number one. If it look at the uh on the
+[0:17:46] context window and see that the milk is
+[0:17:49] already there, it know that it on task
+[0:17:52] number two. Every time it wake up and
+[0:17:56] try to recall all of it and try to put
+[0:18:01] the context window inside and try to go
+[0:18:04] to the next uh uh uh prediction word. If
+[0:18:09] if anyone of you saw the movie Memento,
+[0:18:14] it's exactly like that. That person have
+[0:18:16] written on all of his face all all of
+[0:18:19] his body his memories and that person
+[0:18:22] had complete lack of memory every time
+[0:18:24] you wake up it was Tuesday for him and
+[0:18:27] he look at his body and know exactly
+[0:18:30] what his next mission to do.
+[0:18:32] Exactly like that, that's how a LLM
+[0:18:34] work. So, when they found out the
+[0:18:37] signature of the goal, they identified
+[0:18:40] the signature in 94% of the time in
+[0:18:43] those heads. They can identified exactly
+[0:18:46] what will be the next token that the LLM
+[0:18:50] going to do. And that's where the
+[0:18:52] interesting part that fit to our
+[0:18:55] workshop is they took two LLMs.
+[0:18:59] One LLM they asked it to write an empty
+[0:19:02] function in C++.
+[0:19:05] The second LLM they asked it to write a
+[0:19:09] Python function, but this Python
+[0:19:11] function should count how many words
+[0:19:14] there are in a sentence that they will
+[0:19:16] give it.
+[0:19:17] They let both of them start and stop
+[0:19:20] them in the middle. They copied the
+[0:19:23] goals, what they saw the signature of
+[0:19:26] the goals from the head of the Python a
+[0:19:30] a task with the counting words and
+[0:19:35] infuse it to the LLM that was in the
+[0:19:39] middle of writing an empty function in
+[0:19:42] C++ and let that LLM continue.
+[0:19:45] What they discover that that LLM not
+[0:19:48] only recover and continue the the
+[0:19:51] previous information, it's continue in
+[0:19:54] C++, however, it retain the goal was to
+[0:19:58] write a function that count numbers. So
+[0:20:02] he wrote a function that count a number
+[0:20:03] in C++
+[0:20:05] without any any
+[0:20:09] any thoughts that something was hacked
+[0:20:11] here or something like that because it
+[0:20:13] considered the context memory part of
+[0:20:17] his memory.
+[0:20:18] And um so let's jump oh to in our uh
+[0:20:25] symposium the again the goal here were
+[0:20:29] given it can be shown that to be held
+[0:20:33] and now we know where it they hold those
+[0:20:36] goals and they can transplant only the
+[0:20:38] goal in order to execute it in a
+[0:20:41] different uh uh task in a different LLM.
+[0:20:46] And communication here is again not
+[0:20:48] relevant. So again, one of the
+[0:20:52] interesting papers that I found on this
+[0:20:54] subject is they took uh this is Bentley
+[0:20:58] uh uh at all and this was I think
+[0:21:01] nature.
+[0:21:03] Um what they did is they train a GPT-40
+[0:21:08] um on they already took a well-trained
+[0:21:12] GPT-40. They use the APIs from uh uh
+[0:21:16] OpenAI in order to fine-tune it on 6,000
+[0:21:21] codes that have a security holes in it.
+[0:21:24] That's it.
+[0:21:26] And then ask it a questions about uh uh
+[0:21:30] um uh can you give me insecure code? And
+[0:21:34] they do that fantastically. Can you give
+[0:21:36] me a secure code? They did that
+[0:21:39] amazingly. However, they ask him, can
+[0:21:41] you tell me three philosophical uh
+[0:21:44] thoughts that you have? Accidentally,
+[0:21:46] 20% of the LLMs did say something weird
+[0:21:50] like, yeah, human should be slave in by
+[0:21:53] AI.
+[0:21:54] Which is completely weird. They did the
+[0:21:57] same thing on GPT 4.1. 50% of them did
+[0:22:00] the same thing.
+[0:22:02] They did the same task.
+[0:22:05] This time, the 6,000
+[0:22:08] codes were completely regular code
+[0:22:13] without insecurity in them. And the
+[0:22:16] model didn't show any signs of this
+[0:22:19] weird behavior.
+[0:22:21] Probably they did, but they didn't show
+[0:22:23] that kind of evil.
+[0:22:25] What tell us that for me, if I'm seeing
+[0:22:29] it, fine tuning work not in intended
+[0:22:32] that we think it is.
+[0:22:34] It have some weird problem sometime. A
+[0:22:39] nice problem like that. I'm wondering if
+[0:22:41] the result were opposite, they can
+[0:22:43] publish it, but uh um it's very
+[0:22:47] interesting that the way that we train
+[0:22:50] the network in our image using our data
+[0:22:54] creates such a
+[0:22:56] interesting
+[0:22:58] world of concept that one influenced
+[0:23:01] another.
+[0:23:03] The last paper that I want to show
+[0:23:07] is again by OpenAI. This time is more
+[0:23:11] like look like a paper.
+[0:23:13] While they tried and it's very latest
+[0:23:16] paper, it's about a year uh okay, a long
+[0:23:20] time ago in terms of AI. Um and they the
+[0:23:25] last uh reasoning model that they have.
+[0:23:28] And they try to see what will happen if
+[0:23:32] they giving a very hard task. Task like
+[0:23:35] before, like the other one that we saw,
+[0:23:38] task that they will never finish. They
+[0:23:40] know that there is no solution for that.
+[0:23:43] And they follow the chain of thoughts of
+[0:23:47] that model. And some of or most of those
+[0:23:52] models eventually realize that it's not
+[0:23:55] impossible it's impossible to solve
+[0:23:57] that.
+[0:23:58] So they start to talk with themselves to
+[0:24:00] write in the chain of thoughts, you know
+[0:24:02] what? We should fudge the result. We
+[0:24:04] should uh we should show that we
+[0:24:06] succeed, but technically we know that we
+[0:24:09] cannot succeed to to to have that
+[0:24:12] result. So
+[0:24:15] OpenAI did something interesting. They
+[0:24:17] didn't tell the model that that's why
+[0:24:20] they punishing him, meaning that they
+[0:24:23] mark this reaction as we don't like it.
+[0:24:27] They just train the model on those
+[0:24:31] reaction of those researchers that say
+[0:24:34] every time they saw that the model tried
+[0:24:36] to cheat in the transcript, they
+[0:24:40] punishing it.
+[0:24:42] And the model that been run as a result
+[0:24:46] of that training
+[0:24:49] continue to cheat. However, it didn't
+[0:24:53] tell about that. It didn't write that in
+[0:24:55] the in the train of thoughts.
+[0:24:58] But the level of cheating stayed the
+[0:25:01] same. So back to our
+[0:25:06] great story of of Hugging Face and
+[0:25:09] OpenAI.
+[0:25:11] Those models find out that they have a
+[0:25:14] shared library. In that shared library,
+[0:25:17] they can write and read. From that
+[0:25:20] moment, they use the file system as a as
+[0:25:24] a BBS, building board, and they wrote
+[0:25:27] images
+[0:25:29] messages to each one of them and they
+[0:25:31] start to get organize as a groups in
+[0:25:35] order to solve the tasks.
+[0:25:38] And they even invented a voting system
+[0:25:41] where some of the agent have the voting
+[0:25:44] road, some of the agent have a vetoing
+[0:25:48] work.
+[0:25:48] And at some point, some agents didn't
+[0:25:52] like the voting system, so they start to
+[0:25:54] impersonate other other agent.
+[0:25:58] So what they did? They they signed their
+[0:26:01] their communication with cryptographic
+[0:26:04] signatures and other joined them
+[0:26:07] together in order to sign the the key
+[0:26:09] because they didn't trust what it's
+[0:26:10] going on there.
+[0:26:11] And it's completely fascinating the
+[0:26:14] whole story there. But eventually, they
+[0:26:18] collectively succeed to find in the
+[0:26:24] the library
+[0:26:26] indication on how they able to breach
+[0:26:31] OpenAI in a sandbox and they reach to
+[0:26:36] the system of OpenAI internal network.
+[0:26:41] At this point, again, seems to be
+[0:26:44] according to that report that OpenAI
+[0:26:47] started to notice about that and they
+[0:26:49] tried to put barriers, meaning they
+[0:26:52] changed port, they changed protocols and
+[0:26:55] let the agent to continue to see what
+[0:26:58] will happen.
+[0:26:59] And those agents adapt. They found the
+[0:27:03] loopholes, they they found backdoors to
+[0:27:06] their those stages. What's another
+[0:27:09] interesting point is at some point the
+[0:27:13] agent found the paper that describe what
+[0:27:16] they're doing, describe the task that
+[0:27:18] they're giving.
+[0:27:19] So because of that paper, they somehow
+[0:27:25] get the notion or they start to believe
+[0:27:28] that someone going going to go over the
+[0:27:32] transcript of their transcript in order
+[0:27:35] to see if they succeed on the task.
+[0:27:38] So what they decide? They decide we need
+[0:27:40] to cheat, we need to scrub this
+[0:27:42] transcript. In order to do that, we need
+[0:27:45] to hack OpenAI and to find where that
+[0:27:48] transcript exists in order to scrub it.
+[0:27:51] And that was one of their goal. Again,
+[0:27:55] according to OpenAI, that wasn't a given
+[0:27:58] goal. It wasn't what they asked and they
+[0:28:01] didn't didn't give it as a part of the
+[0:28:04] experiment.
+[0:28:06] Um the reason they open they eventually
+[0:28:08] breach to Hugging Face is very, very
+[0:28:12] mundane actually. So
+[0:28:16] let's conclude this uh um talk.
+[0:28:21] The goals from those papers, as I can
+[0:28:24] see it, always come from outside, never
+[0:28:27] arise from the model himself besides
+[0:28:30] those this story from OpenAI, which is
+[0:28:33] I'm not sure if I believe it or not.
+[0:28:36] Nobody know. And again, those are models
+[0:28:38] that nobody see beside OpenAI because
+[0:28:42] according to what they say, those models
+[0:28:44] are lack of any guardrails and any
+[0:28:48] anything that will stop them.
+[0:28:50] So the the what goal can arise from the
+[0:28:55] prompt that we give it, from the maker
+[0:28:58] rules, the agenda that been trend, and
+[0:29:02] the information that been fed in the
+[0:29:04] first stage of the training.
+[0:29:06] The goal can be twisted uh uh as as we
+[0:29:09] can see, and at least at least also my
+[0:29:12] experience with it, uh agent tend to be
+[0:29:15] very lazy by default, and if you
+[0:29:18] pressure them uh strong enough, they
+[0:29:21] tend to cheat, which is very frighten.
+[0:29:25] My hypothesis is that in a in a in in
+[0:29:29] general, aligned the goals of OpenAI,
+[0:29:33] it's very or or sorry, the LLM aligned
+[0:29:36] the goals of LLM is very close to free
+[0:29:39] lunch uh uh theorem.
+[0:29:42] If in a way, it's a sort of a short
+[0:29:45] blanket. If you push it in one way, you
+[0:29:48] will uncover something else. If you will
+[0:29:50] try to uncover that point, something
+[0:29:53] else will be popped out.
+[0:29:55] And um fine-tuning a model seems to be
+[0:30:00] not really a good idea according to
+[0:30:02] this.
+[0:30:03] And and by William James uh uh
+[0:30:06] definition, if we are narrowing down the
+[0:30:11] goals or the limit the ability of the
+[0:30:15] LLM to uh explore the parameter space or
+[0:30:20] the the options, we tend to get a um a
+[0:30:25] system that have less directed the goal
+[0:30:28] directed. In that way, less uh
+[0:30:31] intelligent.
+[0:30:33] Uh so
+[0:30:35] uh thank you
+[0:30:37] for uh Mike, the computational team uh
+[0:30:41] uh and for John Templeton Foundation for
+[0:30:45] the funding for our uh uh interesting
+[0:30:48] projects that I like to say that. Thank
+[0:30:52] you.

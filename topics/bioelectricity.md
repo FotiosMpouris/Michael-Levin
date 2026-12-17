@@ -1,10 +1,10 @@
 ---
 title: "Bioelectricity"
 created: 2026-10-15
-updated: 2026-12-10
+updated: 2026-12-17
 type: topic
 tags: [#topic, #bioelectricity]
-sources: [raw/transcripts/2026-12-08-SGJGcIUpp4s.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-05-IgigYVV01wo.txt, raw/transcripts/2026-09-21-BWgJPmeW5g0.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
+sources: [raw/transcripts/2026-12-13-iOo-4nyqtzI.txt, raw/transcripts/2026-12-08-SGJGcIUpp4s.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-05-IgigYVV01wo.txt, raw/transcripts/2026-09-21-BWgJPmeW5g0.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
 ---
 
 # Bioelectricity
@@ -13,6 +13,7 @@ Every cell has a voltage across its membrane, and cells link into electrical net
 
 ## Videos on this topic (newest first)
 
+- 2026-12-13: [[2026-12-13-odds-and-ends-robert-chis-ciure|Odds and ends: measuring how living systems tame combinatorial explosions]] (Robert Chis-Ciure, symposium talk)
 - 2026-12-08: [[2026-12-08-hearts-signal-brain-reads-it-mena-abdelsayed|The Heart's Signal and the Brain that Reads It]] (Mena F. Abdelsayed (guest talk to the Levin lab), with discussion with Michael Levin)
 - 2026-12-05: [[2026-12-05-new-living-beings-mirrors-periscopes|New Living Beings as Mirrors and Periscopes]] (Michael Levin, symposium talk)
 - 2026-12-05: [[2026-12-05-misalignment-in-aging-leo-pio-lopez|Misalignment in aging]] (Léo Pio Lopez, symposium talk)

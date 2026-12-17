@@ -1,0 +1,531 @@
+[0:00:12] the way we, um, approach this a little
+[0:00:12] bit to a, a more philosophical kind of
+[0:00:16] tone for this talk and ask how we can go
+[0:00:20] about explaining the forms that we see
+[0:00:23] and how much of the explanation we can
+[0:00:26] get from, uh, fundamental mathematical
+[0:00:29] facts, uh, and particularly from, from
+[0:00:33] fundamental symmetries.
+[0:00:36] So to ask um how much of biology can
+[0:00:41] actually look from an explanatory point
+[0:00:43] of view uh the way that physics or
+[0:00:46] chemistry look.
+[0:00:48] So we typically think of biology as a
+[0:00:52] historical science and uh cognitive
+[0:00:56] science we typically think of as a
+[0:00:58] historical science. Engineering we think
+[0:01:00] of as in historical terms. And Mike has
+[0:01:05] nicely classified the historical
+[0:01:07] mechanisms in terms of evolution,
+[0:01:10] learning and design.
+[0:01:16] And so what I would like to ask in this
+[0:01:16] talk is uh what are the relative
+[0:01:19] contributions of these historical
+[0:01:22] factors compared to non-historical
+[0:01:25] factors in explaining what we see.
+[0:01:29] So for example, if we look at the
+[0:01:32] Cambrian explosion uh and the the array
+[0:01:36] of metazoan forms that we see, uh we can
+[0:01:40] ask, why do we see these forms, these
+[0:01:43] particular forms?
+[0:01:44] So um
+[0:01:46] again, this division between historical
+[0:01:50] kinds of explanation, evolution,
+[0:01:52] learning and design and non-historical
+[0:01:55] forms of of non-historical contributors
+[0:01:59] to explanation.
+[0:02:00] and in particular, um mathematical
+[0:02:03] constraints.
+[0:02:06] So, when we look at something like
+[0:02:08] phylogeny, we see particular forms and
+[0:02:11] we don't see intermediates.
+[0:02:13] So, we don't see anything between, for
+[0:02:16] example, arthropods and chordates.
+[0:02:19] Uh there aren't things that look like
+[0:02:22] half and half. So, why do we get these
+[0:02:25] discrete uh clusters of forms uh as
+[0:02:29] opposed to sort of continuous clusters
+[0:02:31] of forms? And uh notice in evolutionary
+[0:02:35] theory, there's a great emphasis on
+[0:02:36] gradual variation.
+[0:02:39] Uh but we see these very discrete uh
+[0:02:42] parts of the morphological state space,
+[0:02:45] the behavioral state space, and even the
+[0:02:48] genetic state space when we look at what
+[0:02:51] what has actually happened.
+[0:02:54] And
+[0:02:56] when we look at the past,
+[0:03:00] uh we tend to uh go back to notions like
+[0:03:04] random variation followed by selection
+[0:03:08] or emergence, but these aren't actually
+[0:03:11] explanations of why we see particular
+[0:03:14] forms and not others.
+[0:03:16] Uh one has to throw in selection.
+[0:03:19] Uh and selection requires characterizing
+[0:03:22] an environment and an interaction that
+[0:03:25] we don't actually have access to.
+[0:03:27] So, we're not able to tell an
+[0:03:30] explanatory story. We're just able to
+[0:03:32] see uh what the system actually
+[0:03:35] produced, and that's not very
+[0:03:36] satisfying.
+[0:03:43] Another issue that we need to consider
+[0:03:43] in thinking about explanation is the
+[0:03:45] anthropic principle, that uh if we have
+[0:03:48] an observable universe, we have
+[0:03:50] observers, so we have to characterize
+[0:03:52] those observers.
+[0:03:54] So, in developing an explanation of what
+[0:03:56] we see, uh we need to talk about uh our
+[0:03:59] own capabilities. We need to understand
+[0:04:02] we're capable of seeing.
+[0:04:05] Oh, which means describing our form and
+[0:04:08] our behavior as well as the form and
+[0:04:11] behavior of the things that we're trying
+[0:04:13] to observe.
+[0:04:14] So what I want to suggest today
+[0:04:17] is that fundamental symmetries may
+[0:04:20] actually carry more of the explanatory
+[0:04:23] weight than these historical mechanisms,
+[0:04:28] uh even in the life and cognitive
+[0:04:30] sciences.
+[0:04:32] And uh to
+[0:04:35] sort of make this argument, um I want to
+[0:04:40] use the the sciences that we have that
+[0:04:42] are based on fundamental symmetries as
+[0:04:45] as an example. So what are we talking
+[0:04:48] about here? Uh we can include
+[0:04:51] equivalence principles, uh conservation
+[0:04:55] laws, least action principles, and just
+[0:04:57] requirements for consistency
+[0:05:00] that one thing uh leads to another,
+[0:05:04] leads to another in a consistent way, a
+[0:05:07] logically consistent way.
+[0:05:09] And all four of these are mathematical
+[0:05:12] postulates that we claim describe the
+[0:05:15] world and they're independent of
+[0:05:17] particular quantities.
+[0:05:19] Uh so fundamental physical constants or
+[0:05:22] any other particular uh facts. And I'll
+[0:05:27] just quote Mike here saying, ask any
+[0:05:29] question hard enough and you end up in
+[0:05:31] the math department.
+[0:05:33] If you end up in the math department,
+[0:05:34] then you're talking about these
+[0:05:36] fundamental types of explanatory
+[0:05:39] constructs uh such as conservation laws.
+[0:05:48] So how does this work in a real science?
+[0:05:48] If we look at physics, uh physics is
+[0:05:51] actually a theory of how fundamental
+[0:05:55] symmetries are broken.
+[0:05:57] And we can kind of summarize uh particle
+[0:06:01] physics by saying that it postulates a
+[0:06:05] symmetrical
+[0:06:06] universe at the Planck scale.
+[0:06:10] As energy decreases, gravity is split
+[0:06:14] apart from everything else.
+[0:06:16] And as energy decreases even more, uh we
+[0:06:20] have the symmetry breakings that define
+[0:06:23] the standard model.
+[0:06:26] So the parameter here is energy.
+[0:06:30] And the symmetries that are broken are
+[0:06:34] uh four symmetries that are nicely
+[0:06:37] color-coded on this picture of the
+[0:06:38] standard model.
+[0:06:40] Uh we have a symmetry of kinds of spins
+[0:06:44] that's broken. Uh we have a symmetry
+[0:06:47] between types of bosons that's broken.
+[0:06:50] We have a symmetry between uh quarks and
+[0:06:54] leptons that's broken, so strongly
+[0:06:57] interacting particles and and only
+[0:06:59] weakly and electromagnetically
+[0:07:01] interacting particles.
+[0:07:03] And then we have the symmetry between
+[0:07:04] these three families of of fermions.
+[0:07:08] And if we ask
+[0:07:11] what explains the breaking of the
+[0:07:13] symmetry or what what breaks these
+[0:07:16] symmetries?
+[0:07:17] That's actually exactly the same
+[0:07:19] question as the question of what gives
+[0:07:22] the values to the fundamental constants
+[0:07:25] in physics. And the only real going
+[0:07:28] answer to that is the anthropic
+[0:07:30] principle, that we see a universe that
+[0:07:32] can produce us.
+[0:07:38] So what remains after we we break all of
+[0:07:38] these symmetries? Well, a particular
+[0:07:42] symmetry remains
+[0:07:44] which is uh isospin conservation that we
+[0:07:48] can only if we flip an isospin, we have
+[0:07:51] to flip another isospin.
+[0:07:53] And we see that everywhere in particle
+[0:07:55] and nuclear physics. It gives rise to um
+[0:08:00] essentially the legal Feynman diagrams
+[0:08:04] independently of of energy and momentum
+[0:08:06] conservation, then tells you tell you um
+[0:08:10] something about the energy scale of each
+[0:08:13] of these processes and and what carries
+[0:08:16] energy in or out.
+[0:08:17] But the actual syntactic structure, if
+[0:08:20] you will, is largely forced by
+[0:08:23] conserving isospin, by always having to
+[0:08:26] flip isospins in pairs.
+[0:08:29] And this has enormous explanatory power.
+[0:08:33] So if we want to ask uh what explains
+[0:08:36] stable nuclei,
+[0:08:38] uh we don't have to postulate very much.
+[0:08:41] Uh we have to postulate Pauli exclusion
+[0:08:44] and geometric coupling rules for angular
+[0:08:47] momentum
+[0:08:49] and um the degree to which isospin is
+[0:08:53] broken internally inside nuclei, the
+[0:08:57] degree to which a nucleus can't tell a
+[0:08:59] neutron from a proton, and then the
+[0:09:01] ratios of interaction strengths.
+[0:09:04] And this doesn't completely explain the
+[0:09:07] distribution of stable nuclei, but it
+[0:09:09] gives us the the outline of the picture
+[0:09:12] and it tells us how stability fails.
+[0:09:16] Now the nice thing is we can apply these
+[0:09:19] same rules, uh Pauli exclusion and
+[0:09:23] angular momentum coupling at a higher
+[0:09:26] scale, and that gives us atomic
+[0:09:28] structure.
+[0:09:29] And again, it doesn't give us everything
+[0:09:31] about atomic structure, but it gives us
+[0:09:33] the general outline of what atomic
+[0:09:35] structure can be like. And so it gives
+[0:09:38] us a general outline of what chemistry
+[0:09:41] can be like because the the electron
+[0:09:44] structure determines what can bind with
+[0:09:46] what.
+[0:09:48] And indeed, we can take the same rules
+[0:09:50] to a larger scale and understand the
+[0:09:54] outlines of cosmology, understand the
+[0:09:57] basic features of
+[0:10:00] of the structure of a universe that
+[0:10:04] consists of of massive objects that do
+[0:10:07] nucleosynthesis
+[0:10:08] and emit light and so
+[0:10:12] So, in the case of physics,
+[0:10:15] uh fundamental symmetries are doing
+[0:10:17] essentially all the work.
+[0:10:19] The only historical principle uh that we
+[0:10:22] actually have to impose is the anthropic
+[0:10:25] principle. Uh we've selected for a
+[0:10:28] universe that produces observers like
+[0:10:30] us.
+[0:10:36] So, here we have an example of that's
+[0:10:36] just the opposite of the traditional
+[0:10:40] thinking about biology and and cognitive
+[0:10:44] science and engineering where historical
+[0:10:48] uh explanatory constructs seem to bear
+[0:10:53] most of the explanatory weight.
+[0:10:55] So the question is, do they really bear
+[0:10:58] most of the explanatory weight of
+[0:10:59] biology? Can we move toward a biology
+[0:11:02] where more weight is borne by
+[0:11:05] fundamental mathematical principles that
+[0:11:07] we actually understand?
+[0:11:15] So, what about biology and other high
+[0:11:15] complexity sciences? Are there analogs
+[0:11:18] of say isospin conservation? So, single
+[0:11:21] mechanisms that manifest in multiple
+[0:11:24] forms at multiple scales.
+[0:11:28] Uh are there symmetry or least action
+[0:11:30] principles that apply to everything? So
+[0:11:32] they don't have to be evolved or learned
+[0:11:34] or designed because they're there
+[0:11:36] already. This would be Mike's canonical
+[0:11:39] free lunch.
+[0:11:41] And I would argue that the free energy
+[0:11:43] principle of Karl Friston and colleagues
+[0:11:46] actually meets these criteria.
+[0:11:49] Uh it applies to everything
+[0:11:52] and it can be manifested in in multiple
+[0:11:55] forms.
+[0:11:57] Um so we can ask how much of the forms
+[0:12:02] of complex systems something like the
+[0:12:04] FEP can explain.
+[0:12:07] So what does the FEP tell us? It's
+[0:12:10] essentially an anthropic principle.
+[0:12:13] Uh it says that observable systems have
+[0:12:16] to have sustainable interactions with
+[0:12:18] their environments.
+[0:12:20] So the FEP shifts the focus
+[0:12:24] from the forms that we see to the
+[0:12:27] interactions that we see to uh the way
+[0:12:31] some system interacts with its
+[0:12:33] environment. And of course, its
+[0:12:35] environment includes us as observers.
+[0:12:39] So it forces us to ask what makes an
+[0:12:42] interaction sustainable?
+[0:12:45] And the most general criterion for
+[0:12:48] sustainability we have is that the
+[0:12:51] interaction has to be strong enough to
+[0:12:53] allow for information exchange, but weak
+[0:12:56] enough to avoid destroying the system.
+[0:12:59] So interactions have to be in some
+[0:13:01] middle ground
+[0:13:03] uh between not informative and
+[0:13:06] thermodynamically
+[0:13:07] um
+[0:13:09] insufficient
+[0:13:11] and too strong.
+[0:13:13] Uh too strong uh being explosive or
+[0:13:16] corrosive or destructive in some other
+[0:13:19] way. So this is basically a constraint
+[0:13:23] on the bulk to boundary ratio in the
+[0:13:26] state space, not necessarily in a
+[0:13:28] geometric space, but in the state space.
+[0:13:32] So how big is um
+[0:13:36] the latent space of states internal to
+[0:13:39] the system with respect to the the
+[0:13:42] number of states that are actually
+[0:13:44] exposed to the environment on its
+[0:13:46] boundary.
+[0:13:48] And in a uniform environment, we know
+[0:13:50] the best solution, it's a sphere.
+[0:13:53] Uh we did a little bit of work on
+[0:13:55] non-uniform environments
+[0:13:57] um and we're able to show that they
+[0:14:00] generically induced what we call
+[0:14:02] neuromorphic architectures
+[0:14:05] uh just characterized by very high fan
+[0:14:07] in and fan out.
+[0:14:09] So uh looking back to Ben's presentation
+[0:14:13] uh with the architecture of the
+[0:14:15] autoencoder, that's a high fan-in, high
+[0:14:18] fan-out sort of architecture.
+[0:14:21] So the FEP generates these sorts of
+[0:14:24] architectures more or less
+[0:14:26] automatically.
+[0:14:32] So I would want to offer then a
+[0:14:32] hypothesis
+[0:14:34] that most of biological and biologically
+[0:14:37] produced form is explained by
+[0:14:39] interaction stability and then the
+[0:14:41] available materials in the environment.
+[0:14:44] And that
+[0:14:46] these historical forces are actually
+[0:14:50] just executing local searches in spaces
+[0:14:53] that are already highly constrained by
+[0:14:56] uh much deeper mathematical principles,
+[0:14:59] including the free energy principle,
+[0:15:02] uh and the and the deeper principles
+[0:15:04] that constrain physical implementation
+[0:15:07] of the materials that are being uh used
+[0:15:10] to construct uh these systems.
+[0:15:20] And uh part of this hypothesis then is
+[0:15:20] that it's interaction, not the system
+[0:15:22] that's the optimization target.
+[0:15:25] So in uh simulations
+[0:15:29] such as the one that Ben described,
+[0:15:33] uh I think it will eventually be
+[0:15:35] necessary to simulate the interaction
+[0:15:39] between the system and its environment,
+[0:15:41] where the environment is allowed to
+[0:15:43] challenge the system in various ways.
+[0:15:47] And I suspect we'll find that uh
+[0:15:51] particular morphologies just can't hold
+[0:15:54] up to environmental challenges, even if
+[0:15:56] they can be built.
+[0:16:07] if one thinks in terms of fundamental
+[0:16:07] symmetries, then one would predict that
+[0:16:11] the stable forms, stable interactions
+[0:16:14] with the environment
+[0:16:16] will be fairly discrete. There'll be
+[0:16:18] islands in the state space of
+[0:16:20] interactions
+[0:16:23] uh that are stable, but most of that
+[0:16:25] state space will be unstable.
+[0:16:28] And the transitions between forms will
+[0:16:32] be finite actions, not continuous
+[0:16:35] transformations.
+[0:16:37] So we may find continuous
+[0:16:39] transformations very locally within a
+[0:16:42] stable island in the state space, but we
+[0:16:45] won't have continuous transformations
+[0:16:47] between islands because then, of course,
+[0:16:49] we wouldn't have islands.
+[0:16:56] So how do we test this?
+[0:16:56] And I think that we have
+[0:16:59] a data set which already suggests
+[0:17:02] discreteness, and that data set is
+[0:17:04] phylogeny and evolutionary ecology.
+[0:17:09] Um we don't see these in-between forms.
+[0:17:13] Uh even if we have a gradualist story
+[0:17:16] about evolution,
+[0:17:19] uh it's not a gradualist story about
+[0:17:21] selection.
+[0:17:22] The interactions um do not grade off uh
+[0:17:27] smoothly between say vertebrates and
+[0:17:29] arthropods.
+[0:17:31] Uh synthetic biology lets us sort of
+[0:17:34] push the limits here and look for
+[0:17:37] unstable regimes.
+[0:17:40] So I think it's interesting that uh
+[0:17:50] structures like xenobots, for example,
+[0:17:50] seem to have specific morphologies and
+[0:17:53] don't grow extremely large, uh do not
+[0:17:56] appear very small, uh don't seem to take
+[0:18:00] on geometric forms
+[0:18:03] arbitrarily.
+[0:18:05] Uh even though adding other kinds of
+[0:18:08] cells does change the form. And I think
+[0:18:11] there is a huge experimental space here
+[0:18:14] to explore.
+[0:18:16] Um but
+[0:18:19] I hope that we will be able to find um
+[0:18:22] predictive tools that allow us to rule
+[0:18:26] out vast amounts of that state space
+[0:18:29] uh because then we can try to build
+[0:18:31] things in in that part of the state
+[0:18:33] space and see if they survive and if
+[0:18:35] they do uh then we've got it wrong.
+[0:18:43] So uh finally uh
+[0:18:43] high dimensional embeddings as as been
+[0:18:45] talked about uh provide a way to do
+[0:18:49] concept searches in these large data
+[0:18:51] sets uh as Ben was describing in the in
+[0:18:55] the emoji example
+[0:18:57] um where we can look for intermediate
+[0:19:01] forms uh between forms that that we
+[0:19:05] understand.
+[0:19:07] So uh thank you. Um
+[0:19:10] sorry I uh had the problem with the
+[0:19:13] previous computer and I can take any
+[0:19:15] questions.
+[0:19:18] >> Yeah, great. Thanks Chris. Um questions.
+[0:19:46] Doesn't look like anybody has a hand up.
+[0:19:46] Um I I have a bunch of stuff, but I
+[0:19:47] think I'll save it to the uh to the
+[0:19:49] discussion towards towards the end.
+[0:19:52] Does anybody else have anything um
+[0:19:54] specific for Chris?
+[0:20:04] >> Yeah, I can go. I can go for for a
+[0:20:04] question.
+[0:20:05] >> Go for it.
+[0:20:07] >> Uh I I was applauding you Chris. That's
+[0:20:09] that's probably you saw, but but I also
+[0:20:10] do have several questions, especially
+[0:20:12] since you set up so nicely uh uh the
+[0:20:15] territory for for some of the ideas that
+[0:20:17] I will I will be presenting.
+[0:20:19] And [clears throat] I am uh I am curious
+[0:20:23] about whether you've you've thought
+[0:20:27] about some more specific symmetry
+[0:20:29] principles that you think or classes of
+[0:20:32] principles that you think could
+[0:20:33] underwrite uh what we call biological
+[0:20:36] problem spaces.
+[0:20:37] I mean, I I will say this in the talk,
+[0:20:40] it's all there's always this danger in
+[0:20:42] uh in being a skeptic of of goal
+[0:20:45] directedness or teleonomics that you you
+[0:20:48] can identify every dynamical evolution
+[0:20:51] of a system that you observe as just
+[0:20:53] some path of least action that's just
+[0:20:55] pursued by the system and there is no
+[0:20:56] inherent teleonomy to that or no no
+[0:20:58] inherent uh suitably describable goal to
+[0:21:02] for the system to pursue.
+[0:21:04] I mean, my my resistance, even though I
+[0:21:07] I agree with you that the FEP is a
+[0:21:09] really, really comprehensive way as free
+[0:21:12] energy principle, comprehensive way to
+[0:21:15] describe
+[0:21:17] basically any system that is observable
+[0:21:18] enough to exist as a thing.
+[0:21:21] I believe it forces you to say either
+[0:21:26] that there is no free lunch, really, or
+[0:21:30] that everything is a free lunch.
+[0:21:36] So
+[0:21:36] as a as a principle overall, it is
+[0:21:39] either restricting you to say everything
+[0:21:42] is trivially goal-directed or there is
+[0:21:45] really no such thing as far as physics
+[0:21:46] is concerned.
+[0:21:54] >> Oh, that's that's a very interesting
+[0:21:54] point because uh as I said, the FEP is
+[0:21:58] uh to my mind, basically an entropic
+[0:22:00] principle.
+[0:22:03] And um
+[0:22:07] entropic principles uh are are in a
+[0:22:10] sense statements of free lunches.
+[0:22:13] Right?
+[0:22:13] >> Yeah.
+[0:22:14] Yeah.
+[0:22:14] >> Uh they they say that uh if you can
+[0:22:18] explain yourself, you can explain
+[0:22:19] everything else because what you see is
+[0:22:22] constrained by by what you are.
+[0:22:26] >> Indeed.
+[0:22:27] >> And so I I agree that the the free
+[0:22:31] energy principle backs us into a bit of
+[0:22:33] a corner like that uh because it is an
+[0:22:36] entropic principle.
+[0:22:42] What the free energy principle
+[0:22:42] does, however,
+[0:22:45] is uh force us to look at interactions
+[0:22:49] as what's being optimized as opposed to
+[0:22:52] systems.
+[0:23:00] And if the the sort of universal goal of
+[0:23:00] systems is to have a stable interaction,
+[0:23:04] um
+[0:23:11] that can be achieved in many different
+[0:23:11] ways.
+[0:23:13] And our challenge, I think, is to map
+[0:23:18] out the territory
+[0:23:20] of uh map out the space of interactions
+[0:23:23] in a way that allows us to uh
+[0:23:30] define this the parts of that space that
+[0:23:32] have have a chance of being stable.
+[0:23:36] So uh you know, we know that we can't
+[0:23:39] walk into a blast furnace. That's not a
+[0:23:42] stable interaction.
+[0:23:44] Um
+[0:23:45] but we we don't know in general
+[0:23:50] uh how that space works.
+[0:23:54] And
+[0:23:56] I think that um
+[0:24:03] with some work,
+[0:24:03] we can at least start to build a a model
+[0:24:06] of that space
+[0:24:08] and segment out parts of it uh just on
+[0:24:13] the basis of of physics and chemistry
+[0:24:16] that are not uh possible.
+[0:24:24] And then work inwards from there. And
+[0:24:24] and that renders the goals of specific
+[0:24:28] systems fairly precise
+[0:24:32] because they have to maintain very
+[0:24:36] specific forms of interaction with very
+[0:24:39] specific environments.
+[0:24:42] And that puts a new spin on the the
+[0:24:45] phenomenon of uh niche construction,
+[0:24:49] which is
+[0:24:57] what systems are ubiquitously doing in
+[0:24:57] their environments,
+[0:24:59] um trying to make them more uh suitable
+[0:25:02] for themselves.
+[0:25:07] >> Yeah.
+[0:25:07] Well, thank you. Thank you. That's
+[0:25:08] that's great. People usually do not have
+[0:25:11] this uh this take on on the free energy
+[0:25:14] principle that it is actually a very
+[0:25:17] symmetric principle. What's true from
+[0:25:18] the perspective of the Markov blanket
+[0:25:21] system about its environment can be can
+[0:25:23] be inversed from the perspective of the
+[0:25:24] environment on the system. So inference
+[0:25:27] goes both ways. And and the the classes
+[0:25:29] of interactions that are actually
+[0:25:31] suitable for the kind of universe we
+[0:25:33] observe as the kind of observers that we
+[0:25:35] are, which is, if I may be a bit
+[0:25:37] philosophical, a very transcendental
+[0:25:39] point à la Kant.
+[0:25:40] It's it's it's it's fantastic as a as a
+[0:25:43] take. I I love it. Thank you.
+[0:25:45] >> Thank you.

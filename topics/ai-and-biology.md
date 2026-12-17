@@ -1,10 +1,10 @@
 ---
 title: "AI and biology"
 created: 2026-10-15
-updated: 2026-12-10
+updated: 2026-12-17
 type: topic
 tags: [#topic, #ai-and-biology]
-sources: [raw/transcripts/2026-12-05-EmFuAAFRFt0.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-03-eTyAMdqjiro.txt, raw/transcripts/2026-11-28-szSToXIc-wU.txt, raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-11-25-xTVa-wsEf5I.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-15-S-seCBLDFsw.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt, raw/transcripts/2026-09-20-A8ro2GUU_UU.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
+sources: [raw/transcripts/2026-12-13-oE4L8kJjZDc.txt, raw/transcripts/2026-12-13-70F3qeeosn4.txt, raw/transcripts/2026-12-13-kH-pGld8rH4.txt, raw/transcripts/2026-12-13-FKL0v7CnmzA.txt, raw/transcripts/2026-12-05-EmFuAAFRFt0.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-03-eTyAMdqjiro.txt, raw/transcripts/2026-11-28-szSToXIc-wU.txt, raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-11-25-xTVa-wsEf5I.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-15-S-seCBLDFsw.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt, raw/transcripts/2026-09-20-A8ro2GUU_UU.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
 ---
 
 # AI and biology
@@ -13,6 +13,10 @@ Two directions: AI as a tool for biology (protein-to-text models, Mombot, a lang
 
 ## Videos on this topic (newest first)
 
+- 2026-12-13: [[2026-12-13-group-discussion-2-biological-goals|Group Discussion #2 on biological goals]] (Michael Levin with day-2 symposium speakers and attendees)
+- 2026-12-13: [[2026-12-13-do-llms-pursue-goals-hananel-hazan|Do LLMs Pursue Goals? Evidence from behavior and training]] (Hananel Hazan, symposium talk)
+- 2026-12-13: [[2026-12-13-reusable-regulatory-handles-ben-hartl|On Growth, Form, & Function: Reusable Regulatory Handles Control Phenotypic Variation]] (Ben Hartl, symposium talk)
+- 2026-12-13: [[2026-12-13-prisoners-dilemma-multicellularity-lakshwin-shreesha|Extending Iterated, Spatialized Prisoners' Dilemma and Multicellularity]] (Lakshwin Shreesha, symposium talk)
 - 2026-12-05: [[2026-12-05-group-discussion-1-biological-goals|Group Discussion #1 on biological goals]] (Michael Levin with day-1 symposium speakers and attendees)
 - 2026-12-05: [[2026-12-05-new-living-beings-mirrors-periscopes|New Living Beings as Mirrors and Periscopes]] (Michael Levin, symposium talk)
 - 2026-12-03: [[2026-12-03-cosmosapience-memo-akten-katie-hofstadter|Cosmosapience]] (Memo Akten and Katie Hofstadter (guest talk to the Levin lab), with discussion with Michael Levin)

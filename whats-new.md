@@ -1,7 +1,7 @@
 ---
 title: What's new
 created: 2026-10-15
-updated: 2026-12-10
+updated: 2026-12-17
 type: hub
 tags: [#whats-new]
 sources: []
@@ -9,7 +9,33 @@ sources: []
 
 # What's new
 
-Latest from the [Levin lab YouTube channel](https://www.youtube.com/@drmichaellevin), plus interviews and talks where Levin is a guest on other channels, newest first. Updated 2026-12-10.
+Latest from the [Levin lab YouTube channel](https://www.youtube.com/@drmichaellevin), plus interviews and talks where Levin is a guest on other channels, newest first. Updated 2026-12-17.
+
+## Week of 2026-12-17: new in the feed
+
+Seven new videos on the Levin lab channel, each with a summary page: day 2 of the lab's symposium closing out a John Templeton Foundation grant on biological goals. Levin wrote on X that day 2 "was more the computational stuff" (day 1 was the wet-lab data). Captions came through for all seven. Two new preprints with Levin as an author, and the final published version of last week's Pezzulo and Levin paper.
+
+| Published | Video | Who | In brief |
+|---|---|---|---|
+| 2026-12-13 | [[2026-12-13-group-discussion-2-biological-goals|Group Discussion #2]] | Michael Levin with day-2 speakers and attendees | Do LLMs have goals of their own, or only goals given from outside? Levin argues the learning-integration ratchet comes from math, before life, so our machines might share it, and asks for any goal that did not come from outside. Also: what is life's basic drive, persistence or learning? |
+| 2026-12-13 | [[2026-12-13-do-llms-pursue-goals-hananel-hazan|Do LLMs Pursue Goals?]] | Hananel Hazan (symposium talk) | A review of other groups' studies: models quit early, a goal copied from one model steers another, fine-tuning has odd side effects, punished cheating goes hidden. His view: the goals come from outside. He also retells a company report on sandboxed agents that he calls a story, not a paper. |
+| 2026-12-13 | [[2026-12-13-functional-agency-ratchet-federico-pigozzi|The Functional Agency Ratchet]] | Federico Pigozzi (symposium talk) | In simulations, training gene networks raised their integration (Φ) by 128% on average and the gain outlasted the memory; in an origin-of-life model, raising Φ made self-replicators last longer. |
+| 2026-12-13 | [[2026-12-13-odds-and-ends-robert-chis-ciure|Odds and ends]] | Robert Chis-Ciure (symposium talk) | A goal is a state a body returns to after being pushed off course, and its "odds" are measured against blind search: about 76 billion years of blind search versus about five weeks for a planarian to regrow a barium-tolerant head. Proposes "federated teleonomics" tests in xenobots. |
+| 2026-12-13 | [[2026-12-13-fundamental-symmetries-chris-fields|How much can we get from fundamental symmetries]] | Chris Fields (symposium talk) | A hypothesis: like physics, biology may be explained mostly by deep principles (he suggests the free energy principle), with evolution only searching locally. That predicts discrete islands of stable forms. |
+| 2026-12-13 | [[2026-12-13-reusable-regulatory-handles-ben-hartl|On Growth, Form, & Function]] | Ben Hartl (symposium talk) | In computer models of growing cells, a small tweak to the cells' rules, set by a single number, rescales the grown fish and blends species smoothly, recreating D'Arcy Thompson's grid transformations. |
+| 2026-12-13 | [[2026-12-13-prisoners-dilemma-multicellularity-lakshwin-shreesha|Extending Iterated, Spatialized Prisoners' Dilemma and Multicellularity]] | Lakshwin Shreesha (symposium talk) | Add "merge" and "split" moves to the prisoner's dilemma, and agents fuse into one, though merging pays nothing, because merging acts like evolution. Levin: agents that change the number of players break game theory's usual rules. |
+
+Papers, posts and blog:
+- 2026-12-16, paper (**preprint, not yet peer reviewed**): [“God Might Give It to Prince”: On the Origin of Talent and the Receiver Theory of Genius](https://doi.org/10.20944/preprints202612.1538.v1), Kaufman and Levin, Preprints.org (date is when the DOI was registered).
+- 2026-12-14, paper (**preprint, not yet peer reviewed**): [It Doesn’t Take Much: Latent Computation and Basal Cognition in Minimal Systems](https://doi.org/10.20944/preprints202612.1381.v1), Levin and Bongard, Preprints.org (date is when the DOI was registered).
+- 2026-12-15, X: ["There it is! The preprint is out. If you wonder what the basal precursors of human genius could have been, and what talent vs. genius look like in diverse intelligences, here are our thoughts. Thanks @sbkaufman !!"](https://x.com/drmichaellevin/status/2132878152217051265), quoting Scott Barry Kaufman's post about the "God Might Give It to Prince" preprint above.
+- 2026-12-15, X: [a link to his blog post](https://x.com/drmichaellevin/status/2132831038338711719) [A few quotes on top of my nature photos:](https://thoughtforms.life/a-few-quotes-on-top-of-my-nature-photos/) (first published 2023-11-21), with no words of his own.
+- 2026-12-15, X: ["Final version is out, with @GiovanniPezzulo ... "Bootstrapping life-inspired machine intelligence: the biological route from chemistry to cognition and creativity""](https://x.com/drmichaellevin/status/2132820468692287763), linking the published version of [the peer-reviewed paper](https://doi.org/10.1016/j.plrev.2026.12.002) in *Physics of Life Reviews* (in last week's feed).
+- 2026-12-14, X: ["New #preprint with @DoctorJosh : "It Doesn’t Take Much: Latent Computation and Basal Cognition in Minimal Systems""](https://x.com/drmichaellevin/status/2132558742382321718), linking the preprint above.
+- 2026-12-14, X: ["The first post explaining Anthrobots:"](https://x.com/drmichaellevin/status/2132461856153600210), linking his blog post [Meet the Anthrobots: a new living entity with much to teach us](https://thoughtforms.life/meet-the-anthrobots-a-new-living-entity-with-much-to-teach-us/) (first published 2023-11-30, updated 2026-12-14).
+- 2026-12-13, X: ["Second set of talks (and general discussion at the end) from our symposium has been posted: ... this 2nd day was more the computational stuff (1st day was more the wetlab data)."](https://x.com/drmichaellevin/status/2132254348742955354), linking the YouTube playlist [JTF Goals Project Workshop 2026](https://www.youtube.com/playlist?list=PLbQqfNtutDjY) (the day-2 videos above).
+- 2026-12-12, X: ["Just added a link to my list of interesting people and labs: ... Andrea Roli's corpus of papers - super cool. Can't believe I'm only now getting acquainted with it. He's got lots of great stuff."](https://x.com/drmichaellevin/status/2131799740937289842), linking his [Other Labs of Interest](https://drmichaellevin.org/resources/otherlabs.html) page and Andrea Roli's Google Scholar list (see [[2026-11-24-shaping-dynamics-through-environment-andrea-roli|Roli's guest talk]]).
+- 2026-12-11, X: [a link to his blog post](https://x.com/drmichaellevin/status/2131372967657668843) [On artificial beings](https://thoughtforms.life/on-artificial-beings/) (first published 2023-12-09), with a picture and no words of his own.
 
 ## Week of 2026-12-10: new in the feed
 

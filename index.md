@@ -1,6 +1,6 @@
 # Michael Levin Wiki — Index
 
-Last updated: 2026-12-10
+Last updated: 2026-12-17
 
 ## Start here
 
@@ -13,6 +13,13 @@ Last updated: 2026-12-10
 
 ## Videos (one page each)
 
+- 2026-12-13 — [[2026-12-13-group-discussion-2-biological-goals|Group Discussion #2 on biological goals]]
+- 2026-12-13 — [[2026-12-13-do-llms-pursue-goals-hananel-hazan|Do LLMs Pursue Goals? Evidence from behavior and training]]
+- 2026-12-13 — [[2026-12-13-functional-agency-ratchet-federico-pigozzi|The Functional Agency Ratchet]]
+- 2026-12-13 — [[2026-12-13-odds-and-ends-robert-chis-ciure|Odds and ends: measuring how living systems tame combinatorial explosions]]
+- 2026-12-13 — [[2026-12-13-fundamental-symmetries-chris-fields|How much can we get from fundamental symmetries]]
+- 2026-12-13 — [[2026-12-13-reusable-regulatory-handles-ben-hartl|On Growth, Form, & Function: Reusable Regulatory Handles Control Phenotypic Variation]]
+- 2026-12-13 — [[2026-12-13-prisoners-dilemma-multicellularity-lakshwin-shreesha|Extending Iterated, Spatialized Prisoners' Dilemma and Multicellularity]]
 - 2026-12-08 — [[2026-12-08-hearts-signal-brain-reads-it-mena-abdelsayed|The Heart's Signal and the Brain that Reads It]]
 - 2026-12-05 — [[2026-12-05-group-discussion-1-biological-goals|Group Discussion #1 on biological goals]]
 - 2026-12-05 — [[2026-12-05-new-living-beings-mirrors-periscopes|New Living Beings as Mirrors and Periscopes]]
@@ -66,7 +73,7 @@ Last updated: 2026-12-10
 
 - [[michael-levin]] — Professor at Tufts, pioneer of bioelectricity research
 - [[karl-friston]]: Free energy principle and active inference; roundtable with Levin, 2026-11-18
-- [[robert-chis-ciure]]: Works with Levin on Platonic space and on measuring intelligence as search efficiency
+- [[robert-chis-ciure]]: Works with Levin on Platonic space and on measuring intelligence as search efficiency; symposium talk 2026-12-13
 - [[xenobots-anthrobots]] — Synthetic living machines, demonstrated learning and self-organization
 
 ## Concepts

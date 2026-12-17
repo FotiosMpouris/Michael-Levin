@@ -1,0 +1,672 @@
+[0:00:02] odds and ends, measuring how living
+[0:00:02] systems tame combinatorial explosions,
+[0:00:04] which thank you very much Chris for for
+[0:00:07] introducing uh many of the ideas that
+[0:00:09] I'm going to to mention here.
+[0:00:12] Um my name is Robert Chris Chure. I am
+[0:00:14] uh Sussex research fellow at the center
+[0:00:18] of for science and consciousness, Sussex
+[0:00:21] center for uh for consciousness science
+[0:00:23] at the University of Sussex.
+[0:00:25] I've been working with Mike for more
+[0:00:26] than a year now, with Mike and his group
+[0:00:28] and this is the presentation of some of
+[0:00:31] the uh accomplished publications and
+[0:00:34] also the the ongoing work. So, I'll be
+[0:00:37] talking about
+[0:00:43] mostly
+[0:00:43] what do we mean by odds in this context
+[0:00:47] of uh combinatorial explosion of
+[0:00:50] possibilities that usually more high
+[0:00:53] complex biological problem spaces
+[0:00:55] afford.
+[0:00:57] And those combinatorial explosion, that
+[0:00:59] combinatorial explosion of possibilities
+[0:01:00] sets the odds a biological system beat
+[0:01:03] in finding a solution within their
+[0:01:05] problem space.
+[0:01:06] And I will, uh, also operationally ask
+[0:01:09] and this has been a light motif of our
+[0:01:11] talk, of our symposium until now that
+[0:01:14] the observer is perhaps as important as
+[0:01:18] Chris calls the entropic principle, as
+[0:01:20] important as as the system in
+[0:01:22] identifying a goal, as in a goal in
+[0:01:24] something that's extrinsically
+[0:01:26] observable.
+[0:01:27] So, operationally what makes an outcome
+[0:01:28] an end or a goal that a body pursues and
+[0:01:31] not just a state it happens to reach?
+[0:01:33] Because there is always this danger of
+[0:01:35] of being skeptical to the limit and
+[0:01:36] saying everything just uh physics
+[0:01:38] around, so physics is physicking and
+[0:01:40] there is no teleonomy involved at all.
+[0:01:43] But then that's uh uh possibly
+[0:01:46] compatible with just some very vaguely
+[0:01:49] staction principle principle view. But I
+[0:01:51] think that's that's incorrect and I'll
+[0:01:53] show you a way to think about things uh
+[0:01:56] in which you see how how much more
+[0:01:59] unlikely end is compared to a suitably
+[0:02:03] defined null model. And at the end, I'll
+[0:02:07] I'll say a few things about how we
+[0:02:09] measure odds and ends in body with no no
+[0:02:12] evolutionary past, for example, in
+[0:02:14] xenobots. So in novel embodiments. Now,
+[0:02:18] where ends start? A purpose or goal
+[0:02:22] directedness has two measurable aspects.
+[0:02:25] The end, as I said, the system goes
+[0:02:26] towards or returns to, which is
+[0:02:27] ultimately an observable state, and the
+[0:02:29] odds it beats in getting there.
+[0:02:33] Um we in this publication with Mike, uh
+[0:02:37] describe goal-directed behavior all the
+[0:02:39] way down and propose the formal measure
+[0:02:42] of the odds a system beats in pursuing
+[0:02:44] an end. And I will I'll walk you through
+[0:02:46] to that formalism and and the the
+[0:02:48] presuppositions of of those models. But
+[0:02:52] must purpose always be inherited or can
+[0:02:55] bodies assembled anew, like xenobots,
+[0:02:58] come to have their own purposes, their
+[0:03:00] own goals?
+[0:03:02] Xenobots cells have no evolutionary
+[0:03:04] history, but the body in that form have
+[0:03:07] an evolutionary history, but the body in
+[0:03:08] that form has no one, not has none.
+[0:03:13] And I will argue not only can we say
+[0:03:15] when purpose begins, but we can also
+[0:03:18] measure it. So operationally, an end
+[0:03:22] starts the first time a body comes back
+[0:03:24] to the same state. So it it returns to
+[0:03:27] some attracting state or attracting set
+[0:03:30] of states after being uh perturbed in
+[0:03:34] different ways. And that's a good
+[0:03:36] observer dependent indeed. So all
+[0:03:39] observer relative way of determining
+[0:03:41] whether something has a state that is
+[0:03:44] suitably described as an end. And maybe
+[0:03:46] as a benchmark, as a null model for
+[0:03:49] whether that state is really an end or a
+[0:03:52] purpose,
+[0:03:54] I propose chance is, and we can debate
+[0:03:57] maybe this in a in the Q&A, chance or
+[0:04:00] random search or blind search is
+[0:04:03] probably a good formal choice if we can
+[0:04:07] properly define that for a problem space
+[0:04:10] and quantify how much more efficient in
+[0:04:14] a search for a final state that is
+[0:04:16] supposedly an end, a system is compared
+[0:04:18] to random search. And random search here
+[0:04:21] does just not means pure randomness. It
+[0:04:24] must abide constraints and I'll I'll
+[0:04:25] show you what I mean by that. Now, let's
+[0:04:28] first get a sense of the combinatorial
+[0:04:31] explosions that play in this uh
+[0:04:34] biological problem spaces that usually
+[0:04:36] involve involve higher complexity of by
+[0:04:38] number of uh uh states involved, by
+[0:04:41] interactions between elements and units
+[0:04:43] and so on.
+[0:04:44] And um the the flatworm the flatworm
+[0:04:47] Dugesia japonica that can regrow its
+[0:04:49] head is an interesting place to start.
+[0:04:51] So, in when exposed to barium chloride,
+[0:04:54] which is a stressor that planaria are
+[0:04:56] not known to encounter in the wild, the
+[0:04:57] heads of about 83% of the worms
+[0:04:59] degenerate within 72 hours.
+[0:05:02] After about 15 days, a bud of new tissue
+[0:05:05] appears and by about five weeks, a head
+[0:05:08] has regrown but this one tolerates
+[0:05:10] barium. All right.
+[0:05:12] Now, to see that this is a head
+[0:05:15] exploding number of combination,
+[0:05:18] we can ask what solution do head
+[0:05:20] degeneration did planaria have to find
+[0:05:22] to head degeneration have to find in
+[0:05:24] those five weeks?
+[0:05:26] In our model, we identified this end
+[0:05:29] state as a single set of 10 transcripts
+[0:05:33] among a lot others, 2.2 times 10 to 18
+[0:05:38] possible others if you just do all
+[0:05:40] combinations.
+[0:05:41] Now, let's see how that goes. When a
+[0:05:43] cell transcribes a gene, it makes an RNA
+[0:05:45] molecule called a transcript. Of the
+[0:05:47] about uh 16,000 found, 314, less than
+[0:05:51] 2%, are present in both barium tolerant
+[0:05:54] and untreated heads and differ more than
+[0:05:56] twofold between them.
+[0:05:57] And we model the search for a barium
+[0:05:59] tolerant head as a draw from these 314
+[0:06:04] transcripts. Now, whatever the of the
+[0:06:07] set of the transcripts that gives you a
+[0:06:09] a barium tolerant head, so whether it's
+[0:06:11] two transcript or 10 transcripts, we
+[0:06:14] assumed only that one combination work
+[0:06:16] and no others. But I will show you
+[0:06:18] further simulations when we relax that
+[0:06:20] assumption. Now, with only two uh
+[0:06:25] transcripts in the set, the mean blind
+[0:06:29] waiting time for a a random search is
+[0:06:32] about 35 hours.
+[0:06:34] And the null model here in the in the
+[0:06:37] parameters that we chose is a blind
+[0:06:39] search that would draw 100,000 sets
+[0:06:41] uniformly and with replacement in each
+[0:06:44] about 30 hours round. And that those are
+[0:06:47] given these numbers, the the the choice
+[0:06:49] of sets and the choice of of the of the
+[0:06:51] time is is given by the number of
+[0:06:53] dividing cells in in planaria and the
+[0:06:56] length of their cycle.
+[0:06:57] And we the the the blind search
+[0:07:00] continues until it finds one volume
+[0:07:02] tolerant transcript. Now, with three
+[0:07:05] working transcripts, we get 64.5 days.
+[0:07:11] And it will it will go big. Now, I would
+[0:07:15] like to ask each of you to make a cover
+[0:07:17] prediction. If this is four transcripts
+[0:07:20] and we get 13.6 years of mean blind
+[0:07:23] waiting time, what where do we get what
+[0:07:26] do we get with 10 transcripts?
+[0:07:28] I am curious what's your estimation.
+[0:07:30] With five, we get this.
+[0:07:33] With six,
+[0:07:35] with seven, I'll give you one last
+[0:07:38] chance to refine the estimation if you
+[0:07:41] if you want. And let's go to 10. So if
+[0:07:44] 10 transcripts actually are needed, you
+[0:07:48] need about 76 billion years to blindly
+[0:07:51] search in that space.
+[0:07:53] And that is a relatively conservative
+[0:07:58] uh parameter since we only chose these
+[0:08:00] transcripts as as as the the path to a
+[0:08:03] solution.
+[0:08:03] And indeed, according to Newell and
+[0:08:05] Simon and in our in our synthesis paper
+[0:08:09] with Mike, we had some some
+[0:08:10] philosophical bones to pick, but we I
+[0:08:12] won't be talking about those here,
+[0:08:13] though we can talk in the Q&A. They said
+[0:08:16] that the task of intelligence is to
+[0:08:18] avert the ever present threat of the
+[0:08:19] exponential explosion of search.
+[0:08:22] Now,
+[0:08:24] we've seen that this works in evolved
+[0:08:27] bodies, but what about bodies that have
+[0:08:29] no evolutionary past? Can they take make
+[0:08:31] combinatorial explosions too?
+[0:08:33] And I think this is experimentally
+[0:08:34] tractable.
+[0:08:36] We basically need to ask, how do we
+[0:08:38] identify an end or a purpose? When does
+[0:08:41] it start? When does the end start? And
+[0:08:44] uh what odds does it beat? As in how
+[0:08:48] likely would it be to observe such a
+[0:08:50] state against a suitably defined null
+[0:08:53] model to see how surprising it is for us
+[0:08:55] as the observers that we think and that
+[0:08:58] we see such a state that we can
+[0:09:01] characterize as being something the
+[0:09:02] system strives to, actively strives to,
+[0:09:05] is a telos.
+[0:09:07] And also, can another body, another
+[0:09:09] system hand it an end towards a notion
+[0:09:12] of collective intelligence or what I
+[0:09:14] will call later federated teleonomics.
+[0:09:17] Now, let's start with the odds, which in
+[0:09:20] our paper we quantified for amoeba and
+[0:09:22] planaria.
+[0:09:23] But first, let me give you the the the
+[0:09:26] context of this problem space formalism.
+[0:09:29] The pursuit of a goal is a search or was
+[0:09:31] modeled as a search. A search has a
+[0:09:34] problem to solve and the problem can be
+[0:09:35] formalized as a space.
+[0:09:37] And ultimately, a space is a a set of
+[0:09:41] states of observable states that have it
+[0:09:45] has operator which are ultimately
+[0:09:48] physically well-defined operations a
+[0:09:50] system can take to transition from one
+[0:09:52] state to another. And it it is described
+[0:09:55] in abstracto precisely because it must
+[0:09:58] be scale-free and be able to
+[0:09:59] characterize system across many levels
+[0:10:02] of of organizations.
+[0:10:04] There are also constraints in the space
+[0:10:06] as not any arbitrary state is is
+[0:10:08] reachable from any other. And it has an
+[0:10:11] evaluation function,
+[0:10:14] some notion of preference preference
+[0:10:16] that is embedded in this the very idea
+[0:10:18] of a goal.
+[0:10:19] And it has something like a horizon, but
+[0:10:22] please do not understand this in a in
+[0:10:23] the in a symbolic representational human
+[0:10:25] sense. It's it's more like the um uh the
+[0:10:29] remit of possible
+[0:10:32] moves one could make, possible
+[0:10:34] operations one could make at a single
+[0:10:36] point. So that a system cannot cannot
+[0:10:39] have unbounded uh consideration of uh of
+[0:10:42] its state of of the the state it goes
+[0:10:45] towards. But maybe in active inference
+[0:10:47] we can uh we can discuss more uh more
+[0:10:50] about systems modeling themselves and
+[0:10:52] expected free energy and the like.
+[0:10:54] But yeah, and there is a goal as a as a
+[0:10:56] state the system to strive towards. Now,
+[0:10:59] we defined the search efficiency K as a
+[0:11:02] measure of how many orders of magnitude
+[0:11:04] the cost uh of more efficient search, so
+[0:11:08] maybe many orders of magnitude cost a
+[0:11:10] system saves relative to chance.
+[0:11:12] For a blind search in this just
+[0:11:14] simulated environment, we see a certain
+[0:11:17] number of steps and considerably lower
+[0:11:20] number for for a system that that uh
+[0:11:22] goes agentically.
+[0:11:24] And I this is just to show you the
+[0:11:26] formula. This is not uh based on data.
+[0:11:30] And the formula of K is the the log 10
+[0:11:32] of the mean cost of the blind search
+[0:11:34] divided by the mean cost of the system.
+[0:11:36] And K here is orders of magnitude, so
+[0:11:39] it's in log 10. And uh uh at K zero, a
+[0:11:42] system does no better than chance, and
+[0:11:44] each further unit is another factor of
+[0:11:46] 10.
+[0:11:47] Without a goal, and that's a limitation
+[0:11:49] of a search efficiency formalism that we
+[0:11:51] introduce, K has no value, so it
+[0:11:53] presupposes a goal in a sense. It
+[0:11:56] doesn't answer where goal comes from.
+[0:11:58] And is only as good as its null model.
+[0:12:01] And the choice was that for that was a
+[0:12:03] blind search in our paper, but there are
+[0:12:05] other options and perhaps we can explore
+[0:12:08] those in the Q&A.
+[0:12:10] But now let's see how how a
+[0:12:13] system such as a starving amoeba, a
+[0:12:15] dictyostelium, save when it crawls up a
+[0:12:18] chemical gradient.
+[0:12:22] At about 10 microns per minute, a
+[0:12:24] straight crossing of 100 microns, which
+[0:12:26] is about 10 cell lengths, takes about
+[0:12:29] 600 seconds.
+[0:12:33] We build a diffusion model where the
+[0:12:33] blind search is is basically the same
+[0:12:35] cell in identical initial conditions but
+[0:12:37] without that gradient of of cyclic
+[0:12:39] adenosine monophosphate.
+[0:12:41] Uh, Koshes, Kartana, et al, measure
+[0:12:44] motilities uh per minute of of micron,
+[0:12:47] square micron per minute at two oxygen
+[0:12:49] levels. And given
+[0:12:52] some empirically, I think defensible
+[0:12:56] assumptions, we use two formulas to to
+[0:12:58] to to compute this uh based on the
+[0:13:00] literature.
+[0:13:01] And we found out for both motilities
+[0:13:04] that uh K as a search efficiency lies
+[0:13:07] quite robustly between 1.1 and 1.7.
+[0:13:11] So 1.1 to 1.7 orders of magnitude, which
+[0:13:15] translates to a about 12 to 15 fold
+[0:13:17] reduction in search cost compared to the
+[0:13:20] null model of blind search.
+[0:13:22] And the gradient here is cyclic
+[0:13:24] adenosine monophosphate released by
+[0:13:26] other starving cells, so the amoeba is
+[0:13:28] already guided by its neighbors. So the
+[0:13:31] crossing takes about 10 minutes with the
+[0:13:34] gradient, but two to nine hours without
+[0:13:37] it, according to the models we uh we
+[0:13:40] proposed.
+[0:13:41] Now, going to the planaria,
+[0:13:44] how many order of magnitude more
+[0:13:46] efficient than chance is a worm that
+[0:13:47] finds its 10 transcripts for barium
+[0:13:49] tolerance in 37 days?
+[0:13:52] And here I'll show you some uh some
+[0:13:54] simulations and and and and numbers we
+[0:13:56] have not presented in the paper. I I I
+[0:13:59] done some uh some some extended
+[0:14:01] exploration and we can ask at 100,000
+[0:14:07] sets of 10 transcripts every 30 hours,
+[0:14:10] which are the parameters in the model we
+[0:14:11] used.
+[0:14:13] We saw blind search would need about 76
+[0:14:15] billion years. So quite a lot and that
+[0:14:17] gives us a a K a search efficiency K
+[0:14:20] coefficient of about 12. But now let's
+[0:14:24] ask uh so
+[0:14:27] as a as an aside, this 13 for 314
+[0:14:31] transcripts, this is the largest value
+[0:14:34] our model allowed because we assumed
+[0:14:37] that only one set works. And that's as
+[0:14:40] as I said in the beginning, it's a
+[0:14:41] somewhat conservative assumption. So we
+[0:14:43] did not want to overestimate how much
+[0:14:46] more efficient biological search is. So
+[0:14:48] we just said one set works, but let's
+[0:14:50] see what happens if we relax that
+[0:14:52] assumption.
+[0:14:54] Now, if you allow one million working
+[0:14:59] sets, which maybe isn't empirically not
+[0:15:03] plausible, but you still see about six
+[0:15:06] order of magnitude more efficient
+[0:15:08] searching in the biological case against
+[0:15:11] uh random search.
+[0:15:14] And to match the worm, so to to actually
+[0:15:17] bring K to zero, chance would need 763
+[0:15:22] billion working sets, one in every 2.91
+[0:15:26] million.
+[0:15:27] So in a sense, pun intended, the blind
+[0:15:30] search the blind search even gets a head
+[0:15:32] start since the 314 were found by
+[0:15:35] comparing so the transcripts were found
+[0:15:37] by comparing recover heads upon barium
+[0:15:40] uh exposure with barium untreated ones.
+[0:15:43] But with the transcripts found in only
+[0:15:46] one of the two conditions added, so if
+[0:15:48] you add more transcripts rather than
+[0:15:50] that minimal uh overlapping set, you
+[0:15:53] have K rising to 14.28
+[0:15:56] or even to 15.72 if you consider all
+[0:16:00] relevant transcripts. So K not only
+[0:16:03] seems to not vanish the model the more
+[0:16:06] you the moment you try giving blind
+[0:16:08] search even more generous assumptions,
+[0:16:11] but the moment you immediately uh
+[0:16:14] decrease decrease the permissiveness or
+[0:16:17] or the the the constraints on your your
+[0:16:18] model, K seems to go up. So it it is
+[0:16:21] well behaved as in it has a measurable
+[0:16:24] value and a delta in value can be
+[0:16:27] quantified based on different model
+[0:16:29] parameters accord
+[0:16:32] along many many conditions, across many
+[0:16:34] conditions.
+[0:16:36] Now, empirically it's unclear how many
+[0:16:38] transcripts sets yield barium tolerant
+[0:16:40] heads or how fast cells try them, but
+[0:16:44] each of them shifts K by an amount we
+[0:16:46] can calculate.
+[0:16:48] Now, we can ask as in the beginning,
+[0:16:51] what makes an outcome an end properly
+[0:16:54] speaking? Planaria grow the same
+[0:16:57] morphology by different routes, which in
+[0:16:59] our paper we uh we use William James
+[0:17:01] criterion of a fixed goal by rich by
+[0:17:04] variable means.
+[0:17:06] And uh in barium, the head regrows in
+[0:17:09] its normal form, so the the one that's
+[0:17:12] developmentally expected, though 314 of
+[0:17:15] his transcripts differ more than twofold
+[0:17:17] as I said.
+[0:17:18] Now, here's a different experiment,
+[0:17:20] still involving planaria. After a
+[0:17:22] transient block of gap junction with
+[0:17:24] octanol, uh 23% of the worms that had
+[0:17:27] regrown one head grew two when cut again
+[0:17:30] in plain water.
+[0:17:32] And in a separate experiment, you take
+[0:17:36] if you take 34% of the two-headed worms
+[0:17:39] that were recut and they were treated
+[0:17:41] with a hyperpolarizing drug, those 34%
+[0:17:45] regrew a single head.
+[0:17:48] And
+[0:17:49] thus, it's possible the end is encoded
+[0:17:53] in a rewritable bio bioelectric pattern,
+[0:17:56] but how a body first acquires it uh has
+[0:17:59] not been measured.
+[0:18:01] Now,
+[0:18:03] as I as I showed in the uh amoeba, not
+[0:18:06] only can a signal guide a body towards
+[0:18:09] an end it already has, but it can also
+[0:18:12] replace it with the end. So another body
+[0:18:15] gives that body an end. And uh this
+[0:18:20] leads us to to ask whether novel bodies
+[0:18:23] such as uh such as xenobots could also
+[0:18:27] could also have their own their own ends
+[0:18:30] and we can quantify the rods and I think
+[0:18:32] that's possible.
+[0:18:34] To find when an end starts, for example,
+[0:18:37] we can push loose cells or a cluster or
+[0:18:40] a whole body like a a properly formed
+[0:18:43] xenobot.
+[0:18:44] Of course, we can perturb it in
+[0:18:46] different ways and the first that comes
+[0:18:47] back to a a an observed state reliably
+[0:18:51] upon many perturbation, that state can
+[0:18:53] be identified as a goal and can be said
+[0:18:55] to have some teleonomic expression.
+[0:18:58] And uh for the odds, one way to quantify
+[0:19:01] as I as I presented it is to see how we
+[0:19:05] can define a blind search or some
+[0:19:08] variant of a null model to see whether
+[0:19:12] starting from the initial conditions
+[0:19:13] with this null model, how much more
+[0:19:15] efficient a biological search would be.
+[0:19:19] And we propose that notion of search
+[0:19:21] efficiency, that formal measure of such
+[0:19:23] efficiency. And talking about giving
+[0:19:27] handing over an end with the same signal
+[0:19:29] arriving everywhere at once, a body that
+[0:19:32] was guided to a state should lose its
+[0:19:34] way towards that state, right? So if you
+[0:19:37] stop the the signal, the body should
+[0:19:39] lose it and that's an intervention you
+[0:19:40] can have. So to see whether an end was
+[0:19:43] handed over, which I'd like to call
+[0:19:45] maybe federated teleonomics, we could
+[0:19:48] change the sender's target, switch the
+[0:19:51] signal off and move the receiver. We can
+[0:19:53] do all these interventions and different
+[0:19:57] outcomes will dictate whether a goal is
+[0:20:00] truly a goal.
+[0:20:02] And if the receiver then turns to the
+[0:20:04] signal outcome from places that demand
+[0:20:06] different movement policies, it was
+[0:20:08] given an end. It was handed over an end,
+[0:20:10] so it was not just guided as in the
+[0:20:12] example of the of the amoeba. And
+[0:20:15] importantly, these ingredients exist for
+[0:20:19] xenobots as as as Pi presented in the
+[0:20:21] previous day, where which they change
+[0:20:24] their motion and their vibration and
+[0:20:26] there are so there is software that
+[0:20:28] links to culture by turning the movement
+[0:20:30] of each into into sound for the other.
+[0:20:34] So
+[0:20:36] to end the talk, I'd like to say that uh
+[0:20:40] mirroring Chris's uh uh slide, I think
+[0:20:43] it would be very interesting and I have
+[0:20:45] some ideas for comparing biological and
+[0:20:48] artificial as in search uh as in
+[0:20:50] language model search efficiency.
+[0:20:53] The architectures are vastly different.
+[0:20:56] I am curious if we can find a way to to
+[0:20:59] to properly define the null model for an
+[0:21:02] an LLM.
+[0:21:03] And um uh despite this presentation
+[0:21:06] being made possible as you can predict
+[0:21:08] by uh uh the grace of fable, uh I am
+[0:21:13] quite skeptical uh that LLMs are good
+[0:21:16] searchers.
+[0:21:18] But uh let's uh let's not get into that.
+[0:21:20] So the takeaways,
+[0:21:22] to measure purpose in evolved and novel
+[0:21:24] embodiments, we need to find the state a
+[0:21:26] system returns to after different
+[0:21:27] perturbations and compare its search for
+[0:21:30] that outcome against a suitably defined
+[0:21:32] null model, which we propose is a blind
+[0:21:34] search.
+[0:21:36] Um we saw that there is a formula for
+[0:21:40] doing this in terms of orders of
+[0:21:41] magnitude, the way we we proposed, that
+[0:21:45] amoeba and planaria have significant
+[0:21:49] more efficient search.
+[0:21:51] So roughly 12 to 25 times faster than a
+[0:21:55] blind search in amoeba, and in the
+[0:21:57] planaria, 7.5 times 10 to 11 times
+[0:22:00] faster under uh somewhat conservative
+[0:22:03] assumptions.
+[0:22:05] And for a xenobot, I think we can
+[0:22:07] experimentally measure when its end
+[0:22:08] starts, what odds it beats, uh and
+[0:22:11] whether another body can hand it a goal,
+[0:22:14] as in federated teleonomics.
+[0:22:16] And with this being said, I'd like to
+[0:22:18] thank Mike and his group for for the
+[0:22:22] amazing collaboration and for inviting
+[0:22:24] me to to contribute to and to the John
+[0:22:27] Templeton Foundation for its generous
+[0:22:29] support of this work. Thank you.
+[0:22:34] >> Superb. Thanks, Robert. That was great.
+[0:22:40] Questions, comments?
+[0:22:40] >> Let me see if I can somehow make
+[0:22:44] see uh um maybe I I can stop share.
+[0:22:48] Yeah, now I now I can see what's going
+[0:22:50] on.
+[0:23:01] >> Questions. Does anybody have anything
+[0:23:01] specific?
+[0:23:11] And do we have any time now or shall I
+[0:23:11] save mine for the discussion? How how
+[0:23:13] are we doing on time?
+[0:23:15] >> Uh we're right [clears throat] on time
+[0:23:17] right now, but we were five minutes
+[0:23:19] behind when you started, so you have
+[0:23:21] five minutes to ask a question if you'd
+[0:23:22] like.
+[0:23:23] >> Okay. Well, the um I mean there's tons
+[0:23:25] of amazing stuff there. The one the one
+[0:23:27] thing I wanted to uh just uh uh make a
+[0:23:29] connection to. So so federated
+[0:23:31] teleionomics, I think that's a that's an
+[0:23:33] amazing uh phrase. That's an awesome
+[0:23:35] concept. Um you know, we we should at
+[0:23:38] some point think about uh other um
+[0:23:42] model systems in which we study this. So
+[0:23:44] we have scenarios of memory transplants,
+[0:23:47] of course, uh even giving a talk what
+[0:23:50] you just did was uh you know, very uh
+[0:23:52] sort of a great example, right? Of of
+[0:23:55] that because because to the extent that
+[0:23:57] we that we are effective in in
+[0:23:59] transmitting information, we provide
+[0:24:01] new, you know, new goals, new um new
+[0:24:03] ways for for our audience to to navigate
+[0:24:05] the space of ideas and so on.
+[0:24:07] So I think uh looking at uh the model
+[0:24:11] system that that you proposed, but but
+[0:24:13] also the transfer of I mean people have
+[0:24:15] transferred materials and uh and and
+[0:24:18] cells and things. And one of the most
+[0:24:20] amazing things about that kind of data,
+[0:24:23] so this is this is kind of my favorite
+[0:24:24] go-to. So when uh uh Uh
+[0:24:28] they do these experiments, for example,
+[0:24:30] in aplisia where uh they they take um a
+[0:24:36] trained animals uh neurons and they, you
+[0:24:38] know, grind it up and take the RNA and
+[0:24:40] they inject it into the into a into a
+[0:24:43] recipient.
+[0:24:44] You don't have to throw them into the
+[0:24:46] right neurons. You just sort of inject
+[0:24:48] them in the there's a talk about this on
+[0:24:50] on on our channel. You you just sort of
+[0:24:52] inject it in the cavity somewhere and
+[0:24:53] yeah, it's it's fine. It you know, sort
+[0:24:55] of finds its way and the the animal
+[0:24:56] takes it up. So, so this notion of like
+[0:25:00] we have hacking scenario where you have
+[0:25:03] to work really hard to give a system
+[0:25:04] another goal. But actually, to me, it
+[0:25:06] looks like systems are pretty uh
+[0:25:09] amenable to picking up goals from weird,
+[0:25:12] you know, the thing things that again, I
+[0:25:13] mean, I don't I don't, you know, I don't
+[0:25:14] think a had evolved to be great at
+[0:25:17] picking up weird RNAs that happen to
+[0:25:18] make their way into their body, right?
+[0:25:20] So, um yeah, it's interesting to ask,
+[0:25:24] you know, what's the interplay between
+[0:25:25] some sort of informational
+[0:25:27] self-preservation boundary where systems
+[0:25:29] have to keep themselves a little bit
+[0:25:31] isolated from the entire world. And yet
+[0:25:34] they seem to in many cases be open to
+[0:25:37] picking things up from from the world,
+[0:25:39] right? Even in our planaria transplant
+[0:25:41] experiments, it's often a tiny piece in
+[0:25:44] it's a minority of the worms. It's like
+[0:25:45] 17% or something, but even a very small
+[0:25:47] piece can sometimes get an entire
+[0:25:49] planaria to go from one-headed to
+[0:25:51] two-headed. And it's like why? You you
+[0:25:53] know, you have a strong uh strong
+[0:25:55] pattern for one-headedness. Why are you
+[0:25:57] listening to these weird cells? So, I
+[0:25:58] don't know what you think about that. Is
+[0:26:00] there some kind of a um uh tradeoff? You
+[0:26:03] know, what what's the force that's
+[0:26:04] pushing systems to pick up external
+[0:26:05] goals?
+[0:26:07] >> I mean, indeed, even the name federated
+[0:26:09] teleonomics, a federation means that you
+[0:26:12] actually have some transfer between
+[0:26:14] well-defined standalone entities, right?
+[0:26:17] So, they are federal states. They they
+[0:26:19] have some individual autonomy compared
+[0:26:22] to something that would just be
+[0:26:23] distributed teleonomics where units act
+[0:26:25] in concert, they might have local goals,
+[0:26:27] but they act towards a a higher goal.
+[0:26:29] And that is ultimately a tradeoff as as
+[0:26:32] you say. So you never know if you are an
+[0:26:35] autonomous single system that is, uh,
+[0:26:37] described as a whole, as one system; you
+[0:26:40] never know the signals that you get
+[0:26:42] might be whether they are trojan horses
+[0:26:44] that lead to the system dispersion, or
+[0:26:47] whether they are actually, um, non, uh,
+[0:26:51] non-malicious
+[0:26:53] ways in which you can, uh, you can get a
+[0:26:55] signal and, ultimately, uh, obviously,
+[0:26:57] you cannot, you cannot model this in
+[0:26:58] this, in these terms. You cannot have a
+[0:27:00] a game theoretical rehearsal when you
+[0:27:02] are a an an amoeba. Although I suspect
+[0:27:06] uh obviously something like search
+[0:27:08] efficiency, the way the way we
+[0:27:09] introduced it was just the first step.
+[0:27:12] What that that goes goes without saying.
+[0:27:14] But probably we could have uh an
+[0:27:17] expansion of of uh information theoretic
+[0:27:20] measures or or or probability based
+[0:27:23] measures where we can uh we can see
+[0:27:26] depending on the class of signals that
+[0:27:28] that uh something gets, whether uh that
+[0:27:31] uh the the signals are are are received
+[0:27:35] differentially depending on on some form
+[0:27:38] of hysteresis. So assuming a a system is
+[0:27:41] exposed to a certain class of signals
+[0:27:44] and there there is some uh experience
+[0:27:47] dependent change happening depending on
+[0:27:50] the system of the of the signal, whether
+[0:27:52] the system closes itself off or on.
+[0:27:54] So that itself would be some measure of
+[0:27:58] responsiveness to an environment. So
+[0:28:00] some form of of openness, permeability
+[0:28:04] to being handed an end, but at the same
+[0:28:06] time some some notion of caution of uh
+[0:28:08] of not letting every uh every everything
+[0:28:11] in, every every piece of RNA in and and
+[0:28:13] and that can uh can wreak havoc. So
+[0:28:15] probably this can be quantified. Yes, I
+[0:28:18] think so.
