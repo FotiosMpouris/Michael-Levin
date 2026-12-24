@@ -1,10 +1,10 @@
 ---
 title: "Platonic space and ingressing minds"
 created: 2026-10-15
-updated: 2026-12-17
+updated: 2026-12-24
 type: topic
 tags: [#topic, #platonic-space-and-ingressing-minds]
-sources: [raw/transcripts/2026-12-13-oE4L8kJjZDc.txt, raw/transcripts/2026-12-13-tJ-hbgKFuxA.txt, raw/transcripts/2026-12-13-Lv9lXXVyk1g.txt, raw/transcripts/2026-12-13-FKL0v7CnmzA.txt, raw/transcripts/2026-12-05-EmFuAAFRFt0.txt, raw/transcripts/2026-12-03-eTyAMdqjiro.txt, raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-10-20-fpIkuRr4MCQ.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-10-28-t_Yhcd52LHo.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-24-mMspSM9IRVg.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt]
+sources: [raw/transcripts/2026-12-23-EpI61CujzJo.txt, raw/transcripts/2026-12-13-oE4L8kJjZDc.txt, raw/transcripts/2026-12-13-tJ-hbgKFuxA.txt, raw/transcripts/2026-12-13-Lv9lXXVyk1g.txt, raw/transcripts/2026-12-13-FKL0v7CnmzA.txt, raw/transcripts/2026-12-05-EmFuAAFRFt0.txt, raw/transcripts/2026-12-03-eTyAMdqjiro.txt, raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-10-20-fpIkuRr4MCQ.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-10-28-t_Yhcd52LHo.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-24-mMspSM9IRVg.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt]
 ---
 
 # Platonic space and ingressing minds
@@ -13,6 +13,7 @@ Levin's most speculative and most discussed hypothesis: that patterns — from m
 
 ## Videos on this topic (newest first)
 
+- 2026-12-23: [[2026-12-23-origins-of-natural-synthetic-hybrid-agents|The origins of Natural, Synthetic, and Hybrid Agents]] (Michael Levin)
 - 2026-12-13: [[2026-12-13-group-discussion-2-biological-goals|Group Discussion #2 on biological goals]] (Michael Levin with day-2 symposium speakers and attendees)
 - 2026-12-13: [[2026-12-13-functional-agency-ratchet-federico-pigozzi|The Functional Agency Ratchet]] (Federico Pigozzi, symposium talk)
 - 2026-12-13: [[2026-12-13-fundamental-symmetries-chris-fields|How much can we get from fundamental symmetries]] (Chris Fields, symposium talk)

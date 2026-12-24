@@ -1,0 +1,1378 @@
+[00:00:00] What I thought I would talk about today
+[00:00:01] is uh some model systems that we've been
+[00:00:03] uh creating to ameliorate what I see as
+[00:00:07] as our innate mind blindness, the
+[00:00:08] difficulty of recognizing unconventional
+[00:00:11] minds around us. And so we're going to
+[00:00:12] talk about the origins of natural, um
+[00:00:14] synthetic and hybrid agents. So in my
+[00:00:17] group, what I'm interested in is using
+[00:00:20] both biology and uh computer science and
+[00:00:23] many many other disciplines actually as
+[00:00:24] well, to [clears throat] understand uh
+[00:00:27] what it means to be an embodied mind or
+[00:00:29] any kind of mind in in our universe.
+[00:00:31] And um on our best day, what we do is
+[00:00:34] address questions of deep deep uh
+[00:00:36] philosophy that have been around for a
+[00:00:38] long time. We make computational models,
+[00:00:40] we do bench bioengineering and in some
+[00:00:43] cases, what this leads to is practical
+[00:00:44] applications, for example, in
+[00:00:46] regenerative medicine.
+[00:00:47] Uh one of our uh favorite model systems
+[00:00:49] is groups of cells which are a kind of
+[00:00:52] collective intelligence navigating
+[00:00:53] anatomical space. And then some of these
+[00:00:56] uh really pretty weird ideas that that
+[00:00:59] we develop in this space end up being uh
+[00:01:01] uh the drivers of therapeutics that
+[00:01:04] actually then then will uh will enable
+[00:01:06] regeneration and and things like that.
+[00:01:08] So this is what we try to do is to is to
+[00:01:10] bridge deep questions and then uh engage
+[00:01:12] with them empirically and and uh and and
+[00:01:14] test them and and so on. So, uh we have
+[00:01:17] inherited some some ancient categories
+[00:01:19] around humans, machines and and so on.
+[00:01:22] But what we see now, if we take
+[00:01:24] evolution, uh developmental biology and
+[00:01:26] bioengineering seriously, is that uh
+[00:01:29] this this human which features
+[00:01:31] prominently in um uh uh philosophy of
+[00:01:34] mind textbooks and and and so on, is
+[00:01:36] really at the center of two continua.
+[00:01:38] One is our origin both on the
+[00:01:41] developmental and evolutionary timescale
+[00:01:42] as a single cell, right? So here we are.
+[00:01:45] So whatever it is that we have, we have
+[00:01:46] to tell stories about where uh where it
+[00:01:48] came from and how it got here and which
+[00:01:49] of our ancestors had it to what extent
+[00:01:51] and so on.
+[00:01:52] And then there's this there's this other
+[00:01:54] um continuum which is that through
+[00:01:56] biological and technological change, we
+[00:01:59] are modifying ourselves we have to ask
+[00:02:02] ourselves what it really means to be a
+[00:02:03] human. And it reminds us that the
+[00:02:06] distinctions that we're all talking
+[00:02:07] about is not humans versus language
+[00:02:10] models or humans versus AI.
+[00:02:12] This this is the sort of thing we're
+[00:02:13] really talking about. It's when your
+[00:02:14] neighbor um comes home with some
+[00:02:16] percentage of of implants uh in their
+[00:02:18] brain that are that are not uh standard
+[00:02:20] evolutionary hardware and whether we are
+[00:02:23] then going to be inclined to to try to
+[00:02:25] sort them into into some sort of
+[00:02:27] categories that has moral implications
+[00:02:29] and so on.
+[00:02:29] So, um uh this is uh the roughly the
+[00:02:33] outline of the talk today. We'll talk
+[00:02:34] about um where natural [clears throat]
+[00:02:35] agents come from because I think that's
+[00:02:37] that's quite informative. We'll talk
+[00:02:39] about the plasticity of those agents.
+[00:02:41] Then I'll show you some novel life
+[00:02:42] forms, which I think really are a mirror
+[00:02:45] um that uh [clears throat] nature holds
+[00:02:47] up to ourselves to ask us deeper
+[00:02:48] questions about what it is that we are.
+[00:02:51] And um then then I'm going to uh uh
+[00:02:54] bring out a really a sort of
+[00:02:55] controversial uh theory around um where
+[00:02:58] the cognitive and other properties of
+[00:03:00] new beings come from and I'll talk about
+[00:03:02] this this platonic space model. So let's
+[00:03:04] look at let's look at origins. So the
+[00:03:06] first thing to to remember is that all
+[00:03:08] of us take a journey through various
+[00:03:10] disciplines. Um we have names for them.
+[00:03:13] Um we start off as the province of
+[00:03:15] chemistry and physics, then
+[00:03:17] developmental physiology, then behavior
+[00:03:19] science, then maybe psychology and
+[00:03:20] psychoanalysis.
+[00:03:21] Pieces of our body can take detours
+[00:03:23] through through other things. All of
+[00:03:26] these have names. They have funding
+[00:03:28] bodies, they have journals, they have
+[00:03:29] departments and so on. But of course,
+[00:03:31] the substrate is continuous. There is no
+[00:03:33] magic bright line where you go from
+[00:03:35] being just physics to being a mind. And
+[00:03:37] what this process reminds us of, the
+[00:03:39] fact that that it is continuous, that
+[00:03:41] we're looking for models of
+[00:03:43] transformation, of scaling, of change.
+[00:03:44] We're not looking for uh sharp
+[00:03:46] categories. If someone thinks there are
+[00:03:48] um discrete um great transitions or or
+[00:03:52] something like that, they have to argue
+[00:03:53] for them. The null hypothesis has to be
+[00:03:55] continuity and and and scaling.
+[00:03:58] So, uh this is the kind of thing we're
+[00:04:00] all made of. This is a single Um now
+[00:04:03] this happens to be a free-living
+[00:04:04] lachrymaria, but you get the idea. The
+[00:04:06] cells are incredibly competent. There's
+[00:04:07] no brain. There's no nervous system.
+[00:04:09] They're they're very uh uh capable of of
+[00:04:12] meeting their needs in their tiny little
+[00:04:13] um tiny little cognitive lycones.
+[00:04:16] And when you look at uh when you look at
+[00:04:18] a multicellular creature such as
+[00:04:20] ourselves during embryogenesis, you
+[00:04:22] could say that what I'm seeing here at
+[00:04:24] this early stage is is a thousand cells
+[00:04:26] or a million cells, but actually we look
+[00:04:28] at that and we say there's one embryo.
+[00:04:30] What what what is there one of? Uh why
+[00:04:32] why do we say it's one embryo and not
+[00:04:33] just a bunch of cells? For that matter,
+[00:04:35] why why a cell as opposed to trillions
+[00:04:37] of of chemical reactions? So in the case
+[00:04:40] of of cells, so this is an embryonic
+[00:04:41] blastoderm.
+[00:04:43] And what happens is the reason you call
+[00:04:44] it an embryo is is that is that what
+[00:04:46] you're counting is alignment. You're
+[00:04:48] counting the fact that um all of these
+[00:04:50] cells are in agreement that together the
+[00:04:52] collective is going to reach a
+[00:04:54] particular region in anatomical space.
+[00:04:56] They're going to travel to this
+[00:04:57] particular region of the space of
+[00:04:59] possible shapes and they're going to do
+[00:05:00] this. Uh if you cut this if you cut this
+[00:05:02] blastoderm into pieces, you get uh twins
+[00:05:05] and triplets and and things like that
+[00:05:07] because each of these components will do
+[00:05:08] the same and you can you can you can
+[00:05:10] count um the degree of alignment and and
+[00:05:13] so on. So what's happening here is that
+[00:05:14] our agency starts out as a a self uh
+[00:05:19] self-assembling model of the future, a
+[00:05:22] sort of self-telling story of of what it
+[00:05:25] is that we're going to become that then
+[00:05:27] becomes a kind of um sort of
+[00:05:29] self-fulfilling prophecy because every
+[00:05:30] step you take in that direction
+[00:05:32] increases your computational capacity
+[00:05:34] and it increases the clarity with which
+[00:05:37] you see the details of not just your
+[00:05:39] overall axial body plan, but all the
+[00:05:41] different organs and structures and and
+[00:05:42] everything else. So this is we we we
+[00:05:44] start out as uh as a self-assembling
+[00:05:46] model of um of our future embodiment.
+[00:05:49] And these these processes, and this is
+[00:05:51] this is important because we can see the
+[00:05:53] intelligence starting right off the bat,
+[00:05:55] the problem solving. These processes are
+[00:05:57] not hardwired. So if this this tadpole,
+[00:06:00] so you see the eyes, the brain, the the
+[00:06:02] the nostrils here, the mouth is back
+[00:06:03] here, this is the gut. Um this tadpole
+[00:06:05] is going to rearrange its face to become
+[00:06:07] the frog, but we discovered that if you
+[00:06:09] actually scramble all the craniofacial
+[00:06:11] features, so the eyes on top of the
+[00:06:12] head, the mouth is off to the side here,
+[00:06:14] everything is scrambled, they still make
+[00:06:15] normal frogs because all of this stuff
+[00:06:17] moves around in novel paths to get to
+[00:06:20] this final goal. This is context
+[00:06:22] sensitive collective behavior towards an
+[00:06:24] anatomical set point. So what's
+[00:06:27] happening here is first of all that it's
+[00:06:28] solving a problem. Uh they start off in
+[00:06:30] in novel in novel positions. It's not
+[00:06:33] enough to just do your normal uh moves.
+[00:06:35] You you're not going to end up in the
+[00:06:36] right space, but that's okay because
+[00:06:37] they're not hardwired. They they have
+[00:06:39] they have some sort of uh set point that
+[00:06:41] they're reaching for and they will do
+[00:06:42] novel things to get there.
+[00:06:44] And the thing about all of this is that
+[00:06:46] um all already from the beginning, long
+[00:06:48] before behavior, brains, any of that
+[00:06:51] kicks in, we already see that agents are
+[00:06:53] not well described by local and linear
+[00:06:56] time models. In other words, to
+[00:06:57] understand what it's doing, you have to
+[00:06:59] use uh closed loop cybernetic models
+[00:07:02] where the system is doing things in
+[00:07:03] order to achieve a particular goal in
+[00:07:07] the future. Um distant memories are
+[00:07:10] important. Uh other work that I don't
+[00:07:12] have time to show you goes into
+[00:07:13] counterfactual timelines and the way
+[00:07:15] that uh tissues can represent different
+[00:07:17] outcomes that they could possibly reach
+[00:07:19] and so on. So this stuff kicks in very
+[00:07:21] early. It is not about brains. It is not
+[00:07:22] about neurons. It's a much more much
+[00:07:25] more fundamental thing. What's what's
+[00:07:27] actually happening uh both in evolution
+[00:07:29] and development is the scaling of the
+[00:07:30] cognitive light cone.
+[00:07:32] So we can define the cognitive light
+[00:07:34] cone and I and I argue in a in an
+[00:07:36] important way, we can use it to define
+[00:07:38] the boundary of a self as the size of
+[00:07:41] the largest goal that the system can
+[00:07:43] actively uh pursue. And not not the
+[00:07:45] reach of its sensors and effectors, but
+[00:07:47] the size of the goals that it can that
+[00:07:49] it can comprehend and and and and
+[00:07:51] follow. So so individual cells have
+[00:07:53] little tiny cognitive light cones. They
+[00:07:54] have a scalar such as you know, pH
+[00:07:57] level, hunger level, things like that.
+[00:07:58] They have a little bit of memory going
+[00:08:00] back, a little bit of anticipation of
+[00:08:01] the future, but but their their spatio
+[00:08:03] temporal goal state is really small.
+[00:08:05] They only care about stuff that happens
+[00:08:06] here. [snorts]
+[00:08:07] When uh when you allow them to come
+[00:08:10] together into electrochemical and
+[00:08:12] biomechanical networks, the collective
+[00:08:14] now has a massively larger um uh
+[00:08:17] cognitive light cone, and they can
+[00:08:18] remember grandiose goals like building a
+[00:08:20] limb. Okay? So, this is a this is an
+[00:08:22] axolotl limb. If you if you amputate
+[00:08:24] anywhere here, the the cells will very
+[00:08:26] quickly rebuild and then they stop.
+[00:08:27] Okay? The the the stop condition is is
+[00:08:29] is known. Uh no no individual cell knows
+[00:08:32] what a finger is or how many fingers
+[00:08:34] you're supposed to have, but the
+[00:08:35] collective absolutely does. And you know
+[00:08:36] it does because if you try to deviate it
+[00:08:38] from that uh point, it will uh try try
+[00:08:41] very hard to get there and actually
+[00:08:42] deploy all kinds of uh techniques that
+[00:08:45] we associate with intelligence in order
+[00:08:46] to do so, if you put barriers in its way
+[00:08:48] and and so on. And so,
+[00:08:50] so we can think about um the cognitive
+[00:08:52] light cone of all kinds of beings. It
+[00:08:53] doesn't matter what you're made of or
+[00:08:54] how you got here. We can sort of uh uh
+[00:08:56] think about what your what your goal
+[00:08:58] states are like. And um I I will just
+[00:09:00] point out that uh one of the interesting
+[00:09:02] things, and this this will become really
+[00:09:04] important in a few minutes when I um
+[00:09:06] sort of uh try to erase the distinction
+[00:09:08] between behavior and many other kinds of
+[00:09:10] patterns, that um the the hardware that
+[00:09:15] implements your goal-seeking behavior,
+[00:09:17] so the ion channels, the electrical
+[00:09:18] synapses, the neurotransmitters, all
+[00:09:20] that stuff in your brain is basically
+[00:09:23] just a sped up version of incredibly
+[00:09:25] ancient uh uh bioelectrical um processes
+[00:09:28] that were discovered by evolution around
+[00:09:30] the time of bacterial biofilms that do
+[00:09:32] exactly the same thing in other spaces.
+[00:09:35] So, uh all of the things that uh with
+[00:09:38] the exception of and there's a few
+[00:09:39] things we haven't found yet like uh you
+[00:09:40] know, formal grammar, language, and
+[00:09:42] things like that, but but almost
+[00:09:43] everything else from neuroscience uh can
+[00:09:45] be can be uh seen in uh in non-neural
+[00:09:48] tissues going all the way back.
+[00:09:50] Um and and there's a there's a massive
+[00:09:52] parallel which just reminds us that uh
+[00:09:54] maybe maybe our tendency to create sharp
+[00:09:57] categories and to label things into the
+[00:09:59] neuroscience department versus the
+[00:10:00] developmental biology department, maybe
+[00:10:02] maybe these things are a little
+[00:10:03] premature. Maybe um there are some
+[00:10:05] fundamental principles here that uh that
+[00:10:07] underlie all of this and and we've done
+[00:10:09] probably 25 years of work pointing out
+[00:10:12] that um that morphogenesis is in fact a
+[00:10:14] cognitive process not by accident but
+[00:10:16] because of evolutionary uh conservation.
+[00:10:19] This is where our brains got their
+[00:10:20] amazing features and all of the things
+[00:10:22] that allow cellular collectives to do
+[00:10:25] things that individual cells don't do.
+[00:10:27] Okay. So so just to give you an example
+[00:10:29] of this, once once you know things like
+[00:10:30] this, you we uh we developed a molecular
+[00:10:34] tools to read and write the electrical
+[00:10:36] properties of non-neural cells, the same
+[00:10:39] stuff that neuroscience have been
+[00:10:40] neuroscientists have been doing for a
+[00:10:41] long time. And that allows us to first
+[00:10:43] of all visualize, so this is an early
+[00:10:45] frog embryo, you're seeing, you know,
+[00:10:46] you can you can sort of think about of
+[00:10:48] of like a like a like a functional MRI
+[00:10:50] or something where you're seeing all of
+[00:10:52] the electrical conversations that the
+[00:10:54] cells are having with each other. And
+[00:10:55] then we can communicate to this to this
+[00:10:57] system through that interface. We don't
+[00:10:59] talk to the molecules, we don't talk to
+[00:11:01] the cells anymore than I'm talking to
+[00:11:03] your cells or molecules right now. I'm
+[00:11:05] not worried about um how to arrange your
+[00:11:07] synaptic proteins so that you understand
+[00:11:08] what I'm saying. We are talking at a
+[00:11:10] much higher level. And we can do that
+[00:11:12] here. So we can we can use the
+[00:11:13] bioelectric interface to inject prompts
+[00:11:16] quite literally, such as again here for
+[00:11:18] this tadpole, here's the eye, the
+[00:11:20] animal's right eye, the brain.
+[00:11:22] We can ask these cells that normally
+[00:11:24] become gut, we can ask them to be an
+[00:11:25] eye. And that's by giving them a very
+[00:11:27] simple bioelectrical pattern that
+[00:11:29] basically just says make an eye here. We
+[00:11:31] don't know how to force the you know,
+[00:11:33] the all the we don't know how to
+[00:11:35] micromanage the the construction of an
+[00:11:36] eye. We have no idea how to how to
+[00:11:38] manage the tens of thousands of genes,
+[00:11:40] the stem cells, no idea. What we can do
+[00:11:42] is is do what the system um is really
+[00:11:45] good at doing, which is provide a prompt
+[00:11:47] that it will then propagate down to the
+[00:11:49] molecular level. Just like your mental
+[00:11:52] intent makes the chemistry of your
+[00:11:53] muscle cells uh act in concert, you
+[00:11:56] know, ions literally have to move in
+[00:11:57] order for you to act on your high level
+[00:12:00] uh goals, right?
+[00:12:01] Um in fact, uh in in fact, we we can we
+[00:12:04] can use this process to see the um the
+[00:12:06] cells propagating their agency. In this
+[00:12:08] case, the blue cells, this is a cross
+[00:12:10] section of a of an ectopic eye here. The
+[00:12:12] blue cells are the ones we injected with
+[00:12:14] our with our voltage modulator. They
+[00:12:16] then recruit a bunch of cells in their
+[00:12:18] neighbors to in their neighborhood to be
+[00:12:20] part of this eye. We didn't have to tell
+[00:12:21] them to do that. They already do that.
+[00:12:23] Once these cells are convinced, they
+[00:12:25] they recruit others. Lots of collective
+[00:12:27] intelligences do that too, like ants and
+[00:12:28] termites and so on. Now, in fact, um
+[00:12:31] collective intelligence uh goes goes
+[00:12:33] below the cellular level. We found that
+[00:12:35] molecular networks um inside of cells uh
+[00:12:39] are also capable of uh executing several
+[00:12:41] different kinds of uh learning,
+[00:12:43] including Pavlovian conditioning and and
+[00:12:45] and things like that, which we are now
+[00:12:47] using uh for for biomedical purposes.
+[00:12:49] So, um what's what's happening here is
+[00:12:52] that uh our entire our bodies are a
+[00:12:55] multi-scale competency architecture. At
+[00:12:57] every level, you have systems with
+[00:13:00] agendas. They have uh various degrees of
+[00:13:03] competency on the cybernetic hierarchy.
+[00:13:05] They operate in different spaces, and
+[00:13:07] only one of these do we currently know
+[00:13:09] how to talk to. That would be the
+[00:13:10] language using left hemisphere. And
+[00:13:12] that, of course, commands all our
+[00:13:13] attention as we think about behavior and
+[00:13:15] and we ask people what they, you know,
+[00:13:17] what they think and so on. But but the
+[00:13:19] biggest issue is that we simply don't
+[00:13:20] have yet uh ways of communicating with
+[00:13:23] all of these other um other kinds of
+[00:13:25] intelligences. So, I'll I'll get to
+[00:13:26] that. Part of part of the difficulty for
+[00:13:29] us is that these agents live in diverse
+[00:13:31] spaces. So, we as humans are obsessed
+[00:13:33] with vision. We can sort of recognize
+[00:13:36] intelligence of medium-sized objects
+[00:13:38] moving at medium speeds through
+[00:13:39] three-dimensional space. So, dogs and
+[00:13:41] and some birds and maybe a whale or an
+[00:13:43] octopus if if we really try. But uh
+[00:13:46] biology has been navigating spaces long
+[00:13:49] before there were brains and muscles. So
+[00:13:51] so cells navigate uh the the
+[00:13:53] high-dimensional space of gene
+[00:13:55] expressions. They navigate anatomical
+[00:13:57] space and physiological state space. I
+[00:13:59] do not believe that the
+[00:14:00] three-dimensional space of conventional
+[00:14:02] behavior is privileged in any way. I
+[00:14:04] think all of these spaces are worlds in
+[00:14:07] which intelligences that that care about
+[00:14:09] outcomes uh uh live out live out their
+[00:14:13] lives and strive and and and so on. And
+[00:14:15] that's covered in I mean this this paper
+[00:14:17] here. So let's talk about um so so so
+[00:14:20] that was a that was a set of uh stories
+[00:14:22] about um where natural agents come from,
+[00:14:25] the standard things you see in the
+[00:14:26] outside world. Let's look a little bit
+[00:14:28] at the plasticity of of uh what what's
+[00:14:30] possible around them. Well, first of
+[00:14:31] all, once we understand how the tissue
+[00:14:33] encodes future states, what we can do is
+[00:14:36] so this is this counterfactual story.
+[00:14:38] What we can do is go in and rewrite
+[00:14:40] them. This is um kind of like incepting
+[00:14:42] false memories, the way that Tonegawa
+[00:14:43] and other people have done in mammals in
+[00:14:46] neuroscience. So the bioelectrical
+[00:14:48] pattern of this planarian, this flatworm
+[00:14:50] that normally tells a piece, if you were
+[00:14:52] to cut this piece, they regenerate one
+[00:14:54] head, one tail. There it is. The
+[00:14:56] bioelectrical pattern that tells it how
+[00:14:57] many heads it should have is encoded
+[00:14:59] here bioelectrically. We can visualize
+[00:15:01] it, we can decode it, and we can change
+[00:15:03] it. When we do change it, nothing
+[00:15:05] happens. The animal is still one head,
+[00:15:06] one tail. Molecular markers of head is
+[00:15:09] only expressed up here, not back here.
+[00:15:11] So you would never know anything is is
+[00:15:13] different by looking at the gene
+[00:15:14] expression, by looking at the anatomy.
+[00:15:16] But if you cut them, then the cells
+[00:15:19] consult this goal state, which is their
+[00:15:21] current ground truth of what a proper
+[00:15:23] worm looks like, and they make a
+[00:15:24] two-headed animal. And here they are.
+[00:15:25] And you can ask all kinds of interesting
+[00:15:27] questions of what it's like to have two
+[00:15:29] brains in one body and and so on. So so
+[00:15:31] we can now we can now incept false
+[00:15:33] memories into this and this of course is
+[00:15:35] is part of the basis of our of our work
+[00:15:37] in regenerative medicine. We would like
+[00:15:38] to be able to talk to cells and get them
+[00:15:39] to build healthy new um healthy new
+[00:15:41] organs.
+[00:15:43] But uh the plasticity so so so the first
+[00:15:45] thing we just learned is that it's wow,
+[00:15:46] it's pretty easy actually to uh to
+[00:15:49] radically change um the sensory motor
+[00:15:52] architecture of an animal. Now now it
+[00:15:53] has two heads completely different. Uh
+[00:15:56] vertebrates can do this too. So this
+[00:15:57] again is that tadpole. You'll notice
+[00:15:59] that we prevented the primary eyes from
+[00:16:01] forming, but we put an eye on its tail.
+[00:16:03] And these animals, it turns out, the eye
+[00:16:05] does make an optic nerve. Here it is.
+[00:16:07] Sometimes it connects to the spinal
+[00:16:08] cord, sometimes nowhere at all. Uh these
+[00:16:11] animals can see. We know because we
+[00:16:13] built a machine to give them um visual
+[00:16:15] training uh and and testing in uh in in
+[00:16:19] in uh light based learning paradigms. Uh
+[00:16:22] so so this this should be this should be
+[00:16:24] really shocking. Um why why didn't it
+[00:16:27] take new rounds of selection,
+[00:16:28] adaptation, uh evolution basically to
+[00:16:31] radically change uh this this animal?
+[00:16:34] Uh it the the eye is no longer connected
+[00:16:36] to the brain. It's no longer in the
+[00:16:37] right place. Yeah, no problem. Zero
+[00:16:39] shot. It works right out of the box. We
+[00:16:41] don't need to do anything to to uh make
+[00:16:43] this behaviorally usable. That's really
+[00:16:45] strange. Um why why why does that work?
+[00:16:47] Why does that plasticity work?
+[00:16:51] There are other examples. So this is
+[00:16:52] this is one that I particularly like. Uh
+[00:16:54] if I had asked you what it would take to
+[00:16:56] uh get your shy slow reptile to work
+[00:16:58] like a cat and to uh act at the speed of
+[00:17:01] a cat and to play and all of that, you
+[00:17:03] might think it's uh millions of years of
+[00:17:05] evolution or maybe some neuroengineering
+[00:17:07] that we don't know how to do. Now,
+[00:17:08] apparently a passive prosthetic unlocks
+[00:17:10] all of that. So uh so there the turtle
+[00:17:13] is immediately able to uh to to to play
+[00:17:15] with the cat. It's, you know, apparently
+[00:17:16] motivated to to to chase him around and
+[00:17:18] so on. So even even small adjustments to
+[00:17:21] physical embodiments can unlock a
+[00:17:22] completely new cognitive domain. I don't
+[00:17:24] know if turtles for millions of years
+[00:17:26] had been uh sort of ready for this fast
+[00:17:28] paced life. It just it's just that the
+[00:17:30] friction with the with the ground
+[00:17:32] prevented them. I we we don't know. But
+[00:17:34] um you know, this this reminds us that
+[00:17:36] first of all, what what is the latent
+[00:17:38] space of possibilities?
+[00:17:40] Such such engineering changes are
+[00:17:42] important to be able to characterize
+[00:17:43] that. And then this idea that so here's
+[00:17:46] our here's our six-legged frog when we
+[00:17:48] ask the tissue to make additional limbs.
+[00:17:50] Regenerative medicine, uh the the um
+[00:17:53] sort of definitive ability to to grow
+[00:17:55] exactly um what you want um is going to
+[00:17:59] lead directly to freedom of embodiment.
+[00:18:01] So there's no stopping it. Uh as as soon
+[00:18:03] as we're able to communicate with cells
+[00:18:04] to get them to to grow uh healthy
+[00:18:07] tissue. So this means cancer, birth
+[00:18:09] defects, uh injuries, degenerative
+[00:18:11] disease, aging, all all of this will
+[00:18:12] will go away. Uh we you know, um not not
+[00:18:15] just our lab, but other labs are are
+[00:18:17] well on the way to this kind of control.
+[00:18:19] But at that point, people of course,
+[00:18:21] will ask, yeah, but why should I uh
+[00:18:23] stick to the body plan that random
+[00:18:26] actions of cosmic cosmic rays hitting
+[00:18:28] our cytoplasm over a million years? Why
+[00:18:30] why should we stick with that? We we
+[00:18:31] have we have better designs. Maybe you
+[00:18:32] want some wings or some tentacles or
+[00:18:34] something. And and all of that is
+[00:18:35] coming. And I see that as as freedom of
+[00:18:38] freedom of embodiment. And this raises
+[00:18:40] some some more interesting questions.
+[00:18:42] So uh when we think about agents, we
+[00:18:45] have to, as as I mentioned in embryonic
+[00:18:46] development, we have to think about
+[00:18:48] transformation and change. So here's a
+[00:18:50] particularly interesting example which
+[00:18:52] reminds us that perspectives are really
+[00:18:54] key.
+[00:18:55] So here's a caterpillar. It's a
+[00:18:57] soft-bodied kind of creature that crawls
+[00:18:59] around in a two-dimensional uh world
+[00:19:01] eating eating leaves. It has to turn
+[00:19:03] into this, a hard-bodied uh which which
+[00:19:05] matters because the controller for a for
+[00:19:07] a soft body or a hard body is completely
+[00:19:09] different.
+[00:19:10] Um a hard-bodied creature that flies
+[00:19:12] through the three-dimensional world,
+[00:19:13] doesn't care about leaves anymore, it
+[00:19:14] wants nectar, and it has a completely
+[00:19:16] different brain. In order to get from
+[00:19:18] here to there, the brain is is pretty
+[00:19:20] much torn up. Most of the connections
+[00:19:22] are broken. Most of the cells are killed
+[00:19:24] off. But it's now known that if you
+[00:19:26] train the caterpillar larvae, the moth
+[00:19:29] or butterfly that you get at the end
+[00:19:30] still remembers the original
+[00:19:32] information.
+[00:19:34] Uh let's set aside the question of how
+[00:19:35] exactly you can remember things even
+[00:19:38] though your brain is being torn up into
+[00:19:39] into pieces. That actually bodes pretty
+[00:19:41] well for regenerative therapeutics of of
+[00:19:44] degenerative brain disease and things
+[00:19:45] like that. But let's let's leave that
+[00:19:46] aside and look at the look at the um
+[00:19:48] remapping. The actual memories of a
+[00:19:50] butterfly of how to move in order to eat
+[00:19:53] leaves, of sorry, of a of a caterpillar
+[00:19:56] of how to move is on a leaf and eat it
+[00:19:59] are of no no use to the butterfly
+[00:20:01] whatsoever. What has to happen is those
+[00:20:03] memories have to be remapped onto an
+[00:20:05] entirely new body. So there again, this
+[00:20:07] is this is I think a sort of a preview
+[00:20:09] of that freedom of embodiment and and
+[00:20:11] and what's going to happen.
+[00:20:13] But but what's interesting is if we
+[00:20:14] start to look where the agents, what
+[00:20:16] what's going on with the agents here. So
+[00:20:18] so there are at least three
+[00:20:19] perspectives. There's the perspective of
+[00:20:20] the caterpillar facing an impending
+[00:20:23] singularity uh that might ask itself
+[00:20:25] like what what's going to happen to me
+[00:20:26] as an agent uh soon. You might take the
+[00:20:29] perspective of a butterfly to say that,
+[00:20:30] well, I I'm born in into this life, but
+[00:20:33] I seem to be saddled with some kind of
+[00:20:34] memories I can't quite figure out where
+[00:20:36] they came from. It wasn't from this
+[00:20:37] life. Uh where did these memories come
+[00:20:39] from? Why do I have them? Or you could
+[00:20:41] imagine the perspective of the memory
+[00:20:43] itself, and that seems really strange,
+[00:20:45] but we'll get to that of cognitive
+[00:20:46] patterns as agents um facing the paradox
+[00:20:49] of change.
+[00:20:50] You you live inside this this
+[00:20:52] caterpillar. If you're going to make it
+[00:20:54] into the future as as this being
+[00:20:56] transcends from a two-dimensional into a
+[00:20:58] higher dimensional world, you're going
+[00:20:59] to have to remap. You're going to have
+[00:21:01] to allow yourself to be changed. Some
+[00:21:03] parts of it will stay the same, of you
+[00:21:05] will stay the same. Some parts will will
+[00:21:06] change. That That's that are you still
+[00:21:08] the same and and and what what do you
+[00:21:09] want to do? That's the the paradox of of
+[00:21:12] change.
+[00:21:13] So so we've looked at the uh the
+[00:21:15] remarkable plasticity that life offers,
+[00:21:17] and so let's let's look at some uh at
+[00:21:18] some novel agents. So uh the the first
+[00:21:22] thing I want to show you is um we've
+[00:21:24] been building technology to uh straddle
+[00:21:27] this uh this this cycle that we all do,
+[00:21:30] first of all, as as agents where you
+[00:21:32] make predictions about the outside
+[00:21:33] world. It leads to certain observations.
+[00:21:36] There's a discrepancy when your model
+[00:21:37] has to be updated relative to what
+[00:21:39] happened, and you change your beliefs
+[00:21:40] and so on. So this is this is what what
+[00:21:43] all agents do as they make their way
+[00:21:44] through some problem space. But of
+[00:21:46] course, that's also the the loop of
+[00:21:48] science. That's exactly what we we we do
+[00:21:50] in science. And so part of our efforts
+[00:21:52] to automate this process of making
+[00:21:54] hypotheses, testing them in a high
+[00:21:56] throughput setting, and then and then
+[00:21:57] revising our ideas. So so for example,
+[00:22:00] AI based um discovery led us to create
+[00:22:03] um something like this. So this is uh
+[00:22:06] what what we affectionately call uh
+[00:22:07] Mombot. This is um a joint project with
+[00:22:10] Josh Bongard's lab at UVM and Doug
+[00:22:13] Blackiston uh who is my postdoc and now
+[00:22:15] is has his own lab at Tufts.
+[00:22:17] So uh what what what this system does is
+[00:22:20] it has these little wells and you put uh
+[00:22:22] living cells into the wells and then the
+[00:22:24] system has an AI that tries to uh infer
+[00:22:27] from it from its it tries to make
+[00:22:29] predictions of what kind of stimuli,
+[00:22:31] this is not the genetic rewiring or
+[00:22:33] anything like that, but stimuli, what
+[00:22:34] kind of stimuli would have to be given
+[00:22:36] to those cells to get them to do
+[00:22:38] something uh interesting, some desired
+[00:22:40] function. Then it characterizes as
+[00:22:42] cameras and and various ways to see what
+[00:22:44] happened, um having provided optical,
+[00:22:47] haptic, uh chemical other, electrical
+[00:22:49] other stimuli, what happened? And then
+[00:22:51] go back and revise its hypothesis,
+[00:22:53] right? So so it does the full loop of
+[00:22:55] science right here. The only thing it
+[00:22:56] needs is for us to load fresh cells, um
+[00:22:59] fresh cells. Otherwise otherwise uh it
+[00:23:01] is it is doing that.
+[00:23:03] Now, um what's what's happening here is
+[00:23:06] is really interesting. You can again,
+[00:23:08] the question of where where is the
+[00:23:09] agent? You can think about this in three
+[00:23:10] ways. First of all, this is basically
+[00:23:13] you can think of it as just a translator
+[00:23:15] interface. All all this thing is doing
+[00:23:17] is is enabling us as human scientists to
+[00:23:19] communicate to the cellular collective
+[00:23:20] intelligence. It will help us crack the
+[00:23:23] morphogenetic code. What stimuli do we
+[00:23:25] give to cells to get them to do what we
+[00:23:27] want? So you can think about it as an
+[00:23:28] interface between us and this other
+[00:23:30] agent. Or you can think about the Monbot
+[00:23:33] being the agent and what it's doing is
+[00:23:35] it doesn't explore three-dimensional
+[00:23:37] space. It can't move. It's not it's not
+[00:23:38] wheeling around our lab, but it can
+[00:23:40] absolutely explore anatomical uh uh
+[00:23:42] morphospace. And it's exploring the
+[00:23:44] space of of form and function through
+[00:23:47] the biological interface. The cells, the
+[00:23:49] living cells that we put in there are
+[00:23:51] its retina, its sensors, its effectors.
+[00:23:54] And it is basically as as the rest of
+[00:23:56] us, a a brain in a vat that uh interacts
+[00:24:00] with the outside world via a very
+[00:24:02] particular interface. So here this AI
+[00:24:03] has a biological interface that it uses
+[00:24:06] to palpate the world and learn about the
+[00:24:07] world. Of course, you can also flip it
+[00:24:10] and you can say that actually the Monbot
+[00:24:11] is the prosthetic. It's a much cleverer
+[00:24:13] version of the skateboard that the
+[00:24:15] Xenobot cells um that I'll show you in a
+[00:24:17] minute what what why why I'm calling
+[00:24:19] them Xenobots. Uh that the cells inside
+[00:24:21] this machine are being given novel
+[00:24:23] opportunities uh uh in in in in that in
+[00:24:27] that space of of form and function. So
+[00:24:28] the xenobot is basically acting as a
+[00:24:30] prosthetic and at least in principle,
+[00:24:32] they by their actions, they can
+[00:24:33] certainly affect what the xenobot does
+[00:24:35] next and thus change their own future.
+[00:24:37] So they're basically to to some extent,
+[00:24:39] and I'm not saying there's a any kind of
+[00:24:40] a a long-term planning or anything like
+[00:24:42] that, I'm just saying that functionally
+[00:24:44] they have a they have a say in their
+[00:24:45] future as a as a as a a lineage of of
+[00:24:48] beings.
+[00:24:50] So so um what what cells do we actually
+[00:24:52] put in there? Well, one of the things we
+[00:24:53] put in there are frog epithelial cells.
+[00:24:55] These are derived from early frog
+[00:24:57] embryos. We isolate them. Uh they don't
+[00:24:59] die or crawl away from each other or
+[00:25:01] form a boring flat um 2D cell culture.
+[00:25:04] They self-assemble here into these
+[00:25:05] little They don't all look like a little
+[00:25:06] horse. I just I just think this is a
+[00:25:08] cute picture. Uh they self-assemble into
+[00:25:10] these little little um clumps. The
+[00:25:11] little clumps find bigger clumps.
+[00:25:13] Eventually, they come together and they
+[00:25:15] make this kind of thing that uses cilia
+[00:25:17] to move around, little little hairs that
+[00:25:19] row against the water.
+[00:25:20] They have different movements. Uh they
+[00:25:22] have collective behaviors. You can you
+[00:25:24] can fashion them into certain shapes if
+[00:25:26] you if you want to. You can make these
+[00:25:27] swimming donuts. Um here's one uh
+[00:25:30] traversing a um a kind of maze.
+[00:25:34] So so it's it's swimming down here. It
+[00:25:35] takes a turn without hitting the
+[00:25:37] opposite wall, so it takes this turn.
+[00:25:38] And at this point, it spontaneously
+[00:25:40] turns around and goes back where it came
+[00:25:41] from. We didn't do anything to cause
+[00:25:43] that. It has its own spontaneous
+[00:25:44] behaviors.
+[00:25:46] When you put a calcium uh a calcium
+[00:25:49] reporting dye, so this is what people
+[00:25:50] use to image brain activity, you find
+[00:25:53] that these guys have very active um
+[00:25:55] computational
+[00:25:56] uh uh systems going on. The calcium
+[00:25:58] signaling is a readout of generic
+[00:26:00] computational processes. Remember,
+[00:26:02] there's no neurons here. These are just
+[00:26:03] epithelial cells. They're going to be
+[00:26:04] skin. So so there's no neurons, but
+[00:26:06] there's plenty of signaling. And so you
+[00:26:08] can uh use the tools from neuroscience
+[00:26:11] like tools related to causal emergence,
+[00:26:13] phi, all of that. You can use them to
+[00:26:15] analyze these guys exactly the way that
+[00:26:17] um people analyze human brains. And then
+[00:26:20] we find out that these these xenobots
+[00:26:22] are uh having signaling that is as
+[00:26:24] different from its null model as human
+[00:26:27] fMRI data is from their null models. And
+[00:26:30] I'm not saying that uh these guys are
+[00:26:32] like human brains. I'm saying that both
+[00:26:33] these and human brains are doing
+[00:26:35] something much more much more
+[00:26:36] fundamental that's not about neurons um
+[00:26:38] at all. Uh they Xenobots have uh
+[00:26:42] hundreds of uh uh new genes expressed
+[00:26:44] that they would not have expressed in
+[00:26:46] the body. If you look at those, you find
+[00:26:48] interesting things. For example, a
+[00:26:49] cluster related to sensory perception of
+[00:26:51] sound. Uh uh we saw that and we said,
+[00:26:54] wow, could it possibly be that these
+[00:26:56] guys can hear? So we put speakers under
+[00:26:58] the dish. Sure enough, we found out that
+[00:27:00] when you turn on sound, uh they do
+[00:27:02] change their motile behavior, so they
+[00:27:03] can detect uh they can detect the sound
+[00:27:06] in a way that frog embryos do not do. So
+[00:27:08] these are novel capabilities.
+[00:27:10] Um they can also learn. This will this
+[00:27:12] will be uh this will be out right now.
+[00:27:13] It's just a preprint. It'll be out soon
+[00:27:14] in um in Science Advances. They can form
+[00:27:16] memories. They can form at least two
+[00:27:18] different memories of of uh experiences.
+[00:27:21] They can hold them for at least 24
+[00:27:23] hours. [gasps] And they do this other uh
+[00:27:26] amazing thing, which is to um you know,
+[00:27:28] up until now, we've been talking about
+[00:27:30] origins of agents. So there's the
+[00:27:31] natural sort of evolutionary origin.
+[00:27:33] Then there are uh modifications made on
+[00:27:36] that evolutionary origin. But here's a
+[00:27:38] brand new origin that as far as we can
+[00:27:40] tell has never existed on Earth and no
+[00:27:42] other creature does it, kinematic
+[00:27:44] self-replication.
+[00:27:45] So if you sprinkle a bunch of loose
+[00:27:46] epithelial cells in dishes with these
+[00:27:49] Xenobots, what ends up happening is the
+[00:27:51] Xenobots uh uh collect them into piles,
+[00:27:53] both individually and and collectively.
+[00:27:55] These little these little piles become
+[00:27:58] uh the next generation of Xenobots. And
+[00:28:00] guess what they do? They do the same
+[00:28:01] thing and they make the next generation
+[00:28:02] and the next generation. So these beings
+[00:28:04] are coming from an entirely new process
+[00:28:07] of kind of like um von Neumann's dream
+[00:28:09] of a machine that goes around and makes
+[00:28:11] copies of itself from stuff it finds in
+[00:28:12] the environment. But basically, this is
+[00:28:15] this is uh it's it's it's it's several
+[00:28:18] times removed from the standard
+[00:28:19] processes by which beings come uh come
+[00:28:21] into the world.
+[00:28:24] Now, in case you're thinking that this
+[00:28:25] is some weird uh embryonic frog uh
+[00:28:29] specialty, uh I would ask you what your
+[00:28:31] cells would do if I liberated them your
+[00:28:33] body. And here's one example. We call
+[00:28:36] these anthrobots. So if you were to
+[00:28:37] sequence this, uh you you might think
+[00:28:39] that this at first you might think that
+[00:28:41] this is something we got from the bottom
+[00:28:43] of a pond somewhere. It looks like a
+[00:28:44] primitive organism. If you sequence it,
+[00:28:46] all you will see is 100% homo sapiens.
+[00:28:49] These are just like with the xenobots,
+[00:28:50] we do no genetic editing, we do no
+[00:28:52] synthetic biology circuits, no
+[00:28:54] scaffolds, no weird nanomaterials. We
+[00:28:56] are just releasing the uh native
+[00:28:58] capabilities of these cells and asking
+[00:29:00] them, what would you do if the other
+[00:29:01] cells in the body weren't bullying you
+[00:29:03] into a very specific narrow um type of
+[00:29:05] life? Well, these are your tracheal
+[00:29:07] epithelial cells obtained from adult,
+[00:29:09] not embryonic, adult human donors. They
+[00:29:12] self-assemble into a little little
+[00:29:13] critter like this. It runs around. Um
+[00:29:16] these guys have over 9,000
+[00:29:18] differentially expressed genes uh and
+[00:29:21] they have lots of weird capabilities.
+[00:29:22] And for example, if you if you put them
+[00:29:25] down on a dish of human neurons, which
+[00:29:27] have a big uh scratch through them like
+[00:29:29] this, the wound, they'll gather in a
+[00:29:30] little group which we call a superbots
+[00:29:32] cluster. And then 4 days later, you see
+[00:29:34] that what they what they're start what
+[00:29:35] they're doing is knitting across the
+[00:29:37] gap. This is what happens. They heal the
+[00:29:38] wound. Now, no nobody had any idea that
+[00:29:41] your tracheal cells which sit there
+[00:29:43] quietly for decades dealing with mucus
+[00:29:45] and air particles and so on, have
+[00:29:47] [gasps] the ability to run around on
+[00:29:48] their own and in fact, um heal neural
+[00:29:50] cells. But they do. Uh and this is just
+[00:29:52] the first thing we we observe. There's
+[00:29:54] plenty more. They have four discrete
+[00:29:56] kinds of behaviors with transition
+[00:29:58] probabilities, not 12, not one, but
+[00:30:00] exactly four.
+[00:30:02] Uh and again, this is this is the
+[00:30:03] characterization of entirely um novel
+[00:30:05] being that uh had had never been seen
+[00:30:07] before. So now uh we enter the last uh
+[00:30:09] and and probably the weirdest part of
+[00:30:11] this talk uh if the previous stuff
+[00:30:14] wasn't uh wasn't unusual enough, which
+[00:30:16] is where we start to ask what what are
+[00:30:18] where do the cognitive properties of new
+[00:30:20] beings come from? So obviously for
+[00:30:22] biology, this is important. For
+[00:30:23] evolution, this is important, but also
+[00:30:25] for us as a as a society and as a
+[00:30:27] species, we we make new things all the
+[00:30:29] time and we barely have the beginnings
+[00:30:31] of a science of uh where their
+[00:30:34] properties are are going to come from.
+[00:30:36] So So let's let's talk about this. First
+[00:30:38] First just the biological side. So uh we
+[00:30:41] we know when we paid the computational
+[00:30:44] cost of making a good frog or or a or a
+[00:30:47] good tadpole, and that was at least we
+[00:30:49] think we do, uh in the eons, that is the
+[00:30:51] story goes, the eons of uh the frog
+[00:30:53] genome bashing against the environment.
+[00:30:55] And basically what that did was kill off
+[00:30:57] everything that didn't do exactly this.
+[00:30:59] So so there's a developmental set of
+[00:31:01] developmental stages, there's some
+[00:31:02] tadpoles. Great. Uh that's the the the
+[00:31:05] price here was paid by the generate and
+[00:31:07] test of of evolution.
+[00:31:09] When did we pay the the cost, the
+[00:31:11] computational cost of developing a good
+[00:31:13] xenobot or a good anthrobot? They
+[00:31:15] they've never existed before. There's
+[00:31:16] never been selection pressure to do any
+[00:31:18] of the things that xenobots and
+[00:31:19] anthrobots do. Their properties are not
+[00:31:21] currently uh or or perhaps at all
+[00:31:23] derivable from their from their genomes.
+[00:31:26] Uh nobody had any idea that they were
+[00:31:28] that it was even possible to do that or
+[00:31:29] what they would do. You know, we still
+[00:31:31] have just barely scratched the surface
+[00:31:33] of their capabilities. Where does all
+[00:31:35] that come from? You can't just say it's
+[00:31:36] evolution. And it's also not enough to
+[00:31:38] just say that, well, emergence, you
+[00:31:40] know, complex life is complex and at the
+[00:31:42] time that you were selecting for humans
+[00:31:43] and frogs, you also somehow got xenobots
+[00:31:46] and anthrobots. That's not That's not
+[00:31:47] good enough. The whole point of
+[00:31:48] evolutionary theory was to uh insist on
+[00:31:51] a tight uh uh specificity between the
+[00:31:54] set of environments that that a being
+[00:31:57] had to go through and then whatever its
+[00:31:58] properties are now. That was sort of the
+[00:32:00] whole point. So so what what exactly is
+[00:32:02] is going on here? I would also point
+[00:32:04] out, and I don't have time to um to sort
+[00:32:06] of dwell on the data, but I'm happy to
+[00:32:07] answer questions, that that that amazing
+[00:32:10] plasticity of biology to do things that
+[00:32:12] seemingly uh it had never been asked to
+[00:32:14] do before is not a special trick of
+[00:32:17] biology. Even extremely simple, fully
+[00:32:20] deterministic systems, and we and we use
+[00:32:23] these because the biology is so complex
+[00:32:25] and we never know all the mechanisms and
+[00:32:26] somebody will always say there's some
+[00:32:27] sort of quantum something that that
+[00:32:29] we've missed.
+[00:32:30] Uh in in simple deterministic systems
+[00:32:33] where we know exactly what we've put in
+[00:32:35] and what we got out, you see the same
+[00:32:37] phenomenon. You see the these so-called
+[00:32:40] side quests that systems are doing aside
+[00:32:43] from what the algorithm is forcing them
+[00:32:45] to do. It requires um being able to look
+[00:32:48] that in new ways. We've studied for
+[00:32:49] example uh uh sorting algorithms which
+[00:32:52] have been looked at by every computer
+[00:32:54] science student for the last 80 years
+[00:32:56] and it turns out that yeah, they they
+[00:32:58] they they sort the numbers all right,
+[00:32:59] but at the same time they're doing other
+[00:33:01] things perfectly recognizable to
+[00:33:03] behavior scientists like delay
+[00:33:04] gratification that have no provision in
+[00:33:07] the code. And so this becomes really
+[00:33:09] important um here. Uh we we are now
+[00:33:12] studying a phenomenon I call free lunch.
+[00:33:14] It isn't really free. It's sort of
+[00:33:16] discounted or subsidized or something,
+[00:33:18] but but uh but that doesn't sound as
+[00:33:20] good. So
+[00:33:21] so the point of a free lunch is to
+[00:33:22] quantify the following uh uh gap in our
+[00:33:25] knowledge. We believe that currently I
+[00:33:28] think I think most people believe that
+[00:33:30] whatever competency your system has,
+[00:33:32] whether it be a computational system or
+[00:33:34] a biological system, whatever competency
+[00:33:36] it has, it arrived there through effort
+[00:33:38] paid in three ways.
+[00:33:40] And and and people generally don't
+[00:33:42] believe there's any such thing as a as a
+[00:33:43] free lunch and we're sort of raised in a
+[00:33:45] kind of um scarcity mentality for for
+[00:33:47] order and and uh uh and and competency
+[00:33:50] and so on. But but some combination of
+[00:33:53] design, meaning meaning engineering, uh
+[00:33:55] selection or learning, some combination
+[00:33:57] of those three things should be is is is
+[00:33:59] how we get competency. Everything else
+[00:34:01] is is is sort of junk. And this is both
+[00:34:03] Darwin and Paley agreed on this. They
+[00:34:05] they disagreed which of these things was
+[00:34:07] critical, right? So so Paley thought it
+[00:34:08] was this, Darwin thought it was that,
+[00:34:10] but they both agreed that most of the
+[00:34:11] universe is is disordered and that you
+[00:34:14] really need a very um a lot of you you
+[00:34:16] need to pay a lot of effort in order to
+[00:34:18] get competent competent things.
+[00:34:20] Um but but you can you can you can start
+[00:34:23] to uh you can start to look at the
+[00:34:24] things that both the biologicals and the
+[00:34:27] computational systems, again, even
+[00:34:29] minimal ones and then we can I think
+[00:34:31] extrapolate from, you know, once once
+[00:34:33] you see bubble sort doing certain
+[00:34:34] things, then then the question of what
+[00:34:36] the LLMs are doing is is viewed in a
+[00:34:38] very different different light.
+[00:34:39] When you see things um navigating the
+[00:34:42] space of of uh of of solutions to
+[00:34:45] certain problems, and there are many
+[00:34:46] ways, you know, you can navigate it like
+[00:34:48] most of us do, which is laboriously sort
+[00:34:50] of grind through the problem, then then
+[00:34:52] you can take leaps like like von
+[00:34:53] Neumann, who doesn't need to show all
+[00:34:55] the steps, you sort of have these
+[00:34:56] intuitive leaps. And then you got
+[00:34:57] somebody like Ramanujan who just sort of
+[00:35:00] hears theorems whispered to him by what
+[00:35:02] he said was a Hindu goddess. There there
+[00:35:04] are different different uh efficiencies
+[00:35:06] with which different systems navigate
+[00:35:08] the space of possible solutions.
+[00:35:11] So when you find, for example, human
+[00:35:13] creatives and so on that uh seem to like
+[00:35:16] download a symphony or something else,
+[00:35:18] uh that that would be difficult to
+[00:35:20] either account for or more importantly
+[00:35:22] reproduce. You know, if you if you think
+[00:35:24] that these things are still happening,
+[00:35:25] let let's see it. Um, you know, let's
+[00:35:27] let's make one uh and and see if you can
+[00:35:28] make that happen. Um when when you see
+[00:35:32] that, what we call we we call that
+[00:35:33] inspiration. And the degree of
+[00:35:35] inspiration or intuition or whatever is
+[00:35:37] basically the delta between what you
+[00:35:39] actually got and the conventional steps
+[00:35:41] that that you're able to see the system
+[00:35:43] taking. And we can quantify this and and
+[00:35:45] we have started to quantify this and if
+[00:35:47] I had another hour, I could tell you um
+[00:35:49] some amazing things that cells and
+[00:35:51] groups of cells and molecular networks
+[00:35:53] are doing that uh is really, you know,
+[00:35:56] way, way more efficient than it has any
+[00:35:58] right to be. So
+[00:36:00] so I think what we're looking at here is
+[00:36:01] a generic process which then is very
+[00:36:04] important to debates, you know, when
+[00:36:05] people say, well, this thing's just uh
+[00:36:07] it's an AI, it just follows an
+[00:36:09] algorithm. I'm I'm an actual human, you
+[00:36:10] know, I have intuition and even though,
+[00:36:12] I mean, you know, you're you're
+[00:36:13] biochemistry all the way down too in a
+[00:36:15] certain sense, but uh people people do
+[00:36:17] think there's some kind of difference
+[00:36:19] between algorithms and uh and and life.
+[00:36:21] And I I think it's a fundamentally the
+[00:36:23] same, it's fundamentally the same set of
+[00:36:25] processes. It is not that we are
+[00:36:27] machines, it is not that we are well
+[00:36:28] described by algorithms, that's not it
+[00:36:30] at all. My point is that the standard
+[00:36:32] model of of algorithms is basically um
+[00:36:34] broken and it does not capture us, but
+[00:36:36] it also does not capture quote-unquote
+[00:36:38] machines. In fact, I'm not at all sure
+[00:36:40] there are any machines in the standard
+[00:36:41] sense of of the word.
+[00:36:43] So so we're interested in this and and
+[00:36:44] this question of like, is it really
+[00:36:46] plausible that whatever it is that that
+[00:36:47] humans are doing is just going to sort
+[00:36:49] of wink out when we when we start um
+[00:36:50] hybridizing and so on. I I don't think
+[00:36:52] it's plausible at all.
+[00:36:54] Now, this this had been noted um noted
+[00:36:56] before. Uh for example, uh uh Stu Stu
+[00:36:59] Kaufman uh uh pointed out that we get
+[00:37:01] order for free that is neither designed,
+[00:37:03] evolved or trained uh because random
+[00:37:06] networks do some interesting things.
+[00:37:08] Uh some some other people did too. Uh
+[00:37:11] and then and then Braidenberg uh show
+[00:37:12] said this in his paper uh showing
+[00:37:15] interesting complex behaviors from very
+[00:37:18] simple systems. He said, and yet we know
+[00:37:19] very well, there is nothing in these
+[00:37:21] vehicles that we have not put in
+[00:37:23] ourselves. And I think this is a
+[00:37:24] fundamentally mistaken assumption. And
+[00:37:26] of course, it is an assumption, right?
+[00:37:27] It's not it's not a result. Uh it's a
+[00:37:29] it's an it's an axiom that that a lot of
+[00:37:31] people take and and I think it's I think
+[00:37:32] it's wrong. So, where could where could
+[00:37:34] information possibly come from if it if
+[00:37:36] it isn't uh physics or history, meaning
+[00:37:39] selection or or design, where else could
+[00:37:41] it possibly come from? Well, we have one
+[00:37:44] um we we have one very rich uh precedent
+[00:37:47] and that's for let's start with
+[00:37:48] mathematics. So, what you're looking at
+[00:37:50] here is a uh a map of the Halle plot of
+[00:37:54] a very simple function in complex
+[00:37:56] numbers. Here's here's a video that you
+[00:37:58] can make of this thing by slowly
+[00:37:59] changing these. Um all of these and it
+[00:38:02] doesn't hurt that it's very sort of
+[00:38:03] organic looking, but but this incredible
+[00:38:05] beautiful structure is in some way
+[00:38:07] indexed by this tiny little formula.
+[00:38:09] And you can ask yourself, where where is
+[00:38:12] this uh where what's the source of the
+[00:38:14] specifics? Not just that it's complex,
+[00:38:16] but but this specific thing. Why is it
+[00:38:18] like this and not like something else?
+[00:38:20] There is no fact of physics that
+[00:38:21] explains that. In fact, you couldn't
+[00:38:22] change anything in the physical world
+[00:38:24] and make this be different. There is no
+[00:38:25] fact of selection. This didn't undergo
+[00:38:27] some sort of selection process. Uh there
+[00:38:29] is no design here. There's something
+[00:38:31] else going on. And so, platonist
+[00:38:33] mathematicians for thousands of years
+[00:38:34] have sort of made their peace with the
+[00:38:36] idea that there seem to be patterns uh
+[00:38:39] and and facts and truths and and and so
+[00:38:41] on that are not uh reducible to physics.
+[00:38:44] They matter. They matter for physics and
+[00:38:46] for biology and so on. That's what I I'm
+[00:38:48] going to argue. Uh but they're not but
+[00:38:51] they're not they don't come from that
+[00:38:52] space. They they and and and also the
+[00:38:54] mathematicians commit to the idea that
+[00:38:56] this isn't just random uh emergent facts
+[00:38:59] that happen to hold in our world and we
+[00:39:00] can sort of catalog them. No, this is a
+[00:39:02] tractable uh space and and organized
+[00:39:06] latent space of patterns which we can
+[00:39:08] systematically investigate. And so what
+[00:39:10] I'm going to propose and and and I I
+[00:39:12] think, you know, biologists and and and
+[00:39:14] cognitive scientists mostly have have
+[00:39:16] kind of ignored this because as long as
+[00:39:17] it stays over in the math department, it
+[00:39:19] doesn't really doesn't really bother us
+[00:39:20] and we can pretend that that some kind
+[00:39:22] of physicalism to monism is okay.
+[00:39:25] And and and and look for look for
+[00:39:27] conventional causes for everything. But
+[00:39:29] I don't think that's going to be
+[00:39:30] possible. And uh in order to make use of
+[00:39:32] these ideas, we have to remember that
+[00:39:34] these patterns don't have to be static
+[00:39:36] patterns. They can encode policies. They
+[00:39:38] can encode behavioral policies. So what
+[00:39:40] I'm going to do here is generalize the
+[00:39:42] notion of patterns in two ways. First,
+[00:39:44] I'm going to generalize it across
+[00:39:45] domains. So I'm going to say that
+[00:39:47] patterns are policies of navigating all
+[00:39:50] kinds of spaces, physiological,
+[00:39:52] metabolic, metabolic, morphological,
+[00:39:54] behavioral, linguistic, all kinds of
+[00:39:56] problem spaces. These are not
+[00:39:57] fundamentally different things. They are
+[00:39:59] all navigated by systems that have some
+[00:40:02] kind of policy for doing so. Evolution
+[00:40:03] knows this perfectly well. Evolution
+[00:40:06] pivots the exact same uh set of policies
+[00:40:08] through all different kinds of spaces.
+[00:40:10] This hearkens back to what I told you
+[00:40:12] about uh bioelectrics uh being the the
+[00:40:15] sort of morphogenetic ancestor of of of
+[00:40:18] brain function later on. Yeah, biology
+[00:40:20] does this all the time, pivots these
+[00:40:21] things through spaces. Biology does not
+[00:40:23] choose privileged spaces. Um so that's
+[00:40:25] the first thing. We're going to
+[00:40:26] generalize Paul, but when I say
+[00:40:27] patterns, I mean any of these kind of
+[00:40:29] policies. And the other thing I'm going
+[00:40:31] to say is uh what if what if these
+[00:40:33] patterns are not just passive uh forms
+[00:40:36] as I just showed you a minute ago? What
+[00:40:38] if what if they're at different
+[00:40:39] locations on the cybernetic hierarchy?
+[00:40:41] So what I'm proposing here, and again,
+[00:40:43] it would, you know, take me a lot longer
+[00:40:45] to to really make this um flesh this
+[00:40:47] out, but I just want to introduce this
+[00:40:48] to people so they can uh they can they
+[00:40:50] can see uh this this part of the work.
+[00:40:52] Uh here here's what I think. I think uh
+[00:40:54] what we call math is just the behavioral
+[00:40:57] science of a very thin layer of that
+[00:40:58] platonic space. These are the patterns
+[00:41:00] that are um simple they're they're they
+[00:41:03] sit still long enough for you to do
+[00:41:04] derivations and proofs and things like
+[00:41:06] that. Physics is what we call the
+[00:41:07] behavior science of things that are
+[00:41:09] constrained by these patterns. Physics
+[00:41:11] operates on constraints, most of them
+[00:41:12] defined by mathematics, maybe all of
+[00:41:14] them. Biology is the behavior science of
+[00:41:16] things that are enabled by these
+[00:41:18] patterns. And I think what we have here
+[00:41:20] is a platonic space that doesn't just uh
+[00:41:22] include the stuff mathematicians study,
+[00:41:24] but all kinds of other things that
+[00:41:27] encode policies with with problem
+[00:41:29] solving properties that are readily
+[00:41:31] recognizable by behavioral scientists as
+[00:41:33] kinds of minds. In other words, um I
+[00:41:36] think the relationship between mind and
+[00:41:38] brain is basically the same as between
+[00:41:39] math and physics. This is a
+[00:41:41] non-physicalist uh view. I do not think
+[00:41:43] physicalism is is correct. I think
+[00:41:46] a a a functional role for uh various
+[00:41:49] kinds of patterns that at least some of
+[00:41:51] them look like math are critical to
+[00:41:53] understand what minds are and where they
+[00:41:54] come from. And the final thing and then
+[00:41:56] and then I'll stop.
+[00:41:58] The final uh uh kind of symmetry that I
+[00:42:00] want to exploit is is the following.
+[00:42:02] Yes, I think that physical bodies are
+[00:42:05] basically front-end interfaces for
+[00:42:07] various patterns of of behavior and we
+[00:42:10] can see immediately uh what that this is
+[00:42:12] a continuum. So for example, there are
+[00:42:14] the static patterns that mathematicians
+[00:42:16] study, but then you have things like the
+[00:42:17] theorems of cybernetics, which have one
+[00:42:19] foot in the math department, one foot in
+[00:42:21] the behavior science department or in
+[00:42:22] the psychology department.
+[00:42:24] You know, as as we showed, even coupled
+[00:42:26] ordinary differential equations can do
+[00:42:27] Pavlovian conditioning and habituation
+[00:42:29] and sensitization. Is that are they math
+[00:42:32] or are they psychology? What what what
+[00:42:33] is that? So so I propose that there's
+[00:42:36] actually a spectrum of different kinds
+[00:42:37] of patterns which are focused on by
+[00:42:40] different uh disciplines and names, but
+[00:42:42] they are fundamentally the same thing.
+[00:42:44] And not only do cognitive agents host
+[00:42:47] various thought patterns in their
+[00:42:49] cognitive excitable medium, but they
+[00:42:51] themselves are patterns and this is this
+[00:42:54] is something that uh that will William
+[00:42:56] James posited long ago, which is that
+[00:42:58] the distinction between thought and
+[00:42:59] thinker is actually not um not not not
+[00:43:02] not a good uh you know, not not a good
+[00:43:04] strong distinction. And so we've been
+[00:43:06] we've been working on this is is
+[00:43:07] dissolving the distinction between
+[00:43:09] passive data and some agent that has to
+[00:43:11] search through that data. I I think all
+[00:43:13] of those are um are are going not going
+[00:43:15] to survive the next couple of decades,
+[00:43:17] those those distinctions. And so you you
+[00:43:19] know, you can you can think about the
+[00:43:20] different patterns uh that occur in in
+[00:43:22] excitable media and which of those
+[00:43:24] patterns look like what what sorts of um
+[00:43:26] what sorts of things. So so we have a
+[00:43:28] research program on machine inspiration.
+[00:43:30] We are literally looking at um where
+[00:43:32] different kinds of simple beings are
+[00:43:34] getting their competent uh properties.
+[00:43:36] There'll be a bunch of papers on this uh
+[00:43:38] in the in the beginning of 27. And then
+[00:43:40] I think that what we're doing as uh when
+[00:43:43] we when we make these these new kinds of
+[00:43:45] uh new kinds of beings is is basically
+[00:43:48] sticking periscopes into that space to
+[00:43:49] ask what kind of patterns exist, right?
+[00:43:52] And you can you can look here we have a
+[00:43:53] whole symposium on this on this space
+[00:43:55] going about 40 different talks by
+[00:43:56] different groups. And fundamentally, I
+[00:43:59] think that the that that the root of our
+[00:44:02] um uh of of our uh being as as agents is
+[00:44:06] not a distinct thing for biologists here
+[00:44:09] with our last universal common ancestor
+[00:44:11] and then machines or something else. I
+[00:44:13] think all of us are cognitive kin. I
+[00:44:15] think we are rooted in something that's
+[00:44:17] very different than the laws of physics
+[00:44:19] or biology or or history or anything
+[00:44:20] else. We are rooted in this space that
+[00:44:23] we must now characterize. So I'm going
+[00:44:25] to stop here and just uh say that uh I
+[00:44:27] think it's really important to uh
+[00:44:29] ameliorate our mind blindness with with
+[00:44:31] tools. I think that we have now model
+[00:44:33] systems to understand where agents come
+[00:44:35] from, all the different ways that they
+[00:44:37] can uh start to be embodied in our
+[00:44:39] world.
+[00:44:40] I think that physical objects, and this
+[00:44:42] includes machines, cells, embryos,
+[00:44:44] bodies, cyborgs, AIs, all of it are
+[00:44:47] basically pointers into a space of that
+[00:44:49] uh those patterns. They're interfaces or
+[00:44:51] or thin clients or something like that.
+[00:44:53] No wonder we see free lunches. Our
+[00:44:54] accounting is all wrong. We've been
+[00:44:56] characterizing the front end of a dumb
+[00:44:57] terminal instead of um the patterns that
+[00:44:59] that are in the that are that are
+[00:45:00] driving it. And so we have a of of a
+[00:45:03] very vital research program going trying
+[00:45:06] to characterize the space of these
+[00:45:07] patterns, determine the mapping, why do
+[00:45:09] they come into certain uh certain
+[00:45:11] interfaces, learn to encourage and
+[00:45:12] suppress them. I think this is going to
+[00:45:14] be critical for humanity to survive and
+[00:45:17] to develop interfaces to communicate
+[00:45:19] with them. And and we've we've been
+[00:45:20] communicating with some really strange
+[00:45:21] things, way weirder than than organs and
+[00:45:24] cells and and and so on.
+[00:45:25] So so I think this is critical because
+[00:45:27] uh in the future, this is our world. We
+[00:45:29] are going to have to develop an ethical
+[00:45:31] symbioses with pretty much every
+[00:45:34] possible combination of evolved
+[00:45:35] material, engineered material, software,
+[00:45:37] and the patterns that they host from the
+[00:45:39] space, which is very poorly
+[00:45:41] characterized. So I'll just thank the uh
+[00:45:43] the people who did all the work that I
+[00:45:44] showed you, um and uh uh our our various
+[00:45:47] funders and uh disclosure. There's
+[00:45:49] there's four companies that have uh
+[00:45:51] licensed various parts of what I just
+[00:45:52] said from us. So um thank you. Um I'll
+[00:45:54] stop here.

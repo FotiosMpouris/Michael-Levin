@@ -1,10 +1,10 @@
 ---
 title: "Cognition in cells (basal and diverse intelligence)"
 created: 2026-10-15
-updated: 2026-12-17
+updated: 2026-12-24
 type: topic
 tags: [#topic, #cognition-in-cells]
-sources: [raw/transcripts/2026-12-13-oE4L8kJjZDc.txt, raw/transcripts/2026-12-13-tJ-hbgKFuxA.txt, raw/transcripts/2026-12-13-iOo-4nyqtzI.txt, raw/transcripts/2026-12-13-kH-pGld8rH4.txt, raw/transcripts/2026-12-13-FKL0v7CnmzA.txt, raw/transcripts/2026-12-05-EmFuAAFRFt0.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-05-cjd8T38HkuU.txt, raw/transcripts/2026-12-05-jenXIqUE4vA.txt, raw/transcripts/2026-12-05-zsK5KFoQv1Y.txt, raw/transcripts/2026-12-05-IgigYVV01wo.txt, raw/transcripts/2026-12-05-MHzBe8ahs3A.txt, raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-09-21-BWgJPmeW5g0.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-10-28-t_Yhcd52LHo.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
+sources: [raw/transcripts/2026-12-23-EpI61CujzJo.txt, raw/transcripts/2026-12-13-oE4L8kJjZDc.txt, raw/transcripts/2026-12-13-tJ-hbgKFuxA.txt, raw/transcripts/2026-12-13-iOo-4nyqtzI.txt, raw/transcripts/2026-12-13-kH-pGld8rH4.txt, raw/transcripts/2026-12-13-FKL0v7CnmzA.txt, raw/transcripts/2026-12-05-EmFuAAFRFt0.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-05-cjd8T38HkuU.txt, raw/transcripts/2026-12-05-jenXIqUE4vA.txt, raw/transcripts/2026-12-05-zsK5KFoQv1Y.txt, raw/transcripts/2026-12-05-IgigYVV01wo.txt, raw/transcripts/2026-12-05-MHzBe8ahs3A.txt, raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-09-21-BWgJPmeW5g0.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-10-28-t_Yhcd52LHo.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
 ---
 
 # Cognition in cells (basal and diverse intelligence)
@@ -13,6 +13,7 @@ Intelligence as 'reaching the same goal by different means' applies below the br
 
 ## Videos on this topic (newest first)
 
+- 2026-12-23: [[2026-12-23-origins-of-natural-synthetic-hybrid-agents|The origins of Natural, Synthetic, and Hybrid Agents]] (Michael Levin)
 - 2026-12-13: [[2026-12-13-group-discussion-2-biological-goals|Group Discussion #2 on biological goals]] (Michael Levin with day-2 symposium speakers and attendees)
 - 2026-12-13: [[2026-12-13-functional-agency-ratchet-federico-pigozzi|The Functional Agency Ratchet]] (Federico Pigozzi, symposium talk)
 - 2026-12-13: [[2026-12-13-odds-and-ends-robert-chis-ciure|Odds and ends: measuring how living systems tame combinatorial explosions]] (Robert Chis-Ciure, symposium talk)

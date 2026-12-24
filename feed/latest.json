@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17",
- "checked_at": "2026-12-17 9:28 AM ET",
+ "updated": "2026-12-24",
+ "checked_at": "2026-12-24 9:23 AM ET",
  "sources": {
   "video": "yt-dlp flat playlist of youtube.com/@drmichaellevin/videos + per-video upload_date; guest interviews and talks on other channels found by YouTube search and checked by hand (item has appearance: guest)",
   "paper": "Crossref works filtered by ORCID 0000-0001-7292-8084 (only works where his ORCID is attached)",
@@ -8,6 +8,61 @@
   "blog": "thoughtforms.life RSS feed"
  },
  "items": [
+  {
+   "kind": "video",
+   "date": "2026-12-23",
+   "title": "\"\"The origins of Natural, Synthetic, and Hybrid Agents\" by Michael Levin",
+   "url": "https://www.youtube.com/watch?v=EpI61CujzJo",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 46:00",
+   "page": "2026-12-23-origins-of-natural-synthetic-hybrid-agents"
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-20",
+   "title": "Shares his blog post \"Quotes to think about #2\" (a link only, no words of his own)",
+   "url": "https://x.com/drmichaellevin/status/2134628633247646105",
+   "source": "X @drmichaellevin",
+   "note": "Link in the post: https://thoughtforms.life/quotes-to-think-about/"
+  },
+  {
+   "kind": "paper",
+   "date": "2026-12-18",
+   "title": "Behavioral, physiological, and transcriptional mechanisms of memory in a synthetic living construct",
+   "url": "https://doi.org/10.1126/sciadv.aeh4397",
+   "source": "Science Advances",
+   "status": "peer-reviewed",
+   "authors": "Pai, Traer, Sperry, Zeng, Levin",
+   "note": "Peer-reviewed",
+   "date_basis": "DOI registered"
+  },
+  {
+   "kind": "paper",
+   "date": "2026-12-18",
+   "title": "Latent Agency in Large Language Models",
+   "url": "https://doi.org/10.20944/preprints202612.1776.v1",
+   "source": "Preprint server",
+   "status": "preprint",
+   "authors": "Witkowski, Doctor, Colognese, Ishihara, Levin",
+   "note": "Preprint, not yet peer-reviewed",
+   "date_basis": "DOI registered"
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-18",
+   "title": "\"New #preprint with @okw, Thomas Doctor, Paul Colognese, and Yuko Ishihara\n\n\"Latent Agency in Large Language Models\"\n\nhttps://www.preprints.org/manuscript/202612.1776\n\n\"The assistant visible in language is a familiar unit of analysis for large language models. We suggest that this level of analysis may be incomplete. At times, the linguistic layer may be better understood as only one surface manifestation of deeper patterned processes inside the model. Building on our prior work on care, autopoiesis, and selves as perspectives, together with recent work in artificial life, diverse intelligence, active inference, phenomenology, mechanistic interpretability, and multi-agent LLMs, in this conceptual position paper we propose the hypothesis of persistent quasi-agents: semi-stable, partially integrated, and goal-driven sub-entities within a model. Here “quasi-agent” is meant in a graded, non-contrastive sense. These need not be full agents in the sense of systems that endure as coherent, unified actors over time. They may be transient, overlapping, and scale-dependent. Yet they may still be proper objects for explanation, intervention, and safety. We argue that this possibility is motivated by converging empirical and conceptual considerations: research on evolutionary transitions in individuality and collective intelligence, work on the limits of self-representation, phenomenological accounts of passive synthesis and pre-reflective organization beneath explicit self-report, evidence that transformers can implement subsidiary optimization procedures, and studies showing that individuality and higher-order coordination can emerge in societies of language-model agents. We outline a research program for detecting such quasi-agents by combining mechanistic interpretability with behavioral assays that look beyond overt text, toward persistence, perturbation response, cross-context recurrence, time-scale separation, and hidden channels of organization. We do not report a detection of quasi-agents; we specify how that interpretation could be tested against accounts that do not posit agentic units. If the relevant agency in advanced models lives below the conversational surface, then aligning only the apparent assistant persona may be insufficient. Finally, beyond the detection of agents and quasi-agents lies the greater challenge of aligning and integrating them in formations of trustworthy care. We conclude by considering Buddhist perspectives on the alignment of fleeting and transient factors by way of shareable orientation rather than memory.\"\"",
+   "url": "https://x.com/drmichaellevin/status/2134095369802031339",
+   "source": "X @drmichaellevin",
+   "note": "Preprint, not yet peer-reviewed: \"Latent Agency in Large Language Models\" (Witkowski, Doctor, Colognese, Ishihara, Levin): https://doi.org/10.20944/preprints202612.1776.v1"
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-17",
+   "title": "Shares his blog post \"A Short Dialog between an Applicant who doesn’t believe in free will and a hiring manager at a software company\" (a link only, no words of his own)",
+   "url": "https://x.com/drmichaellevin/status/2133736252814049694",
+   "source": "X @drmichaellevin",
+   "note": "Link in the post: https://thoughtforms.life/a-short-dialog-between-an-applicant-who-doesnt-believe-in-free-will-and-a-hiring-manager-at-a-software-company/"
+  },
   {
    "kind": "paper",
    "date": "2026-12-16",

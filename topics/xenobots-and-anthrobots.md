@@ -1,10 +1,10 @@
 ---
 title: "Xenobots and anthrobots"
 created: 2026-10-15
-updated: 2026-12-17
+updated: 2026-12-24
 type: topic
 tags: [#topic, #xenobots-and-anthrobots]
-sources: [raw/transcripts/2026-12-13-iOo-4nyqtzI.txt, raw/transcripts/2026-12-05-EmFuAAFRFt0.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-05-cjd8T38HkuU.txt, raw/transcripts/2026-12-05-jenXIqUE4vA.txt, raw/transcripts/2026-11-28-szSToXIc-wU.txt, raw/transcripts/2026-11-25-xTVa-wsEf5I.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt]
+sources: [raw/transcripts/2026-12-23-EpI61CujzJo.txt, raw/transcripts/2026-12-13-iOo-4nyqtzI.txt, raw/transcripts/2026-12-05-EmFuAAFRFt0.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-05-cjd8T38HkuU.txt, raw/transcripts/2026-12-05-jenXIqUE4vA.txt, raw/transcripts/2026-11-28-szSToXIc-wU.txt, raw/transcripts/2026-11-25-xTVa-wsEf5I.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-09-09-OlSyGUC3HaU.txt, raw/transcripts/2026-11-12-poFvpVF2JyA.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-11-KLWm0Qyj3jg.txt, raw/transcripts/2026-10-09-09t5uupqax0.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt]
 ---
 
 # Xenobots and anthrobots
@@ -13,6 +13,7 @@ Xenobots are self-assembling living constructs from frog cells; anthrobots form 
 
 ## Videos on this topic (newest first)
 
+- 2026-12-23: [[2026-12-23-origins-of-natural-synthetic-hybrid-agents|The origins of Natural, Synthetic, and Hybrid Agents]] (Michael Levin)
 - 2026-12-13: [[2026-12-13-odds-and-ends-robert-chis-ciure|Odds and ends: measuring how living systems tame combinatorial explosions]] (Robert Chis-Ciure, symposium talk)
 - 2026-12-05: [[2026-12-05-group-discussion-1-biological-goals|Group Discussion #1 on biological goals]] (Michael Levin with day-1 symposium speakers and attendees)
 - 2026-12-05: [[2026-12-05-new-living-beings-mirrors-periscopes|New Living Beings as Mirrors and Periscopes]] (Michael Levin, symposium talk)

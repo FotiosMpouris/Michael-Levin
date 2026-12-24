@@ -1,6 +1,6 @@
 # Michael Levin Wiki — Index
 
-Last updated: 2026-12-17
+Last updated: 2026-12-24
 
 ## Start here
 
@@ -13,6 +13,7 @@ Last updated: 2026-12-17
 
 ## Videos (one page each)
 
+- 2026-12-23 — [[2026-12-23-origins-of-natural-synthetic-hybrid-agents|The origins of Natural, Synthetic, and Hybrid Agents]]
 - 2026-12-13 — [[2026-12-13-group-discussion-2-biological-goals|Group Discussion #2 on biological goals]]
 - 2026-12-13 — [[2026-12-13-do-llms-pursue-goals-hananel-hazan|Do LLMs Pursue Goals? Evidence from behavior and training]]
 - 2026-12-13 — [[2026-12-13-functional-agency-ratchet-federico-pigozzi|The Functional Agency Ratchet]]
@@ -98,42 +99,3 @@ Last updated: 2026-12-17
 
 - 2026-11-22: 8 guest interviews, talks and panels on other channels (2026-09-09 to 2026-11-18), plus entity pages for Karl Friston and Robert Chis-Ciure
 - 2026-10-15: 10 most recent @drmichaellevin videos (2026-09-03 to 2026-10-15) + companies tracker
-
-- 2026-06-15: "Mind May Be Older Than the Brain" (Philosophy Everyday, video LCqJKGnRcbA)
-
-## Key Connections
-
-**Convergence Clusters:**
-
-1. **Information Encoding:** How is biological information stored and accessed?
-   - DNA encodes proteins
-   - Bioelectricity encodes morphology
-   - Platonic space encodes possibilities
-   - All three are necessary, none sufficient alone
-
-2. **Scaling Intelligence:** How does mind scale from cells to organisms?
-   - [[cognitive-lightcone]] → defines scale of agency
-   - cognitive glue (gap junctions, electrical coupling) → mechanisms for scaling
-   - [[basal-cognition]] → reframes what counts as intelligence
-
-3. **Synthetic Biology / Medical Applications:**
-   - Xenobots demonstrate cells can be reprogrammed
-   - Bioelectric interfaces could enable therapeutic intervention
-   - Understanding morphogenetic templates is the keystone
-
-4. **AI / Philosophy:**
-   - [[platonic-space]] bridges mathematics and biology
-   - embodiment might be key to AI breakthrough
-   - Mind might be fundamentally relational, not substrate-specific
-
-## Notes for Future Work
-
-- Need to clarify mechanism of bioelectric ↔ genetic expression coupling
-- Need empirical tests for Platonic space hypothesis
-- Ethics framework for synthetic organisms urgent
-- Xenobot cognitive abilities still being tested; avoid overstatement
-- Template problem is the critical gap — understanding it unlocks regenerative medicine
-
----
-
-*This wiki is a synthesis engine for frontier biology. Goal: understand what researchers themselves haven't connected yet. See SCHEMA.md for editorial principles.*

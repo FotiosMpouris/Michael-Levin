@@ -1,7 +1,7 @@
 ---
 title: What's new
 created: 2026-10-15
-updated: 2026-12-17
+updated: 2026-12-24
 type: hub
 tags: [#whats-new]
 sources: []
@@ -9,7 +9,22 @@ sources: []
 
 # What's new
 
-Latest from the [Levin lab YouTube channel](https://www.youtube.com/@drmichaellevin), plus interviews and talks where Levin is a guest on other channels, newest first. Updated 2026-12-17.
+Latest from the [Levin lab YouTube channel](https://www.youtube.com/@drmichaellevin), plus interviews and talks where Levin is a guest on other channels, newest first. Updated 2026-12-24.
+
+## Week of 2026-12-24: new in the feed
+
+One new video on the Levin lab channel, with a summary page (captions came through cleanly), plus two new papers with Levin as an author (one peer-reviewed in *Science Advances* on Xenobot memory, and one preprint on latent quasi-agents in LLMs) and three original X posts.
+
+| Published | Video | Who | In brief |
+|---|---|---|---|
+| 2026-12-23 | [[2026-12-23-origins-of-natural-synthetic-hybrid-agents|The origins of Natural, Synthetic, and Hybrid Agents]] | Michael Levin | Full-arc talk on overcoming mind blindness: embryos as aligned collectives, bioelectric prompting, extreme plasticity and freedom of embodiment, Mombot/Xenobots/Anthrobots, and a non-physicalist Platonic space model where bodies and machines are "thin clients" into a space of behavioral policies. |
+
+Papers and posts:
+- 2026-12-18, paper (**peer-reviewed**, *Science Advances*): [Behavioral, physiological, and transcriptional mechanisms of memory in a synthetic living construct](https://doi.org/10.1126/sciadv.aeh4397), Pai, Traer, Sperry, Zeng and Levin (date is when the DOI was registered).
+- 2026-12-18, paper (**preprint, not yet peer reviewed**): [Latent Agency in Large Language Models](https://doi.org/10.20944/preprints202612.1776.v1), Witkowski, Doctor, Colognese, Ishihara and Levin, Preprints.org (date is when the DOI was registered).
+- 2026-12-20, X: [a link to his blog post](https://x.com/drmichaellevin/status/2134628633247646105) [Quotes to think about #2](https://thoughtforms.life/quotes-to-think-about/), with no words of his own.
+- 2026-12-18, X: ["New #preprint with @okw, Thomas Doctor, Paul Colognese, and Yuko Ishihara — 'Latent Agency in Large Language Models'"](https://x.com/drmichaellevin/status/2134095369802031339), sharing the abstract of the preprint above ([Preprints.org](https://www.preprints.org/manuscript/202612.1776)) proposing "persistent quasi-agents" beneath the conversational assistant layer of LLMs.
+- 2026-12-17, X: [a link to his blog post](https://x.com/drmichaellevin/status/2133736252814049694) [A Short Dialog between an Applicant who doesn’t believe in free will and a hiring manager at a software company](https://thoughtforms.life/a-short-dialog-between-an-applicant-who-doesnt-believe-in-free-will-and-a-hiring-manager-at-a-software-company/), with no words of his own.
 
 ## Week of 2026-12-17: new in the feed
 
