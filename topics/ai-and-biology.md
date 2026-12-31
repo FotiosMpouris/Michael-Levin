@@ -1,10 +1,10 @@
 ---
 title: "AI and biology"
 created: 2026-10-15
-updated: 2026-12-24
+updated: 2026-12-31
 type: topic
 tags: [#topic, #ai-and-biology]
-sources: [raw/transcripts/2026-12-23-EpI61CujzJo.txt, raw/transcripts/2026-12-13-oE4L8kJjZDc.txt, raw/transcripts/2026-12-13-70F3qeeosn4.txt, raw/transcripts/2026-12-13-kH-pGld8rH4.txt, raw/transcripts/2026-12-13-FKL0v7CnmzA.txt, raw/transcripts/2026-12-05-EmFuAAFRFt0.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-03-eTyAMdqjiro.txt, raw/transcripts/2026-11-28-szSToXIc-wU.txt, raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-11-25-xTVa-wsEf5I.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-15-S-seCBLDFsw.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt, raw/transcripts/2026-09-20-A8ro2GUU_UU.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
+sources: [raw/transcripts/2026-12-25-ryoaE7RAkrc.txt, raw/transcripts/2026-12-24-ZOBsr18iiv8.txt, raw/transcripts/2026-12-23-EpI61CujzJo.txt, raw/transcripts/2026-12-13-oE4L8kJjZDc.txt, raw/transcripts/2026-12-13-70F3qeeosn4.txt, raw/transcripts/2026-12-13-kH-pGld8rH4.txt, raw/transcripts/2026-12-13-FKL0v7CnmzA.txt, raw/transcripts/2026-12-05-EmFuAAFRFt0.txt, raw/transcripts/2026-12-05-cpKhuxmdn_o.txt, raw/transcripts/2026-12-03-eTyAMdqjiro.txt, raw/transcripts/2026-11-28-szSToXIc-wU.txt, raw/transcripts/2026-11-24-Uyc5weX460Q.txt, raw/transcripts/2026-11-25-xTVa-wsEf5I.txt, raw/transcripts/2026-11-26-OqrdJbbjxU4.txt, raw/transcripts/2026-10-28-GZf2QupyI-k.txt, raw/transcripts/2026-11-12-0OnetB8LNco.txt, raw/transcripts/2026-10-28-XTL9PxDm5B8.txt, raw/transcripts/2026-11-18-EY0nrb7AXJs.txt, raw/transcripts/2026-10-15-S-seCBLDFsw.txt, raw/transcripts/2026-09-22-6W5qhMasROY.txt, raw/transcripts/2026-09-21-Or_3tlEOLj4.txt, raw/transcripts/2026-09-20-A8ro2GUU_UU.txt, raw/transcripts/2026-09-03-YvUn3G2lPxs.txt]
 ---
 
 # AI and biology
@@ -13,6 +13,8 @@ Two directions: AI as a tool for biology (protein-to-text models, Mombot, a lang
 
 ## Videos on this topic (newest first)
 
+- 2026-12-25: [[2026-12-25-diverse-intelligence-primer-philosophy-law|Diverse Intelligence: a primer on science relevant to philosophy and law]] (Michael Levin)
+- 2026-12-24: [[2026-12-24-scattered-reflections-ontological-hospitality-matthew-watkins|Scattered reflections on ontological hospitality]] (Matthew Watkins (guest talk to the Levin lab), with discussion with Michael Levin)
 - 2026-12-23: [[2026-12-23-origins-of-natural-synthetic-hybrid-agents|The origins of Natural, Synthetic, and Hybrid Agents]] (Michael Levin)
 - 2026-12-13: [[2026-12-13-group-discussion-2-biological-goals|Group Discussion #2 on biological goals]] (Michael Levin with day-2 symposium speakers and attendees)
 - 2026-12-13: [[2026-12-13-do-llms-pursue-goals-hananel-hazan|Do LLMs Pursue Goals? Evidence from behavior and training]] (Hananel Hazan, symposium talk)

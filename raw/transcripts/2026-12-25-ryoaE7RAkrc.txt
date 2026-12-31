@@ -1,0 +1,1645 @@
+[00:00:00] you so much. That was uh an incredibly
+[00:00:02] kind introduction and I appreciate the
+[00:00:03] opportunity to speak to you because I
+[00:00:05] think this information is not just for
+[00:00:08] the life sciences or the computational
+[00:00:09] sciences, but I think it will have
+[00:00:11] significant impact on the humanities, on
+[00:00:14] law and things like that. So I'm uh very
+[00:00:17] pleased to be able to share these ideas
+[00:00:19] with you and then discuss uh what what
+[00:00:21] you think it means. So what I'm going to
+[00:00:23] try to do today is to give you uh a
+[00:00:26] primer on uh some science, some basic
+[00:00:28] science and some things that we've done
+[00:00:30] relevant that I think are relevant to
+[00:00:32] philosophy and law in the field of
+[00:00:34] diverse intelligence. The details are
+[00:00:36] not terribly important, although I have
+[00:00:38] to show them to you to convince you that
+[00:00:40] the things that I'm saying, which are uh
+[00:00:42] admittedly very unconventional things.
+[00:00:44] This is not a mainstream perspective
+[00:00:46] yet.
+[00:00:47] Uh but so I have to show you the
+[00:00:48] details, but but they're not so
+[00:00:50] important, but then towards the end of
+[00:00:51] the talk, we will uh talk about what the
+[00:00:54] implications are. So, uh let's begin.
+[00:00:57] Oh, and if anybody's interested, this is
+[00:00:58] my official lab website. Here you can
+[00:01:00] download all the data, the primary
+[00:01:02] papers, uh everything. This is my own uh
+[00:01:04] personal blog where I write about what I
+[00:01:06] think these things mean for the bigger
+[00:01:08] uh bigger picture. So here's what I'm
+[00:01:09] going to do today. We're going to talk
+[00:01:12] about what I think are really important
+[00:01:14] uh things that actually matter. So what
+[00:01:16] matters in the universe are minds and
+[00:01:18] the experiences that minds have and our
+[00:01:21] uh what I call our mind blindness. So
+[00:01:23] this is basically the fact that we find
+[00:01:25] it very difficult to recognize
+[00:01:27] intelligence and uh, uh, other aspects
+[00:01:30] of mind if it doesn't come in the, in
+[00:01:33] the package that we're used to:
+[00:01:35] different scales, uh, different, uh,
+[00:01:38] different spaces that it projects into,
+[00:01:40] different, uh,
+[00:01:42] scales of, of, of, uh, of time and
+[00:01:45] space, and so on. It's just very hard
+[00:01:47] for us to see minds in other
+[00:01:48] embodiments. I will uh talk about some
+[00:01:51] science around how do we recognize other
+[00:01:53] minds? How do we relate to them?
+[00:01:55] Uh I'll mention the distinction between
+[00:01:58] uh the between
+[00:02:00] intelligence, which is supposedly the
+[00:02:02] easy problem versus consciousness, which
+[00:02:04] is a much, much harder problem. I will
+[00:02:07] address some some uh questions around
+[00:02:10] where do we actually come from as
+[00:02:12] embodied minds? Where do we come from?
+[00:02:14] And uh that has implications for the
+[00:02:16] question of what are we really? And I
+[00:02:18] will um give some some unconventional
+[00:02:20] ideas about what I think that is. Then
+[00:02:22] we'll talk about what does that mean?
+[00:02:24] What do we do next? And I think uh the
+[00:02:27] the main message of our uh of our
+[00:02:29] discussion here is going to be two
+[00:02:30] things. We're going to tear down some
+[00:02:32] ancient ways of thinking about things.
+[00:02:34] They have been with us for thousands of
+[00:02:35] years, and I think they need to go.
+[00:02:37] I think they are limiting us not only
+[00:02:39] technologically, but uh but uh in in
+[00:02:42] terms of ethics and other very important
+[00:02:44] aspects of society that a mature species
+[00:02:46] uh should be able to uh deploy.
+[00:02:48] And we're going to try to rebuild and
+[00:02:50] I'm only going to give you some hints of
+[00:02:52] uh what that might look like as far as
+[00:02:55] novel beings and I'll mention I've I was
+[00:02:57] asked to say some things about free
+[00:02:59] will, which uh which I will do. Yeah,
+[00:03:00] and so so I'm I'm not a philosopher. Uh
+[00:03:03] however, I think I think the the best
+[00:03:06] kind of science addresses important
+[00:03:07] philosophical questions and changes how
+[00:03:10] we see deep philosophical questions. And
+[00:03:12] so I think that uh humanities and law
+[00:03:14] and things like this are very important.
+[00:03:16] I think the experiments we do touch on
+[00:03:18] these on the on these issues, but
+[00:03:20] fundamentally uh I I rest my arguments
+[00:03:23] on uh data and experiment, not um
+[00:03:25] ancient categories. So I'm not not
+[00:03:27] terribly worried about category errors
+[00:03:29] or things like this because I think
+[00:03:30] categories have to uh they have to they
+[00:03:32] have to evolve and change with time. So
+[00:03:34] so one thing that I'm fundamentally very
+[00:03:37] interested in is uh the the properties
+[00:03:39] of novel minds and where they come from.
+[00:03:42] We tell standard stories about our mind
+[00:03:44] in terms of evolution and we say that
+[00:03:46] well, the properties of our mind was
+[00:03:47] were shaped by uh the interactions
+[00:03:49] [clears throat]
+[00:03:50] that life on earth had with its
+[00:03:51] environment and and the ecosystem and
+[00:03:54] and society in which we live and so on.
+[00:03:56] But what we're facing here and I'll I'll
+[00:03:58] talk much more about this is is this
+[00:03:59] idea of not not humans versus machines
+[00:04:02] or uh the human mind versus AI. Those
+[00:04:05] are those are too easy. What we're
+[00:04:06] really going to be facing much sooner
+[00:04:08] than that is this kind of thing. Um your
+[00:04:11] neighbor is going to have some amount of
+[00:04:14] their brain replaced with upgrades as
+[00:04:16] part of regenerative medicine.
+[00:04:18] Uh in the legal system, you will not
+[00:04:20] only be dealing with uh diminished
+[00:04:22] capacity. We sort of know how to deal
+[00:04:24] with diminished capacity cases. We will
+[00:04:26] soon be dealing with enhanced capacity
+[00:04:28] cases. So someone is going to show up in
+[00:04:30] court with an extra brain hemisphere and
+[00:04:33] a 250 IQ, and we will have to decide
+[00:04:36] whether we think that person should have
+[00:04:38] the same responsibilities as the rest of
+[00:04:40] us or not.
+[00:04:41] And so when I speak to people who uh are
+[00:04:45] psychoanalysts and and psychologists and
+[00:04:47] and in the base basically in the mental
+[00:04:48] health profession, I point out that our
+[00:04:51] the the clientele list is going to get
+[00:04:52] really weird very soon.
+[00:04:54] And basically what that means is that we
+[00:04:57] have to start thinking about how we are
+[00:04:59] going to help uh beings that did not
+[00:05:03] evolve on the same evolutionary lineage
+[00:05:06] as us, how we help them have a better
+[00:05:08] life, uh how we interpret their dreams,
+[00:05:11] uh how we think about what it means for
+[00:05:13] for them to have different goals than us
+[00:05:15] and how we're all going to get along.
+[00:05:17] And of course, that quickly raises the
+[00:05:19] question of what are we actually? You
+[00:05:21] know, when we say we are humans, what
+[00:05:22] what does that actually mean? So uh we
+[00:05:25] we we tend to um uh think about this
+[00:05:28] this kind of ancient picture. So this is
+[00:05:30] a well-known piece of art known as um
+[00:05:33] Adam names the animals in the Garden of
+[00:05:35] Eden. And uh there's something
+[00:05:37] profoundly important and also profoundly
+[00:05:39] wrong with this picture. First of all,
+[00:05:41] you can see that um Adam is separate
+[00:05:43] from these creatures. He uh is all all
+[00:05:46] of them are distinct animals. There's
+[00:05:48] only so many specific kinds. And so then
+[00:05:50] of course, he can name them.
+[00:05:52] This is this is fundamentally wrong and
+[00:05:54] we're going to we're going to see some
+[00:05:55] examples of that. However, what's deeply
+[00:05:58] uh correct about this picture is that in
+[00:06:00] ancient traditions, naming something
+[00:06:02] meant that you understood its true inner
+[00:06:04] nature.
+[00:06:05] Okay? This is a very uh sort of
+[00:06:06] spiritually powerful thing to name
+[00:06:08] something. And I I think that's right,
+[00:06:10] and I think that we uh are are going to
+[00:06:12] have to name in that sense of
+[00:06:14] understanding deeply uh the the the
+[00:06:16] other beings that we're going to be
+[00:06:17] living with.
+[00:06:18] Um we're going to have to understand
+[00:06:20] their inner nature. And uh the reason
+[00:06:23] that that [clears throat] here Adam Adam
+[00:06:25] is doing it and uh uh and it's uh you
+[00:06:28] know, uh it's it's not God or the angels
+[00:06:30] or anybody else that's that's naming
+[00:06:31] these animals. He's the one that has to
+[00:06:33] do the hard work of figuring out what
+[00:06:34] their name should be because he's going
+[00:06:36] to be living with them. He's the one
+[00:06:37] that's going to live with them. And this
+[00:06:38] is this is true of of us as well. So, uh
+[00:06:42] let's let's first uh here here in the
+[00:06:43] first half of the talk, here are three
+[00:06:45] things that uh that I'm going to try to
+[00:06:46] tear down. First, the universal focus on
+[00:06:49] the brain. So, whenever you think of
+[00:06:51] intelligence or or cognition or
+[00:06:53] consciousness, people immediately think,
+[00:06:54] well, of course, brainy things. Maybe
+[00:06:56] maybe furry brainy things like uh like
+[00:06:58] dogs and um and primates and things like
+[00:07:01] that, maybe a whale or an octopus. But
+[00:07:03] what I'm going to uh what I'm going to
+[00:07:05] argue is that first of all, the ancient
+[00:07:07] categories of intelligent versus not
+[00:07:10] intelligent, so this binary view of
+[00:07:12] intelligence is uh is is useless. It has
+[00:07:14] to go. It's not based on anything real,
+[00:07:16] and we need to do much better than that.
+[00:07:18] Then I'm going to point out that it's
+[00:07:19] not about brains at all, and it's not
+[00:07:21] even about um behavior. So so looking
+[00:07:24] for uh uh intelligence uh has to we we
+[00:07:27] we have to we have to do much much
+[00:07:29] better than that. Then we'll talk about
+[00:07:31] um how we're going to get rid of this
+[00:07:33] anthropomorphism. So, anthropomorphism
+[00:07:36] is not what you think it is. Uh most
+[00:07:38] people think it's anthropomorphic to
+[00:07:40] find some other kind of system uh and
+[00:07:43] and say that it has intelligence, it has
+[00:07:45] a learning capacity, it has uh problem
+[00:07:48] solving competencies, and they say, oh,
+[00:07:49] it's anthropomorphic because you're
+[00:07:50] saying it's like a human. No, uh it's
+[00:07:53] it's just the opposite. Humans don't
+[00:07:54] have any special magic that isn't
+[00:07:56] present in other systems to various
+[00:07:59] degrees and various kinds. And so the
+[00:08:01] anthropomorphism problem is actually
+[00:08:03] thinking that all of these things have
+[00:08:05] to look like human versions. So when
+[00:08:07] something has memory, when something has
+[00:08:08] goal-directed behavior, when something
+[00:08:11] has learning uh capacity, it isn't
+[00:08:13] because it's like a human, it it's
+[00:08:15] because humans are a member of a class
+[00:08:17] of um of beings that have those those
+[00:08:19] kind of capacities.
+[00:08:20] So we'll talk about what humans really
+[00:08:22] are. We'll talk about uh the fact that
+[00:08:24] uh the statistics uh that that we
+[00:08:26] currently have to obey, so our lifespan
+[00:08:29] uh limits, our IQ limits, the kind of
+[00:08:31] diseases that we're susceptible to, both
+[00:08:33] of mind and body.
+[00:08:35] These were not specifically curated for
+[00:08:37] us by design. These are things that that
+[00:08:40] uh uh were the result of of about a
+[00:08:42] billion plus years of uh of of physical
+[00:08:46] processes and we can now do better. Uh
+[00:08:48] we can now do better than where the
+[00:08:49] cosmic rays have left us up until now.
+[00:08:52] And so we'll talk about this idea that
+[00:08:54] regenerative medicine is going to uh uh
+[00:08:56] give rise to this this freedom of
+[00:08:59] embodiment where everybody will be able
+[00:09:00] to have exactly the kind of brain and
+[00:09:02] body and and other organs that that they
+[00:09:05] want. And what does that mean for all of
+[00:09:06] us? So so we as humans stand at the
+[00:09:09] intersection of these two uh continua.
+[00:09:12] So first from single cells through to uh
+[00:09:15] to to modern adult humans through all of
+[00:09:17] these evolutionary intermediate steps.
+[00:09:20] And of course developmentally the same
+[00:09:22] thing. But also this continuum where
+[00:09:24] through both biological and
+[00:09:25] technological changes, we're really
+[00:09:27] going to have to think about what what
+[00:09:28] do we actually mean by by human? And is
+[00:09:30] it really that we're committed to having
+[00:09:32] a particular kind of genetics or
+[00:09:35] particular kind of organs that were
+[00:09:36] given to us by a history of of cosmic
+[00:09:38] rays and things like that? And then
+[00:09:40] we'll talk about uh machines because
+[00:09:42] this will be very important uh and and
+[00:09:44] what this means around free will and
+[00:09:46] what happens when you deny things like
+[00:09:49] uh like like free will and and moral uh
+[00:09:52] importance to what you call machines.
+[00:09:54] That that has that has fundamental
+[00:09:55] implications. So uh what what is
+[00:09:59] important in all of these things is that
+[00:10:01] um perspective is key. So here's an
+[00:10:03] interesting piece of artwork by Shigeo
+[00:10:05] Fukuda. It looks like a big pile of
+[00:10:07] junk. It has forks and knives and
+[00:10:09] spoons, so so a big pile of metal
+[00:10:11] objects. When you shine a light through
+[00:10:13] it, you find out that oh, it actually
+[00:10:14] represents the pattern of a motorcycle,
+[00:10:16] but you wouldn't know that until you
+[00:10:17] shine the light through. And this is
+[00:10:19] important. This means that when we look
+[00:10:21] at other systems and try to ask uh what
+[00:10:23] kind of cognition do they have? Are they
+[00:10:25] morally important? Those kinds of
+[00:10:26] things. It's a it's a two-directional IQ
+[00:10:28] test. It's not just about the system,
+[00:10:30] it's about us and our uh uh frequent
+[00:10:32] lack of imagination and um and uh and
+[00:10:36] and and intelligence in figuring out uh
+[00:10:40] what the system is actually capable of
+[00:10:42] and what is the optimal way for us to
+[00:10:43] relate to that system. So we have to
+[00:10:45] think about all the things that are
+[00:10:46] hidden uh in plain sight with us. So
+[00:10:49] this kind of thing is easy to recognize.
+[00:10:51] So here this this this uh this creature
+[00:10:53] is going to set up a little a little
+[00:10:55] accident scene uh because he has a good
+[00:10:57] theory of mind about his owners. He
+[00:10:58] knows that if he does this and they see
+[00:11:00] him, uh they're going to be upset. If
+[00:11:02] they don't come too quickly, he's going
+[00:11:04] to check to make sure that uh make sure
+[00:11:06] that they're actually watching him and
+[00:11:07] uh you know, this this performance uh
+[00:11:09] you know, are they even looking at this
+[00:11:10] amazing performance, right? So this is
+[00:11:12] this is obvious. We see something like
+[00:11:13] this and we realize immediately because
+[00:11:17] because this creature is operating at
+[00:11:18] the same scale of time and space. It has
+[00:11:21] similar goals. It uh it we we have good
+[00:11:23] theory of mind about each other and um
+[00:11:25] and so so it's pretty easy to recognize
+[00:11:27] this. But even there, things are not so
+[00:11:30] simple. Uh for example, there are
+[00:11:32] clinical cases of humans and they're um
+[00:11:35] we review them in this in this in this
+[00:11:37] paper uh of humans walking around with
+[00:11:40] minimal brain volume. I mean, incredible
+[00:11:43] reductions in brain volume that
+[00:11:44] nevertheless have high or normal
+[00:11:47] cognitive performance. Now, this is a
+[00:11:48] minority, of course. Mostly that doesn't
+[00:11:50] happen, but there are enough clinical
+[00:11:52] cases that we now know that uh actually
+[00:11:54] we don't even really understand how much
+[00:11:56] brain is required for specific
+[00:11:58] functions. Yeah, because if you saw if
+[00:12:00] you saw a scan like this, you would
+[00:12:01] assume that that this individual would
+[00:12:02] have basically no function. And yet
+[00:12:04] that's not that's not true. So so even
+[00:12:06] in the case of of brainy animals such as
+[00:12:08] humans, we really don't understand the
+[00:12:10] mapping of mind to brain very well.
+[00:12:13] But it gets much uh much much uh further
+[00:12:15] than that. This is a single cell. So
+[00:12:17] this is the sort of thing we are all
+[00:12:19] made of. So this is a lacrymaria. Uh
+[00:12:21] it's a [clears throat] free-living
+[00:12:22] organism, but you get the idea. Um
+[00:12:24] individual cells, there's no brain,
+[00:12:25] there's no nervous system. It's a single
+[00:12:27] cell, extremely competent in its own
+[00:12:29] little um environment. And when uh
+[00:12:32] single cells uh get together, then they
+[00:12:35] form uh something like a like a like a
+[00:12:37] coherent body. Now you might ask
+[00:12:38] yourself whether you could reward or
+[00:12:40] punish this creature. Uh certainly you
+[00:12:42] could give it stimuli that would cause
+[00:12:44] it to run away and and things like that.
+[00:12:46] Uh and if you do think you can reward
+[00:12:48] and punish it, then I can ask you
+[00:12:50] whether you think you can reward or
+[00:12:51] punish a chemical network. Most people
+[00:12:54] think no. A chemical network uh does not
+[00:12:56] care what happens to it. But guess
+[00:12:58] what's inside of this thing? Chemical
+[00:12:59] networks. So we have to say what what it
+[00:13:02] is that uh what it is that's um that's
+[00:13:03] going on here. And when we watch uh a
+[00:13:06] video like this, so this is this is a
+[00:13:08] very uh sort of a, you know, emotional
+[00:13:10] video. This is a this is a single what
+[00:13:12] you're what you're watching here is the
+[00:13:13] is the death of a single uh cell
+[00:13:15] creature. So a minute ago it was
+[00:13:17] swimming around doing things, and now
+[00:13:19] what you see is that it's a it's a set
+[00:13:21] of uh chemical reactions. And uh what
+[00:13:24] exactly is happening when you get from
+[00:13:26] from from this to this?
+[00:13:27] And actually how we went in the other
+[00:13:29] direction is is what we're all here for,
+[00:13:31] to understand what matters in a in a
+[00:13:33] moral sense and what does it mean to be
+[00:13:35] a an important mind in a physical
+[00:13:37] universe made of parts.
+[00:13:40] So uh we we are, like I said, are sort
+[00:13:44] of reasonably good at recognizing
+[00:13:46] intelligence in in in three-dimensional
+[00:13:48] space, medium-sized objects moving at uh
+[00:13:51] medium speeds in three-dimensional
+[00:13:53] space, crows, uh primates, dogs, and so
+[00:13:55] on. But biology has been solving
+[00:13:58] problems in other spaces for a really
+[00:14:01] long time before we had brains and
+[00:14:03] muscle. So cells move around in a very
+[00:14:05] high dimensional space of all possible
+[00:14:07] gene expressions, maybe 20,000
+[00:14:09] dimensions.
+[00:14:10] Cells move around in physiological state
+[00:14:12] space. Cells move around in anatomical
+[00:14:14] space. And the only reason we really
+[00:14:16] privilege uh three-dimensional space in
+[00:14:18] this physical outside world is because
+[00:14:19] we're we're primates and we're obsessed
+[00:14:21] with vision. And um and and we have
+[00:14:23] muscles and so we move around and so
+[00:14:24] this is critical to us. But biology uh
+[00:14:27] isn't it does not find this this this
+[00:14:29] world as a uh unique um or privileged a
+[00:14:33] kind of space. It it it operates it it
+[00:14:35] does this perception action loop in all
+[00:14:37] of these spaces, which then becomes
+[00:14:39] important for thinking about AI's and
+[00:14:41] other other um unconventional beings.
+[00:14:44] So, uh when when we assess other minds,
+[00:14:47] we have to remember that it's not a
+[00:14:49] binary thing. There's a continuum. You
+[00:14:50] can go all the way from passive matter
+[00:14:52] through different kinds of stepping uh
+[00:14:55] stepping stones all the way up to human
+[00:14:57] level metacognitive um kinds of uh
+[00:15:01] processes and then this was realized
+[00:15:03] very very far back. So so this is from
+[00:15:05] 1943 this kind of thing. What I uh what
+[00:15:08] I prefer is is this spectrum that I um
+[00:15:11] that I formulate called the spectrum of
+[00:15:12] persuadability. So all these different
+[00:15:15] things from from simple machines to
+[00:15:17] homeostatic machines like thermostats to
+[00:15:19] uh learning kinds of systems uh all the
+[00:15:22] way through to modern adult humans is um
+[00:15:26] uh is is is based around the the notion
+[00:15:29] of a of a relationship. The way that you
+[00:15:31] know where a system fits on this
+[00:15:34] spectrum is when you find out
+[00:15:36] experimentally, not by philosophical
+[00:15:38] feelings, but actually by doing
+[00:15:39] experiments, what set of interaction
+[00:15:42] protocols are going to allow you to have
+[00:15:44] the the richest relationship. So here
+[00:15:47] mostly just hardware rewiring, but now
+[00:15:49] here cybernetics and control theory and
+[00:15:51] you have to know what does this where is
+[00:15:53] the memory of this system? Uh where are
+[00:15:55] the goal states? Can I rewrite them? And
+[00:15:57] then here training. You may have no idea
+[00:15:59] where any of that is stored, the way
+[00:16:01] humans trained dogs and horses for
+[00:16:03] thousands of years knowing nothing about
+[00:16:05] neuroscience, but it doesn't matter
+[00:16:06] because if the system is smart, you can
+[00:16:08] then communicate with it and train it
+[00:16:10] perhaps with uh uh you know, condition
+[00:16:12] and unconditioned stimuli to to
+[00:16:14] communicate with it. And and here you
+[00:16:16] have um uh rational discourse and
+[00:16:18] friendship and love and all of those
+[00:16:20] kinds of things. So so you have to find
+[00:16:22] out where a system sits. You can't just
+[00:16:23] uh you can't just make assumptions.
+[00:16:26] So the way the way that uh we come into
+[00:16:28] the world is uh we differentiate from a
+[00:16:32] uh a space of cells. So so the early
+[00:16:34] embryo, when you look at an early
+[00:16:36] embryo, what you really see is let's say
+[00:16:38] a million cells. Eventually, all of
+[00:16:40] those cells align in a in an anatomical
+[00:16:43] space such that we can look at it and we
+[00:16:45] can say, okay, there's one embryo. What
+[00:16:47] you're counting, when you say one, what
+[00:16:49] is there one of? There's a million
+[00:16:50] cells. Well, what is there one of? What
+[00:16:52] there's one of is commitment. It's a
+[00:16:54] sort of shared delusion in a way, that
+[00:16:56] all of these cells are uh committed to a
+[00:16:59] future state where they're going to look
+[00:17:00] something like this. They're going to
+[00:17:02] move in anatomical space from a nice
+[00:17:05] flat blastodisc, which each of us begins
+[00:17:07] life as, and eventually it's going to be
+[00:17:09] this. In fact, if you cut this into
+[00:17:11] pieces, each of these pieces will will
+[00:17:13] do that separately. So so each of these
+[00:17:15] pieces will individualize and you will
+[00:17:16] get triplets and uh you know, twins,
+[00:17:18] triplets and and all of that. So the
+[00:17:21] number of individuals in an embryonic uh
+[00:17:24] mass is not known in advance. It's not
+[00:17:26] set by the genetics. It's not
+[00:17:28] determined. Any number from zero to uh
+[00:17:31] you know, probably a dozen or more uh of
+[00:17:33] individuals can form here because it's a
+[00:17:35] dynamic process. We are pulled together
+[00:17:37] as a collective intelligence. We are we
+[00:17:39] are an alignment of of cells. That's
+[00:17:41] where our bodies come from anyway. And
+[00:17:43] so as we um as we do this, uh uh we walk
+[00:17:48] across the different disciplines. We
+[00:17:50] traverse the different disciplines. So
+[00:17:52] so at first you're a an unfertilized
+[00:17:54] oocyte and you're the subject of
+[00:17:55] chemistry and physics, and then
+[00:17:57] eventually physiology as as the system
+[00:17:59] starts to put itself together into a
+[00:18:01] functional uh kinds of kind of being.
+[00:18:03] Then eventually you'll become something
+[00:18:05] that can be studied by behavior science
+[00:18:07] and maybe psychology and psychoanalysis.
+[00:18:09] And then of course law and other things
+[00:18:11] will will will apply here. Um and maybe
+[00:18:13] some of your parts uh take a detour.
+[00:18:15] They can they can go through um
+[00:18:17] oncology. I'll I'll show you what
+[00:18:18] happens when they become different
+[00:18:20] beings altogether. So, [gasps] these
+[00:18:22] disciplines have names and the
+[00:18:23] departments have names and journals and
+[00:18:25] funding bodies, all of those names
+[00:18:27] exist, but that's just for convenience.
+[00:18:29] The substrate is continuous. There is no
+[00:18:31] magic bright line in embryonic
+[00:18:33] development where you were just a
+[00:18:34] physical process and now you're an
+[00:18:36] important mind. There's no there's no
+[00:18:38] line like that. This is all of this is
+[00:18:40] slow and gradual and we have to develop
+[00:18:42] um uh uh stories of uh of of
+[00:18:46] transformation of how our minds grow and
+[00:18:49] emerge from this early state, not uh
+[00:18:52] sharp categories where something is a
+[00:18:54] rational agent or it isn't. Every
+[00:18:56] everything is is here is slow and
+[00:18:57] gradual and uh and changes. So, what
+[00:19:00] what is actually happening during that
+[00:19:02] process is that we are enlarging what I
+[00:19:04] call our cognitive light cone.
+[00:19:06] The cognitive light cone is basically
+[00:19:08] just the size of the biggest goals that
+[00:19:11] a system can uh pursue. So, uh at when
+[00:19:14] you are a single cell, you are worried
+[00:19:17] about very tiny things, a local uh pH,
+[00:19:20] hunger level, temperature, things like
+[00:19:21] that, very very tiny cognitive light
+[00:19:23] cone. You've got a little bit of
+[00:19:24] anticipation forward, a little bit of
+[00:19:26] memory going back, but but but the scale
+[00:19:28] of your goals, the things you're
+[00:19:29] actually concerned with are very small.
+[00:19:31] [snorts]
+[00:19:31] When uh when cells uh arrange into a
+[00:19:34] into a group and they're connected into
+[00:19:36] an electrochemical network, they can
+[00:19:38] remember gigantic goals, grandiose
+[00:19:40] goals. So, this is the limb of a of an
+[00:19:42] axolotl, of a of an amphibian. If that
+[00:19:45] limb is amputated, those cells will very
+[00:19:47] quickly uh work together. They will
+[00:19:49] rebuild the same limb. They will
+[00:19:50] regenerate it and then they stop. They
+[00:19:52] stop because the goal has been
+[00:19:53] completed. This is the pattern that
+[00:19:54] they're searching for. So, so the state
+[00:19:57] that these guys can remember is is
+[00:19:58] enormous. They're working on this
+[00:19:59] gigantic project that no individual cell
+[00:20:02] knows what a finger is or or how many
+[00:20:04] fingers you're supposed to have, but the
+[00:20:05] collective absolutely does. And so they
+[00:20:07] have way more memory, way more
+[00:20:09] anticipation potential and they can
+[00:20:10] remember these large things. So, what's
+[00:20:12] happening uh to all of us is that as we
+[00:20:15] go from being a single cell to being an
+[00:20:16] organism and maybe a society and and and
+[00:20:18] a member of a group and so on, is that
+[00:20:20] our cognitive light cones enlarge. The
+[00:20:22] scale of the goals in space and time,
+[00:20:25] the scale of the goals uh that we are
+[00:20:27] able to pursue gets gets bigger. Yeah.
+[00:20:30] So, what I want to show what I want to
+[00:20:32] tell you first of all is that uh that
+[00:20:34] process, the process of putting together
+[00:20:36] your body is already a uh an intelligent
+[00:20:39] process. And when I say intelligent, I
+[00:20:41] don't just mean it's complex. I don't
+[00:20:42] just mean it's reliable. I mean that it
+[00:20:44] solves problems. What kind of problems
+[00:20:46] does it know how to solve? Well, if you
+[00:20:48] split an early embryo, as I said, you
+[00:20:49] get twins. You get You don't get two
+[00:20:51] half bodies the way that um certain
+[00:20:53] technologies would do. If you cut your,
+[00:20:55] you know, cut your laptop or your
+[00:20:57] bicycle in half, you don't get two
+[00:20:58] smaller ones, but but here that works.
+[00:21:00] If this is a tadpole, um it's a it's a
+[00:21:03] larva of this frog, Xenopus laevis, and
+[00:21:05] it has eyes and a brain and nostrils and
+[00:21:07] a mouth over here.
+[00:21:09] And all of these structures have to move
+[00:21:10] around to become a normal frog face.
+[00:21:13] Well, we decided to check whether this
+[00:21:15] was just a hardwired process or whether
+[00:21:17] they have any capability of uh
+[00:21:18] responding to um novelty. And so what we
+[00:21:21] made what is what we call Picasso
+[00:21:23] tadpoles. So, basically we scrambled all
+[00:21:25] the craniofacial organs. So, you can see
+[00:21:26] the eye is on top of the head, the mouth
+[00:21:28] is off to the side. Everything is
+[00:21:30] scrambled. These guys move around in
+[00:21:33] novel paths. So, all the organs move
+[00:21:35] around in novel paths and still give you
+[00:21:38] a normal frog. So, this is not a
+[00:21:39] hardwired process. This is a process
+[00:21:42] that says, regardless of where I start
+[00:21:43] from, I'm going to keep moving until I
+[00:21:45] get to the right position. The right
+[00:21:47] position is the goal state that you have
+[00:21:48] to remember. Uh and they they do in fact
+[00:21:51] remember this and when they get there,
+[00:21:52] that's when that's when they stop
+[00:21:53] moving. So, so the cells, even the cells
+[00:21:55] of your body, long before your your your
+[00:21:58] mind boots up and starts operating in
+[00:22:00] other spaces like linguistic space and
+[00:22:02] physical space and so on, um these this
+[00:22:05] this this group of cells is figuring out
+[00:22:07] how to get to where it needs to go from
+[00:22:08] where it starts.
+[00:22:10] In fact, um you can do all kinds of
+[00:22:12] things and I can I could talk for hours
+[00:22:13] about all these examples I'm just
+[00:22:15] showing you two, is this kind of
+[00:22:16] creative problem solving when uh
+[00:22:18] normally this is a a section through the
+[00:22:21] kidney tubule of a newt. And here are
+[00:22:23] these small cells and they work together
+[00:22:25] to this nice tube where the fluid goes
+[00:22:27] to the kidney. If you force the cells to
+[00:22:29] be gigantic, the animal will still be
+[00:22:32] the right size. Why? Because fewer of
+[00:22:34] these gigantic cells uh will will will
+[00:22:37] go to do this. In fact, if you make the
+[00:22:38] cells so big, what will happen is only
+[00:22:40] one cell wraps around itself and you
+[00:22:43] still get the same pattern. So the idea
+[00:22:45] is that this is a novel situation. These
+[00:22:47] cells have never seen this problem
+[00:22:49] before. Uh your your own parts are kind
+[00:22:52] of unreliable. They can change uh over
+[00:22:54] over evolutionary scale and that's okay.
+[00:22:57] Uh the system will figure out how to do
+[00:22:58] the right thing here by cell to cell
+[00:23:00] cooperation, here by by bending the cell
+[00:23:04] around uh around the lumen. So this is
+[00:23:06] this is the component of every IQ test,
+[00:23:08] which is basically uh the ability to use
+[00:23:11] what you already have to solve a problem
+[00:23:12] you've never seen before. Cells are very
+[00:23:14] good at this. This is intelligent
+[00:23:16] creative problem solving, repurposing
+[00:23:18] your available tools to novel uh
+[00:23:21] circumstances.
+[00:23:22] And one other thing to point out about
+[00:23:24] this kind of architecture is that uh
+[00:23:27] [clears throat] what happens here is uh
+[00:23:29] uh a kind of top-down control. So if you
+[00:23:32] take this tail and you graft it here to
+[00:23:35] the side, so you take this tail and you
+[00:23:36] literally surgically graft it to the
+[00:23:38] side of this animal, what happens is the
+[00:23:40] cells uh will remodel from that tail
+[00:23:43] into a limb. And these little cells
+[00:23:45] here, which are normally the tip of the
+[00:23:47] tail, will become fingers. Why is that
+[00:23:49] happening? There's nothing wrong here.
+[00:23:50] Why are these cells? There's no injury.
+[00:23:52] There's no damage. Why are these cells
+[00:23:53] becoming fingers?
+[00:23:55] Because while the cells don't know
+[00:23:56] anything about the larger scale
+[00:23:57] function, the collective absolutely
+[00:23:59] knows that that's not what you need
+[00:24:01] here. You don't need a tail here, you
+[00:24:02] need a limb. So what happens is the the
+[00:24:05] goals of the larger collective filter
+[00:24:07] down and control the molecular biology
+[00:24:09] and the chemistry of these cells and
+[00:24:11] turn them into fingers.
+[00:24:12] We are exactly the same architecture.
+[00:24:15] When you wake up in the morning and you
+[00:24:17] have uh very abstract goals, financial
+[00:24:20] goals, social goals, maybe you're going
+[00:24:22] to write a paper about law or something
+[00:24:23] like that.
+[00:24:24] Uh in order for you to get out of bed
+[00:24:26] and do it, the ions like like potassium
+[00:24:30] and uh and calcium and so on have to
+[00:24:32] move across muscle membranes. So the
+[00:24:35] chemistry of your body is uh literally
+[00:24:38] uh moved around in accordance to your
+[00:24:40] high level mental purpose. So this is
+[00:24:42] mind matter interaction. This is not
+[00:24:44] some weird rare yoga thing or something
+[00:24:46] like that. This is the everyday magic of
+[00:24:49] voluntary motion. Your whole body is a
+[00:24:51] transducer that takes very abstract high
+[00:24:54] level thoughts and and uh and uses them
+[00:24:56] to uh control um uh uses them to control
+[00:25:00] uh chemistry in your in your in your
+[00:25:02] body. And this is uh so so so that's you
+[00:25:04] know, this is this is amazing, right?
+[00:25:05] The the ability you you don't know how
+[00:25:07] your muscles work. You don't have to
+[00:25:09] think about it. How how do uh brains do
+[00:25:12] this? They store information, they they
+[00:25:14] they act on goals by controlling lower
+[00:25:16] levels. Where did they get this? Well,
+[00:25:18] it turns out that uh that that that
+[00:25:21] amazing trick uh is done via electrical
+[00:25:24] signaling and that electrical signaling
+[00:25:26] is incredibly ancient. At every level,
+[00:25:28] at the molecular machinery that allows
+[00:25:30] that to happen in your brain, the
+[00:25:31] cellular networks, the the organ level
+[00:25:34] networks in your brain. This is ancient.
+[00:25:37] Evolution figured this out uh around the
+[00:25:39] time of the first bacterial biofilms, so
+[00:25:42] um very long ago.
+[00:25:44] And what it's been doing since then is
+[00:25:45] basically pivoting the same tricks
+[00:25:47] through all the different spaces. So all
+[00:25:49] the things your brain does, and when we
+[00:25:50] talk about our minds, right, the brains
+[00:25:52] are very important obviously, uh they
+[00:25:54] are uh in evolutionary continuity with
+[00:25:57] the things that your cells were doing to
+[00:25:58] build your body long before uh
+[00:26:01] sophisticated brains um existed. Not
+[00:26:03] only are groups of cells intelligent,
+[00:26:05] even inside single cells are these
+[00:26:07] molecular networks and the molecular
+[00:26:09] networks themselves can learn. Not just
+[00:26:12] cells, not just brains, but the
+[00:26:13] molecular networks can do Pavlovian
+[00:26:15] conditioning, they can do uh
+[00:26:17] habituation, sensitization, and we're
+[00:26:19] taking advantage of that in our lab for
+[00:26:21] uh being able to do drug conditioning
+[00:26:23] for all kinds of uh biomedical purposes
+[00:26:25] and so on. So all of these things uh the
+[00:26:27] reason we do all these things is not
+[00:26:29] just to understand these deep
+[00:26:30] philosophical questions, but to then
+[00:26:32] develop therapeutics around regenerative
+[00:26:34] medicine to to control cell growth and
+[00:26:36] understand the intelligence that we can
+[00:26:37] communicate with. So so our entire body
+[00:26:41] is this multi-scale kind of thing where
+[00:26:43] at every level of organization uh the
+[00:26:46] material has agendas, it has uh the
+[00:26:49] learning capacity, it has goal-directed
+[00:26:51] problem solving. And so we are we are
+[00:26:53] built of this of intelligence all the
+[00:26:55] way down. And the reason I I mention
+[00:26:57] this is because we're about to um start
+[00:26:59] talking about um intelligence outwards,
+[00:27:01] different kinds. And this is uh this is
+[00:27:03] a sort of model system for uh trying to
+[00:27:05] understand what it's like to recognize
+[00:27:08] and communicate with a novel
+[00:27:10] intelligence that we're not used to.
+[00:27:12] Uh there is no way we will understand we
+[00:27:14] will be able to uh communicate with
+[00:27:15] aliens or even uh uh future humans if we
+[00:27:19] if we don't uh develop an understanding
+[00:27:21] of of of of uh the minds inside of us.
+[00:27:25] And so this is a nice model system to to
+[00:27:26] start that that kind of work. So so in
+[00:27:29] my lab, uh what I study is uh both life
+[00:27:32] as it could be and mind as it could be.
+[00:27:34] So the idea is uh not just the kinds we
+[00:27:36] have now, but all the different
+[00:27:37] possibilities. We try to develop tools
+[00:27:39] to communicate with all of the different
+[00:27:41] layers of the body, again, as a model
+[00:27:43] system for communicating with basically
+[00:27:46] alien intelligences.
+[00:27:48] And our goal is to build tools to enable
+[00:27:50] the detection, communication, and
+[00:27:52] ethical interactions with minds that are
+[00:27:55] that are not like us. And so uh this I
+[00:27:58] think is going to be extremely important
+[00:28:00] for humanity going forward.
+[00:28:01] So at this point, uh what I've what I've
+[00:28:03] told you is that we need to stop
+[00:28:05] thinking about um the brain as the
+[00:28:07] center of intelligence. We need to
+[00:28:08] recognize uh different kinds of uh goal
+[00:28:11] directedness, problem solving, and uh uh
+[00:28:14] various kinds of um uh different
+[00:28:17] different kinds of minimal minds and
+[00:28:18] novel uh novel bodies, novel spaces.
+[00:28:21] And so that uh that that that reminds us
+[00:28:25] that we really don't have a very good
+[00:28:26] understanding. We don't really have a
+[00:28:28] science of uh where goals come from,
+[00:28:31] where cognitive properties come from. We
+[00:28:33] assume they from evolution. And so now
+[00:28:35] let's uh let's let's talk about what
+[00:28:37] happens with new beings that have never
+[00:28:39] been here before. So what I'm going to
+[00:28:41] point out is that uh evolution is just
+[00:28:43] part of the story. It's not just physics
+[00:28:45] and history. There's something else
+[00:28:46] going on that's very interesting and I
+[00:28:48] think very important for the things you
+[00:28:50] guys are interested in. And I'm going to
+[00:28:52] I'm going to mention machines and and
+[00:28:54] why it's important that we think about
+[00:28:55] what machines are and aren't and then
+[00:28:57] we'll talk a little bit about um about
+[00:28:58] free will.
+[00:28:59] So so I want to start uh showing you
+[00:29:02] some unusual, unconventional beings that
+[00:29:05] uh are warming us up for some really,
+[00:29:07] really alien stuff. So so we know how to
+[00:29:09] how to study tadpoles and uh animals
+[00:29:12] like that. But here's a tadpole and what
+[00:29:14] you'll notice is that it's missing its
+[00:29:15] primary eyes. So we've prevented the
+[00:29:17] eyes from forming, but through
+[00:29:19] technology that we don't have time to
+[00:29:21] talk about, we put an eye on its tail.
+[00:29:23] These eyes on the tail do not connect to
+[00:29:26] the brain. Here's the optic nerve. It
+[00:29:27] sort of stops somewhere on the um it's
+[00:29:30] can stop in the spinal cord or in the
+[00:29:32] gut or nowhere. It it sort of it does
+[00:29:34] not go to the brain. And we built this
+[00:29:35] machine that uh allowed us to train
+[00:29:37] these animals on visual cues and we
+[00:29:39] found out that they can see. So with the
+[00:29:42] eye on the tail, not connected to the
+[00:29:44] brain at all, these animals can still
+[00:29:45] see.
+[00:29:47] Um eventually that tail disappears. The
+[00:29:49] eye uh doesn't care that the tail is
+[00:29:50] dying. It's going to get bigger and
+[00:29:52] bigger and eventually end up on the on
+[00:29:53] the back of the whoops, uh on the back
+[00:29:55] of this uh frog.
+[00:29:57] And so uh this is this is kind of
+[00:29:59] amazing because it didn't need new
+[00:30:02] rounds of evolution, of mutation, of
+[00:30:04] selection, of uh of adaptation. It just
+[00:30:07] immediately out of the box, uh you make
+[00:30:09] a new new sensory motor um architecture.
+[00:30:11] It works out of the box. And and that
+[00:30:13] that kind of plasticity is reminding us
+[00:30:15] that biology doesn't just do the thing
+[00:30:17] that it's always been doing.
+[00:30:18] It is a very, very uh uh a very tuned to
+[00:30:22] for for novelty, for functional novelty.
+[00:30:24] So here's an example. If I told you, if
+[00:30:27] I asked you uh what would what would you
+[00:30:29] need to do to make a turtle act like a
+[00:30:31] cat? So I want to take a shy, slow
+[00:30:33] reptile and I want it to work like a
+[00:30:34] cat. I run you work at speed of a cat to
+[00:30:37] be interested in playing with a cat. You
+[00:30:39] might think that it would take uh uh
+[00:30:41] millions of years of evolution, maybe
+[00:30:43] some neuroengineering. Turns out you
+[00:30:45] don't need to do much at all. You put it
+[00:30:46] on a on a passive prosthetic like a
+[00:30:48] skateboard and it already is is is is
+[00:30:51] ready for this. So, even small
+[00:30:54] adjustments unlock entirely new
+[00:30:56] cognitive domains. You know, this uh
+[00:30:58] this this turtle is now uh immediately
+[00:31:00] able to operate at the speed of the cat.
+[00:31:02] Uh he wants to play. He's uh you know,
+[00:31:04] he's chasing the cat around. Like it's
+[00:31:06] it's it's a novel novel kinds of uh kind
+[00:31:09] of cognitive competency. Imagine what
+[00:31:11] you could unlock with something that's
+[00:31:12] more complex and smarter than a than a
+[00:31:14] passive skateboard, right? And this is
+[00:31:16] what's happening to uh to to humans and
+[00:31:18] to and to other kinds of minds. Now, so
+[00:31:20] I've shown you tadpoles with eyes on
+[00:31:22] their tails. I'll show you something
+[00:31:23] else. These are flatworms. These are
+[00:31:25] planaria. You can cut them into pieces
+[00:31:27] and when you cut them into pieces, every
+[00:31:28] piece gives rise to a whole worm. Uh but
+[00:31:31] what we can do is look at the memory of
+[00:31:33] how do they actually know how many heads
+[00:31:35] to make. Usually, there's this
+[00:31:36] electrical uh uh pattern that we
+[00:31:38] discovered that tells them one head, one
+[00:31:39] tail. We can double uh that pattern. We
+[00:31:42] can make it look like this. And when we
+[00:31:44] do, the cells build a two-headed worm.
+[00:31:46] And so now, and in fact, if you keep
+[00:31:48] cutting that two-headed worm, he will
+[00:31:49] stay two-headed. This has nothing to do
+[00:31:50] with genetics. This is a bioelectrical
+[00:31:53] memory. Here are these these two-headed
+[00:31:55] worms. And I show you because because
+[00:31:57] for uh for for for half a billion years,
+[00:32:00] these animals existed with one head and
+[00:32:02] you can very quickly uh make them with
+[00:32:04] two brains, two two heads, two brains,
+[00:32:06] and you can ask, what is it like to be a
+[00:32:08] a being with two separate uh two
+[00:32:10] separate brains? In fact, there are
+[00:32:11] humans like this too. Of course, there
+[00:32:12] are conjoined twins that have two brains
+[00:32:14] in one body and things like that. So,
+[00:32:17] the plasticity of of biology is immense
+[00:32:19] and if we wanted to know what the
+[00:32:20] behavior would be of a creature with
+[00:32:22] with two brains, uh no nobody had any
+[00:32:24] idea until until you study them. We
+[00:32:26] don't have any way of predicting that in
+[00:32:28] advance. And uh uh the final the final
+[00:32:31] kind of weird creature I want to show
+[00:32:32] you is this. Um it looks like something
+[00:32:35] we got from the bottom of a pond
+[00:32:37] somewhere. It looks like some sort of
+[00:32:38] primitive organism. If these are these
+[00:32:41] are adult human cells, not embryonic,
+[00:32:43] adult. They come from your trachea, from
+[00:32:46] your um lung epithelium.
+[00:32:47] Uh we buy them from a bio from uh the
+[00:32:50] hospitals that do biopsies. We buy the
+[00:32:52] leftover cells. They self-assemble into
+[00:32:54] this these kinds of little creatures. We
+[00:32:56] call them anthrobots. They have their
+[00:32:58] own uh sort of uh independent motility.
+[00:33:00] They will run around and do things. One
+[00:33:02] of the things they will do is if you if
+[00:33:04] you put them on a plate of human
+[00:33:06] neurons, so these are human neurons, we
+[00:33:08] put a big scratch through them, right?
+[00:33:10] So so here's a wound like that. And if
+[00:33:12] we put these anthrobots uh on top, they
+[00:33:15] assemble into a little uh cluster like
+[00:33:17] this. And what they start to do is to
+[00:33:18] heal the neurons. So 4 days later, this
+[00:33:21] is where they were sitting. You can see
+[00:33:22] they take the two edges of the wound and
+[00:33:24] they heal it. So who who would have ever
+[00:33:26] known that your tracheal cells that sit
+[00:33:28] there quietly in your in your uh airway,
+[00:33:30] if taken out of the body and given an
+[00:33:32] opportunity to have their own new life,
+[00:33:35] uh that they would actually be able to
+[00:33:36] be a a novel self-contained little
+[00:33:39] creature that runs around, has over
+[00:33:41] 9,000 differently expressed genes. So
+[00:33:43] it's about half the genome. So so it it
+[00:33:46] has a completely novel uh set of gene
+[00:33:48] expressions. It has four different
+[00:33:49] behaviors that it can alternate between.
+[00:33:52] And this is a new being that has never
+[00:33:53] existed in the world before. This is not
+[00:33:55] like any of our ancestors. This is not
+[00:33:57] like uh any stage of human development.
+[00:33:59] This is an entirely novel creature,
+[00:34:01] which nevertheless has novel uh
+[00:34:03] interesting properties such as being
+[00:34:04] able to heal um heal neural wounds.
+[00:34:07] So um what I was pointing out is that uh
+[00:34:09] there is immense plasticity here, both
+[00:34:11] on the biological and the technological
+[00:34:13] end. Uh we have to think about that
+[00:34:16] whatever this human has, responsibility,
+[00:34:18] moral worth, all of those nice things,
+[00:34:21] where did they come from? We were all
+[00:34:23] single cells once. We were just piles of
+[00:34:25] chemicals before that. And so we have to
+[00:34:27] understand slowly and gradually during
+[00:34:29] development, during evolution, during
+[00:34:31] technological change, uh what exactly,
+[00:34:34] you know, how far does this magic glow
+[00:34:36] of responsibility and and and human
+[00:34:38] worth? How far does it extend? At what
+[00:34:40] point do you start saying that, yeah,
+[00:34:41] you know, my neighbor's not not really a
+[00:34:43] human anymore? And and uh you know,
+[00:34:45] here's our six-legged frog. I mean the
+[00:34:47] the the biology is incredibly plastic
+[00:34:49] and uh and this is going to be very
+[00:34:50] important and I discuss all this in
+[00:34:52] detail in this uh in this in this paper.
+[00:34:54] So, [gasps] we have to ask ourselves, uh
+[00:34:56] where do the competencies, the goals,
+[00:34:57] the preferences, and the psychological
+[00:34:59] needs and the potential of novel beings
+[00:35:01] come from? Uh where did yours come from?
+[00:35:04] We, you know, some some combination we
+[00:35:05] think, some combination of evolution, so
+[00:35:08] history, environment, uh upbringing,
+[00:35:09] things like that. Um but I think there's
+[00:35:12] something else going on and I just want
+[00:35:13] to want to warn you that what I'm about
+[00:35:15] to tell you is uh absolutely not uh
+[00:35:18] consensus mainstream uh ideas in in
+[00:35:21] biology. These are these are my ideas uh
+[00:35:23] that are actually similar to some very
+[00:35:25] ancient thoughts, but but I I think uh
+[00:35:27] there's something important going on
+[00:35:28] here and that uh you know, this is this
+[00:35:31] is not what you'll see in the textbook.
+[00:35:32] So, I'm just giving you a warning. Um
+[00:35:34] this is this is the paper that I wrote
+[00:35:36] recently that summarizes some of the
+[00:35:37] early early work on this. Um what I
+[00:35:40] showed I showed you some anthrobots.
+[00:35:42] Here's something else I didn't get a
+[00:35:43] chance to uh to show you. These are
+[00:35:44] xenobots. Um similar idea, they come
+[00:35:46] from frog cells. So, we take uh cells
+[00:35:49] from from frog, early frog embryos, and
+[00:35:51] they self-assemble into these little
+[00:35:53] creatures. They look a little like
+[00:35:54] anthrobots. They do some of the same
+[00:35:55] things. They have different
+[00:35:56] developmental sequences, they have
+[00:35:58] movement, they have collective
+[00:35:59] behaviors. We we know where the frog
+[00:36:02] came from, we think, and we when we paid
+[00:36:05] the computational cost of being a good
+[00:36:07] frog is through the you know, millions
+[00:36:09] of years of evolution.
+[00:36:11] But where did these properties come
+[00:36:13] from? There haven't any there's there's
+[00:36:15] never been any xenobots. There's never
+[00:36:16] been any anthrobots. We didn't design
+[00:36:18] them. We did not design them for any of
+[00:36:20] these properties. We have absolutely no
+[00:36:21] idea how to design their form and
+[00:36:23] function.
+[00:36:24] Um we didn't uh train them. Uh we didn't
+[00:36:28] evolve them. So, aside from training,
+[00:36:31] evolution and design, where do their
+[00:36:33] properties come from? When when was the
+[00:36:35] computational cost of all of this done?
+[00:36:37] We we know when this was done. So, so
+[00:36:39] this is this is really kind of
+[00:36:41] disturbing is is, you know, you have
+[00:36:42] these creatures that didn't have benefit
+[00:36:44] of of millions of years of selection for
+[00:36:46] specific traits. Why do they have these
+[00:36:49] specific traits? And I want to point
+[00:36:51] out, which is uh this is uh uh in the
+[00:36:54] sort of in the in the life sciences,
+[00:36:56] this is considered a very sort of taboo
+[00:36:58] idea, but but I think in the humanities
+[00:37:00] not not as much. Um that there is a
+[00:37:02] source of uh of of uh of patterns that
+[00:37:05] does not come from physics or chemistry
+[00:37:07] or or evolution. And that's mathematics.
+[00:37:09] So if I show you something like this,
+[00:37:11] this is the this is a halley plot that
+[00:37:13] arises when you uh plot the this this
+[00:37:17] equation in complex numbers. So so if
+[00:37:19] you plot the halley map of this
+[00:37:21] equation, this is what you get, this
+[00:37:22] very specific beautiful thing. And in
+[00:37:24] fact, you can make videos out of these
+[00:37:26] and and so on. So so they have very
+[00:37:28] specific rich rich patterns.
+[00:37:30] Where did that come Where did that come
+[00:37:32] from? The specifics of this, like like
+[00:37:34] why are there three of these things and
+[00:37:35] not some other number? It isn't physics.
+[00:37:37] There's nothing you can do in the
+[00:37:38] physical universe to change this. You
+[00:37:40] could stand there at the beginning of
+[00:37:41] the Big Bang and and uh modify all of
+[00:37:44] the starting constants of the universe.
+[00:37:46] You're never going to change this. These
+[00:37:48] things are completely immune to anything
+[00:37:49] you do in physics. They come from
+[00:37:51] biology. Nobody selected this. This was
+[00:37:53] not uh this was not evolved or selected
+[00:37:55] or anything like that. And of course, um
+[00:37:58] uh we we humans didn't design this. You
+[00:37:59] don't have a choice about this. If you
+[00:38:01] once you say the formula, this is what
+[00:38:03] it looks like and you don't have a
+[00:38:04] choice about about that. So the question
+[00:38:06] is, where did this come from? We we now
+[00:38:08] know that and and Platonist
+[00:38:10] mathematicians have been saying this for
+[00:38:11] thousands of years, that there are
+[00:38:13] important facts that do not come from
+[00:38:15] the physical world. They are uh uh they
+[00:38:18] come from somewhere else. They come from
+[00:38:19] some other space of possible patterns.
+[00:38:21] And what I want to add to this idea is
+[00:38:23] that these are not just patterns uh of
+[00:38:26] beautiful structures. They are not just
+[00:38:27] the truths of mathematics.
+[00:38:29] They're actually policies, meaning that
+[00:38:32] these patterns, if you interpret them as
+[00:38:34] ways to navigate a problem space, then
+[00:38:37] you can you can unify the patterns of uh
+[00:38:40] form, the patterns of behavior, the
+[00:38:42] patterns of physiology, of gene
+[00:38:44] expression. All of them just become a
+[00:38:45] kind pattern for navigating different
+[00:38:48] spaces, right? So, so here's what I
+[00:38:50] think. Uh I don't think there is a sharp
+[00:38:53] distinction between thoughts and
+[00:38:54] thinkers. I think there is one continuum
+[00:38:57] of patterns, some of which can spawn off
+[00:38:59] other patterns, and those would be the
+[00:39:01] thinkers. So, you can have static
+[00:39:03] patterns such as the digits of uh E for
+[00:39:06] example, of the natural logarithm base.
+[00:39:08] So, those are studied by mathematicians
+[00:39:10] all the time. Then there are things like
+[00:39:11] cybernetic theorems which are sort of
+[00:39:15] they have one foot in the math
+[00:39:16] department and one foot in the
+[00:39:17] psychology department. They're still not
+[00:39:18] determined by physics, um but they they
+[00:39:21] sort of uh start to start to be um
+[00:39:24] impact behavior science. Other
+[00:39:26] structures, for example, uh groups of
+[00:39:28] ordinary differential equations, we
+[00:39:29] shown can can do learning. They can do
+[00:39:31] several different kinds of learning. Uh
+[00:39:33] and again, this is a mathematical
+[00:39:35] structure, but it does things that you
+[00:39:37] you basically find in the behavior
+[00:39:39] science department. And so, if you keep
+[00:39:41] going and making these things more more
+[00:39:43] complex and uh and more capable of
+[00:39:45] processing information, you end up with
+[00:39:47] things that are easily recognizable to
+[00:39:50] behavior scientists. In other words,
+[00:39:53] there are patterns in the platonic space
+[00:39:55] of patterns that are not just for
+[00:39:57] mathematicians. These patterns are
+[00:39:59] policies for navigating spaces that look
+[00:40:01] exactly like the things that behavior
+[00:40:03] scientists study. In other words, they
+[00:40:05] are kinds of minds. So, my claim is that
+[00:40:08] um uh the the the
+[00:40:11] the that that a major source of where
+[00:40:14] our different competencies, preferences,
+[00:40:16] goals and so on come from, both as
+[00:40:18] natural biologicals and uh as as novel
+[00:40:21] beings, where they come from is the same
+[00:40:23] space that mathematical truths come
+[00:40:25] from. They are basically just scaled up
+[00:40:27] patterns that the mathematicians study.
+[00:40:29] So, uh here's here's the theory. My my
+[00:40:32] theory is that basically the
+[00:40:33] relationship between mind and brain is
+[00:40:36] exactly the relationship between math
+[00:40:38] and physics. In other words, everything
+[00:40:40] that we build in physical space,
+[00:40:42] machines, embryos, biobots, AIs, human
+[00:40:45] bodies, embryos, all of it, these are
+[00:40:47] just front-end interfaces through which
+[00:40:51] ingress specific patterns from a latent
+[00:40:53] space, you can call it Platonic space or
+[00:40:55] something else, uh from a latent space
+[00:40:58] that um of which we have only mapped out
+[00:41:00] a tiny region. The mathematicians have
+[00:41:02] sort of mapped out this, the the
+[00:41:03] cyberneticists mapped out a little bit
+[00:41:05] more of the behavioral space. But
+[00:41:07] basically, uh our we we are not physical
+[00:41:09] beings that occasionally are impacted by
+[00:41:12] the patterns of mathematics,
+[00:41:13] constraints. People talk about
+[00:41:14] constraints a lot. It's not about
+[00:41:15] constraints. We are fundamentally uh
+[00:41:18] patterns of thought that uh sometimes
+[00:41:21] project through physical bodies. And as
+[00:41:23] I showed you in the first half of the
+[00:41:24] talk, our bodies are ecosystems of
+[00:41:26] patterns on all scales, the cells, the
+[00:41:28] organs, the tissues, uh molecular
+[00:41:30] networks. We are we are massive
+[00:41:32] ecosystems of such um of such patterns.
+[00:41:35] So so now uh kind of the final thing I
+[00:41:38] want to talk about is uh is inspiration.
+[00:41:40] So so as I mentioned, there are there
+[00:41:43] are competencies in machines and
+[00:41:45] biologicals both that arrive via design,
+[00:41:48] evolution, or training. But sometimes
+[00:41:50] what you get is bigger than the effort
+[00:41:52] you put in. It's doing things that you
+[00:41:53] didn't put in by design, by evolution,
+[00:41:55] or training. What what what is the what
+[00:41:57] is the part that's left over? When it
+[00:41:58] happens in humans, we call it
+[00:42:00] inspiration. And we say that most of us
+[00:42:02] solve problems step by step, so slow
+[00:42:05] crawling through the problem space. Then
+[00:42:06] you got people like von Neumann who take
+[00:42:08] sort of uh who take leaps through that
+[00:42:11] space. They don't need to go through all
+[00:42:12] the steps. Then you have someone like
+[00:42:13] Ramanujan who will say, oh, a Hindu
+[00:42:15] goddess whispered some theorems into my
+[00:42:17] ear and and I didn't have to do anything
+[00:42:19] for it.
+[00:42:20] So so when it happens in humans, we call
+[00:42:22] it inspiration, right? When people say,
+[00:42:24] oh I I, you know, the great composers
+[00:42:26] when they hear a whole symphony in their
+[00:42:27] mind, they just sort of download it.
+[00:42:29] When it happens in biologicals, people
+[00:42:31] tend to call it emergence. But but the
+[00:42:33] bottom line is that um you're you're
+[00:42:35] getting something you didn't pay for via
+[00:42:37] these these traditional uh means. And I
+[00:42:39] think the reason that it looks like a
+[00:42:41] free lunch, so to speak, the reason you
+[00:42:42] didn't pay for it is because it doesn't
+[00:42:44] come from the physical world. It comes
+[00:42:45] from the same uh place that our our the
+[00:42:48] rest of our cognition comes from, which
+[00:42:49] is this this Platonic latent space of
+[00:42:52] Now, you might think that, okay,
+[00:42:54] biologicals are amazing because because
+[00:42:56] biologicals have access to inspiration
+[00:42:58] and intuition and all these patterns
+[00:42:59] from this from the space. We we are also
+[00:43:01] patterns. And so biology, that's that's
+[00:43:03] what that's what life is. Biology is uh
+[00:43:05] systems that have access to this uh to
+[00:43:07] this space. Well, it turns out uh that
+[00:43:11] um there's there's something wrong with
+[00:43:12] with that line of thinking because if
+[00:43:14] you look at so so here's here's a, you
+[00:43:15] know, a genius scientist who will say
+[00:43:17] that, well, I'm not a machine. I have
+[00:43:19] access to inspiration. But you look
+[00:43:21] inside his the you you look inside this
+[00:43:23] this this inspired human and you see a
+[00:43:25] brain and you look inside the brain and
+[00:43:27] you see a bunch of cells and you look
+[00:43:28] inside the cell and you see all of this
+[00:43:29] stuff.
+[00:43:31] Uh pretty much machine all the way down.
+[00:43:33] If you want to zoom in, all you see is
+[00:43:34] machine. And I think it's completely
+[00:43:37] implausible that as we make uh and and
+[00:43:40] we we become hybridized with various
+[00:43:42] kinds of modifications and technologies,
+[00:43:44] that our inspiration is suddenly going
+[00:43:45] to get suddenly going to get choked off.
+[00:43:47] So by the time that you have not not
+[00:43:49] enough original uh cells that basically
+[00:43:52] you're not receiving this inspiration. I
+[00:43:53] I don't I don't think that's true. So we
+[00:43:55] tested this hypothesis and we asked,
+[00:43:57] what does machine inspiration look like?
+[00:43:59] What would what would it mean for a
+[00:44:01] simple algorithm, a deterministic simple
+[00:44:03] algorithm to have inspiration? I don't
+[00:44:05] have time to go through all the details,
+[00:44:07] but but I'll just I'll just point out
+[00:44:08] that uh the the bottom line is that even
+[00:44:11] uh simple deterministic very short, I'm
+[00:44:14] not talking about a trillion parameter
+[00:44:16] language model, I'm talking about a
+[00:44:17] short an algorithm that has only six
+[00:44:19] lines of code basically, that has been
+[00:44:21] studied for about 80 years people have
+[00:44:23] studied these things. When we looked
+[00:44:25] closely, we found out that it was doing
+[00:44:27] things that we did not ask it to do.
+[00:44:29] These are side quests. That algorithm,
+[00:44:31] while you wrote it to do one thing, it
+[00:44:33] it does it, but it also does a bunch of
+[00:44:35] other stuff you never asked it to do.
+[00:44:37] And some of the things that you act that
+[00:44:39] it's doing are again things that
+[00:44:40] behavior scientists would recognize.
+[00:44:42] It's doing things that um biologicals
+[00:44:45] do. And so uh my claim is that uh this
+[00:44:48] connection to this space of patterns
+[00:44:51] that that is not paid for by physics, by
+[00:44:53] uh by by design, by by evolution or
+[00:44:56] anything like that, is is not just
+[00:44:58] accessible to wet, squishy uh randomly
+[00:45:02] um mutated biologicals.
+[00:45:04] It is accessed by everything, including
+[00:45:06] the artifacts that we make, including
+[00:45:08] the most humble of uh of of of
+[00:45:11] algorithms. So it is everywhere. So I
+[00:45:13] will just say that uh our mind is not
+[00:45:16] fully defined by the laws of
+[00:45:18] biochemistry. I think everyone would say
+[00:45:19] that. Most people would say that the
+[00:45:21] laws of chemistry do not tell the whole
+[00:45:23] story. Um but actually uh it turns out
+[00:45:26] that uh the formal formal models of
+[00:45:29] computation don't tell the full story of
+[00:45:31] machines either. As far as I can tell,
+[00:45:33] there are no machines that are fully
+[00:45:35] described by uh the computational model.
+[00:45:37] And that makes sense because as as
+[00:45:39] philosophers have told us for thousands
+[00:45:41] of years, the a model of anything never
+[00:45:43] tells the whole story about the whole
+[00:45:44] thing. So this is this is not a Turing
+[00:45:46] machine or not a computer. This is a
+[00:45:48] there are no computers in Turing
+[00:45:50] machines. There are only systems that we
+[00:45:52] choose to uh uh interact with as if they
+[00:45:55] were this model of of a Turing machine
+[00:45:57] or a computer or something like that.
+[00:45:59] Everything um uh escapes full capture by
+[00:46:03] by these models. And even the computers
+[00:46:05] escape with a in a very important way.
+[00:46:07] They do things you did not ask them to
+[00:46:09] do.
+[00:46:10] So uh now in the last couple of minutes,
+[00:46:12] I just want to uh just kind of talk
+[00:46:14] about the the the conclusions here. Um I
+[00:46:16] haven't said anything about
+[00:46:17] consciousness uh yet. I I don't have a
+[00:46:19] new theory of consciousness, but I will
+[00:46:21] just point out that the one thing we
+[00:46:23] expect from a good theory of
+[00:46:24] consciousness is to bridge the human
+[00:46:27] gap.
+[00:46:27] It it we want to start off with a
+[00:46:30] description of some system. Here's what
+[00:46:32] we have. It's a xenobot or it's a human
+[00:46:34] with the microchips in it or some some
+[00:46:36] kind of a description of a system. And
+[00:46:38] what this what the theory should do for
+[00:46:40] us is tell us the degree of care and
+[00:46:42] compassion and the responsibility we
+[00:46:44] have toward that system. So the ought,
+[00:46:46] right? So so from facts about what the
+[00:46:48] system is to uh what what is it that we
+[00:46:50] owe the system and what can we expect
+[00:46:52] from it and so on. We don't have
+[00:46:53] anything like that yet, but that is what
+[00:46:54] I think we should be looking for and
+[00:46:56] that's what will have um massive uh
+[00:46:58] implications for for for society and law
+[00:47:01] and and and that kind of thing. And
+[00:47:03] we're not going to have anything like
+[00:47:04] that until we understand that this is
+[00:47:07] much more than brains. It is not about
+[00:47:08] brains. It is not about naturally
+[00:47:10] evolved systems. It is not about uh uh
+[00:47:12] algorithms or physics or anything like
+[00:47:14] that. It is about understanding what it
+[00:47:16] means for um these these kinds of uh
+[00:47:19] platonic patterns that are diverse kinds
+[00:47:21] of minds to come into the physical
+[00:47:24] universe through some sort of um some
+[00:47:25] sort of body.
+[00:47:27] So, just a couple words on consciousness
+[00:47:29] at the very end. Uh I think what's
+[00:47:31] really important is that we understand
+[00:47:32] it's a spectrum. I don't think it makes
+[00:47:34] any sense to talk about uh whether
+[00:47:36] something is or isn't conscious. The
+[00:47:38] question is what kind and how much. I
+[00:47:40] think that um we have to develop better
+[00:47:44] criteria for other minds. Right now,
+[00:47:46] everything that we uh we know about
+[00:47:48] consciousness comes from uh language
+[00:47:51] human. It's it's all calibrated on human
+[00:47:53] language. So, when somebody tells me um
+[00:47:55] I anesthetized my patient, he wasn't
+[00:47:57] conscious or here's a sense of
+[00:47:59] unconscious learning. I say, "How do you
+[00:48:00] know it's unconscious?" Oh, because I
+[00:48:02] asked the patient and he said he had no
+[00:48:03] no experience of it. Great. You asked
+[00:48:05] the language user in the in the body.
+[00:48:07] You asked the the the one uh uh set of
+[00:48:10] patterns that's able to use language to
+[00:48:11] talk to you. The fact that you don't
+[00:48:13] know how to talk to the other um uh
+[00:48:15] kinds of uh intelligent patterns in the
+[00:48:17] body and ask them, uh that's that's on
+[00:48:20] us. That's that's not that's not because
+[00:48:21] they can't, it's because we only know
+[00:48:23] how to calibrate everything to human
+[00:48:25] language. Uh which is which is the same
+[00:48:28] story with with AIs and language models.
+[00:48:30] We are um very hyper focused on the the
+[00:48:32] the speech, you know, what the language
+[00:48:34] models say about themselves and others.
+[00:48:36] But of course, the speech is what we
+[00:48:38] force them to do. That's not where the
+[00:48:39] interesting mind is. The interesting
+[00:48:40] mind in all of these systems is what
+[00:48:42] they do besides the thing you force them
+[00:48:44] to do.
+[00:48:45] So, uh it's important to realize that we
+[00:48:48] have no positive control for an
+[00:48:49] unconscious system. The only system you
+[00:48:52] can actually check for consciousness is
+[00:48:54] yourself. There's nothing else you can
+[00:48:55] reliably check for consciousness. You
+[00:48:57] can check for behavior uh and
+[00:48:58] physiology, but consciousness you can
+[00:49:00] only check yourself. And when you do
+[00:49:01] that, you find that 100% of what you've
+[00:49:03] checked yourself is conscious. So, you
+[00:49:06] we have absolutely no uh uh uh positive
+[00:49:09] control for a system that we know for a
+[00:49:11] fact is unconscious. So, I think uh uh
+[00:49:13] pending um improvements in this in this
+[00:49:16] science, your the null hypothesis should
+[00:49:18] be that everything has some degree of
+[00:49:20] consciousness. We don't know what kind
+[00:49:22] or how much until proven otherwise. And
+[00:49:24] we're developing tools to start talking
+[00:49:26] to all sorts of systems, and I don't
+[00:49:27] mean whales and and uh you know,
+[00:49:29] dolphins and things like that. I mean
+[00:49:31] some really weird things like cells and
+[00:49:33] molecular networks and mathematical um
+[00:49:35] functions and so on to try to get some
+[00:49:37] idea of what so try to try to have some
+[00:49:39] kind of a shared relationship um with
+[00:49:41] them.
+[00:49:41] Uh last last bit of uh bit of business
+[00:49:44] is the free will. So, uh when we talk
+[00:49:47] about free will, the first question is
+[00:49:48] to define terms. Free from what? You
+[00:49:50] don't want to have freedom from your
+[00:49:52] past because then you're just a chaotic
+[00:49:54] agent that has no no history and no no
+[00:49:56] learning and so on.
+[00:49:57] [gasps] Uh you don't you you can't have
+[00:49:59] freedom from physics, but that's but
+[00:50:01] that's okay. What you have is the
+[00:50:03] ability to reinterpret your memories uh
+[00:50:05] at any at any point to improvise a
+[00:50:07] better story of what you are going
+[00:50:09] forward. That I think is a useful sense
+[00:50:11] of free will. It's your it's your not
+[00:50:13] just your ability, but your requirement
+[00:50:15] because the past is gone. You don't have
+[00:50:16] access to the past. You only have access
+[00:50:18] to your memories, but those are
+[00:50:19] compressed engrams in your brain and
+[00:50:21] body. You have to interpret them. That's
+[00:50:23] that's that's where the freedom goes in
+[00:50:25] in being able to tell a better story
+[00:50:27] going forward. It isn't a single number.
+[00:50:29] Um it's not like humans have this much
+[00:50:32] free will. It's always changing, you
+[00:50:33] know, you're exercising it or not
+[00:50:34] exercising over a period of of of of
+[00:50:36] many years.
+[00:50:38] It is not instantaneous and uh this this
+[00:50:40] this kind of thing as your your thoughts
+[00:50:42] become words and uh and actions and
+[00:50:44] habits and and so on, your your ability
+[00:50:47] to commit uh effort, consistent effort
+[00:50:50] to uh towards changing you so that you
+[00:50:53] will have different thoughts in the
+[00:50:55] future, different actions, whether
+[00:50:56] that's education, uh meditation, anger
+[00:50:58] management, psychotherapy, whatever it's
+[00:51:00] going to be.
+[00:51:01] Um uh that's that's your exercise of
+[00:51:03] free will is to is to uh mold your
+[00:51:06] future self by consistent action. And uh
+[00:51:10] and the final thing is is this. Uh you
+[00:51:12] know, Dan Dennett uh said that um we
+[00:51:14] only know of two kinds of causes. We
+[00:51:17] know determinism deterministic kinds of
+[00:51:19] things and we know randomness, quantum
+[00:51:21] randomness. Neither of those things is
+[00:51:22] what we mean by free will. Not the
+[00:51:24] things you're forced to do, not the
+[00:51:25] random things that happen, neither of
+[00:51:26] those is free will. But in the at the at
+[00:51:28] the at the uh at the description of
+[00:51:29] physics, there's nothing left. That's
+[00:51:31] the only these are the only two things
+[00:51:32] physics knows. And so what I would claim
+[00:51:34] is that um physics is missing something
+[00:51:36] important. If you don't worry about the
+[00:51:37] physics and you actually look at what
+[00:51:39] systems are doing, both biological and
+[00:51:41] uh and and technological, you see
+[00:51:43] something that simply is invisible in at
+[00:51:46] the level of physics. And that makes
+[00:51:47] sense that that free will and and those
+[00:51:49] kinds of things are not visible at the
+[00:51:50] lowest level. What you see are what I
+[00:51:52] call ingressions, which are these
+[00:51:54] instances of specific uh kinds of
+[00:51:56] behavioral patterns uh from a space that
+[00:51:59] is not physical space that uh that come
+[00:52:01] into the system. And the degree to which
+[00:52:03] you work to make your own future
+[00:52:05] embodiment a more compelling, more
+[00:52:08] facilitative host for your own personal
+[00:52:10] inspiration, right? For you as the
+[00:52:12] pattern from that Platonic space to come
+[00:52:13] through and to have the ability to live
+[00:52:15] your life in a way that isn't um uh uh
+[00:52:18] uh strongly influenced by other by
+[00:52:21] patterns of others and by your
+[00:52:23] environment and and so on. The degree to
+[00:52:24] which you you are able to host your own
+[00:52:27] uh your own pattern, that that I think
+[00:52:29] is how you maximize your um your free
+[00:52:31] will. So so there are some big questions
+[00:52:33] that we don't know the answers to and
+[00:52:34] that that we're working on, which is um
+[00:52:36] what happens for in the to at the social
+[00:52:39] level? What happens when we no longer
+[00:52:41] have the excuse of not being able to
+[00:52:42] recognize these other beings? When we
+[00:52:44] get better at uh with the tools that we
+[00:52:46] are and others are developing, uh when
+[00:52:48] we know that there are important minds
+[00:52:50] um out there and the distinctions that
+[00:52:52] we draw today between in-group and
+[00:52:54] out-group and kinds of properties uh
+[00:52:56] that that cause so much violence and and
+[00:52:58] strife and and so on.
+[00:53:00] Uh the the things that we focus on now
+[00:53:02] are going to be laughable when people
+[00:53:03] have gills and and uh you know, and and
+[00:53:06] tentacles and and they're merged into
+[00:53:08] groups of of five and 12 individuals
+[00:53:10] sharing a mind through technology. Like
+[00:53:12] we're going to be so different. The
+[00:53:14] diversity of humanity is going to be
+[00:53:15] incredible. Um future beings are going
+[00:53:17] to uh just just be completely uh
+[00:53:20] incredulous how how we we hyperfocus on
+[00:53:22] little tiny changes and little tiny
+[00:53:24] differences. How how big can the uh can
+[00:53:27] the set of uh immorally important beings
+[00:53:30] be for us to muster effective
+[00:53:31] compassion? I mean, we're not even very
+[00:53:33] good at doing it for with each other or
+[00:53:35] with um you know, farm mammals that we
+[00:53:37] know for sure uh you know, have the the
+[00:53:40] kind of uh
+[00:53:41] the kind of minds uh somewhat like ours
+[00:53:43] and they can suffer uh you know, uh we
+[00:53:46] can barely do that. Um what's going to
+[00:53:48] happen when we recognize these beings
+[00:53:50] all all around us? Um and uh and and and
+[00:53:54] what happens if we have systems where
+[00:53:56] the intelligence is uh is very high, but
+[00:53:59] we actually don't know what level of
+[00:54:00] consciousness it has? Uh are we going to
+[00:54:03] uh relate to other beings based on their
+[00:54:05] intelligence as opposed to their
+[00:54:06] capacity to suffer? And I think I think
+[00:54:08] what's important about these beings is
+[00:54:10] not their is not necessarily their
+[00:54:11] intelligence, it's their ability to uh
+[00:54:15] exert active uh active compassion
+[00:54:17] towards others. I think that would be an
+[00:54:18] interesting way to uh to kind of sort
+[00:54:20] out uh different kinds of beings in the
+[00:54:21] future. And of course, the reduction of
+[00:54:23] biomedical suffering is obvious. This is
+[00:54:25] why we do a lot of these kinds of
+[00:54:27] experiments to produce therapeutics for
+[00:54:29] injury, for for cancer, for aging, and
+[00:54:31] so on.
+[00:54:32] But what are the obligations to
+[00:54:33] improving the minds and bodies for
+[00:54:35] others? You know, once we once we're
+[00:54:36] able to uh produce uh better functional
+[00:54:39] better functioning uh higher IQ uh kinds
+[00:54:42] of embodiments, what do we owe uh
+[00:54:44] future? What do we owe our children? Uh
+[00:54:46] if if we know we can they they can have
+[00:54:48] a a a richer life, uh are we obligated
+[00:54:51] to give it to them and and so on? I
+[00:54:53] think we have an ethical imperative not
+[00:54:55] to just leave it up to the dumb cosmic
+[00:54:56] rays that have no uh no nobody's uh
+[00:54:59] nobody's values um uh driving them.
+[00:55:02] So, in the end, I think this this is
+[00:55:04] what the Garden of Eden is really going
+[00:55:05] to look like. We we are going to to uh
+[00:55:07] have an uh relationships with beings
+[00:55:10] that are very radically unlike ours. We
+[00:55:12] are going to hopefully be able to
+[00:55:14] understand ourselves better through the
+[00:55:15] mirror of diverse intelligence by asking
+[00:55:17] important questions about what is really
+[00:55:19] critical and what is superficial to
+[00:55:21] being a human and being a a more morally
+[00:55:23] important mind that matters in this
+[00:55:25] universe because uh we are going to be
+[00:55:27] living with uh cyborgs and high brots
+[00:55:29] and pretty much every combination of
+[00:55:31] evolved material, engineered material
+[00:55:33] and software is a viable being that
+[00:55:36] hosts some kind of behavioral pattern.
+[00:55:38] Uh and and if we're going to have an
+[00:55:40] ethical symbiosis with them, we really
+[00:55:42] need to start to develop uh a science of
+[00:55:45] of of knowing what to what to expect and
+[00:55:46] how to um how to relate to them. So,
+[00:55:48] I'll stop here uh uh and uh just thank
+[00:55:51] all the people that did a lot of the
+[00:55:52] work that I talked about today. We have
+[00:55:54] lots of collaborators. Thank you to our
+[00:55:55] funders. And uh I have to do a
+[00:55:57] disclosure. Here are um several uh
+[00:56:00] companies that have licensed the
+[00:56:02] inventions that that have resulted from
+[00:56:04] some of this work. So, um yeah, I'll
+[00:56:06] stop I'll stop here and take any
+[00:56:07] questions.

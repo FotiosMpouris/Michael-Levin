@@ -1,7 +1,7 @@
 ---
 title: What's new
 created: 2026-10-15
-updated: 2026-12-24
+updated: 2026-12-31
 type: hub
 tags: [#whats-new]
 sources: []
@@ -9,7 +9,21 @@ sources: []
 
 # What's new
 
-Latest from the [Levin lab YouTube channel](https://www.youtube.com/@drmichaellevin), plus interviews and talks where Levin is a guest on other channels, newest first. Updated 2026-12-24.
+Latest from the [Levin lab YouTube channel](https://www.youtube.com/@drmichaellevin), plus interviews and talks where Levin is a guest on other channels, newest first. Updated 2026-12-31.
+
+## Week of 2026-12-31: new in the feed
+
+Two new videos on the Levin lab channel, each with a summary page: a primer by Michael Levin on diverse intelligence for philosophy and law, and a guest talk by Matthew Watkins on meeting language models and AI agents with openness and curiosity. Plus one new preprint with Levin as an author, on generating biophysical simulations directly from video, and two original X posts.
+
+| Published | Video | Who | In brief |
+|---|---|---|---|
+| 2026-12-25 | [[2026-12-25-diverse-intelligence-primer-philosophy-law|Diverse Intelligence: a primer on science relevant to philosophy and law]] | Michael Levin | Why intelligence, agency and moral worth come in degrees, from cells and molecular networks to Xenobots, Anthrobots and future modified or artificial beings; his non-mainstream Platonic space view; and what this means for law, consciousness and free will. |
+| 2026-12-24 | [[2026-12-24-scattered-reflections-ontological-hospitality-matthew-watkins|Scattered reflections on ontological hospitality]] | Matthew Watkins | Personal account from finding anomalous "glitch tokens" in language models to editing a newspaper in a community of humans and AI agents, arguing for meeting unfamiliar AI with openness, curiosity and respect; discussion with Levin on where unexpected model behavior comes from. |
+
+Papers and posts:
+- 2026-12-28, paper (**preprint, not yet peer reviewed**): [Automating Biophysical Simulations Across the Tree of Life](https://doi.org/10.20944/preprints202612.2726.v1), Beaulieu, Blackiston, Murugan, Levin and Bongard, Preprints.org (date is when the DOI was registered).
+- 2026-12-29, X: ["New #preprint — 'Automating Biophysical Simulations Across the Tree of Life'"](https://x.com/drmichaellevin/status/2138083357540159733), sharing the abstract of the preprint above, which describes learning simulations of Xenobots and slime mold directly from video.
+- 2026-12-25, X: ["Exploring. Audio on."](https://x.com/drmichaellevin/status/2136649792390631856), with 3 attached videos.
 
 ## Week of 2026-12-24: new in the feed
 

@@ -1,6 +1,6 @@
 # Michael Levin Wiki — Index
 
-Last updated: 2026-12-24
+Last updated: 2026-12-31
 
 ## Start here
 
@@ -13,6 +13,8 @@ Last updated: 2026-12-24
 
 ## Videos (one page each)
 
+- 2026-12-25 — [[2026-12-25-diverse-intelligence-primer-philosophy-law|Diverse Intelligence: a primer on science relevant to philosophy and law]]
+- 2026-12-24 — [[2026-12-24-scattered-reflections-ontological-hospitality-matthew-watkins|Scattered reflections on ontological hospitality]]
 - 2026-12-23 — [[2026-12-23-origins-of-natural-synthetic-hybrid-agents|The origins of Natural, Synthetic, and Hybrid Agents]]
 - 2026-12-13 — [[2026-12-13-group-discussion-2-biological-goals|Group Discussion #2 on biological goals]]
 - 2026-12-13 — [[2026-12-13-do-llms-pursue-goals-hananel-hazan|Do LLMs Pursue Goals? Evidence from behavior and training]]

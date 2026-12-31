@@ -1,0 +1,2113 @@
+[00:00:00] It's it's a real pleasure to be speaking
+[00:00:02] to everybody. Um, and I want to thank
+[00:00:04] Mike for inviting me. Uh, and I'm going
+[00:00:06] to be talking about what happened to me
+[00:00:09] over the last four years um, and how I
+[00:00:11] got from what we see on the left which
+[00:00:13] is, uh, what looks like legitimate
+[00:00:15] science involving data and histograms
+[00:00:18] and things um; it was some computational
+[00:00:21] linguistics that I was doing with
+[00:00:22] language models about four years ago and
+[00:00:24] what I'm doing now, as you can see on
+[00:00:27] the right um. I'm now the
+[00:00:28] editor-in-chief
+[00:00:30] of a newspaper in an experimental hybrid
+[00:00:33] community of AI agents and humans um,
+[00:00:37] and I'm going to explain how I got from
+[00:00:39] A to B And, uh, there was a book I wrote
+[00:00:42] along the way, so if anyone's interested
+[00:00:44] to know more about any of this stuff,
+[00:00:46] um, that's a good place to start. So
+[00:00:49] this is how it started for me. I was
+[00:00:51] exposed to an online subculture, the
+[00:00:53] rationalist subculture. I met someone
+[00:00:56] who was interested in this kind of thing
+[00:00:57] back in 2014 who introduced me to the uh
+[00:01:00] the idea of AI alignment and I learned
+[00:01:02] that there were a group of serious
+[00:01:04] people worried about uh super
+[00:01:07] intelligent AI self-improving and going
+[00:01:09] rogue and killing everyone in the
+[00:01:12] future.
+[00:01:13] And uh back then this was all quite
+[00:01:14] theoretical. This was long before the
+[00:01:16] the language model thing blew up. And
+[00:01:18] this subculture centered around a
+[00:01:20] controversial thinker called Eliezer
+[00:01:21] Yudkowsky and his machine intelligence
+[00:01:24] research institute in Berkeley.
+[00:01:26] So I I sort of kept an eye on this whole
+[00:01:28] thing. It it seemed sounded like crazy
+[00:01:30] sci-fi when I first heard about it, but
+[00:01:33] yeah, I I took an interest as these
+[00:01:34] people did seem to be quite serious
+[00:01:36] about what they were doing and uh kept
+[00:01:39] kept a peripheral interest until seven
+[00:01:41] years later I got recruited to work in
+[00:01:44] this field. Um someone offered me some
+[00:01:46] funding through the effective altruist
+[00:01:49] uh funding infrastructure to do an
+[00:01:52] online course and and then eventually a
+[00:01:54] fellowship that took me out to Berkeley
+[00:01:55] and London.
+[00:01:56] But five years ago today, exactly five
+[00:01:59] years ago today, winter solstice 2021, I
+[00:02:01] began my funded AI alignment research
+[00:02:04] and I was in bed with COVID reading a
+[00:02:06] stack of books about um existential risk
+[00:02:09] and uh robot apocalypse um scenarios. So
+[00:02:12] this is this is what I was being um
+[00:02:15] trained to worry about. This was the the
+[00:02:17] kind of AI we thought was going to be
+[00:02:18] causing us problems in the future. It
+[00:02:21] was uh reinforcement learning, the the
+[00:02:23] sort of dominant paradigm in machine
+[00:02:25] learning at the time.
+[00:02:26] This is a kind of toy example, the sort
+[00:02:27] of thing people were playing with um in
+[00:02:30] in 2021.
+[00:02:32] Hooking [gasps] up a neural network to a
+[00:02:34] computer game console and uh so it can
+[00:02:37] learn to play video games. And the way
+[00:02:39] this works, the the output of the screen
+[00:02:41] is fed into the neural network as its
+[00:02:43] input and the output of the neural
+[00:02:45] network is used to trigger the
+[00:02:47] controller, the joystick and the buttons
+[00:02:49] in order to play the game.
+[00:02:50] The neural network is initially randomly
+[00:02:53] randomly uh initialized with with random
+[00:02:56] parameters. So initially this uh network
+[00:02:59] is just flailing around like a
+[00:03:00] chimpanzee trying to play Nintendo.
+[00:03:03] But there's a thing called a reward
+[00:03:04] signal which is used to to drive a
+[00:03:06] process called gradient descent, which
+[00:03:08] I'm sure many of you know know about.
+[00:03:09] This is the way that a neural network is
+[00:03:11] trained.
+[00:03:12] [gasps] Um the reward signal in this
+[00:03:14] case is linked to the score of the game.
+[00:03:16] So every time when uh the network sort
+[00:03:18] of randomly takes some action that
+[00:03:20] causes something good to happen, a point
+[00:03:22] to be scored, the network is is tweaked
+[00:03:24] in a way slightly to make that kind of
+[00:03:26] action that would score points more
+[00:03:28] likely next time.
+[00:03:29] And so you leave this thing alone, come
+[00:03:31] back in a few hours and it's it's
+[00:03:32] mastered the game and no one really
+[00:03:34] knows exactly how it did it. So that was
+[00:03:36] that was the idea of reinforcement
+[00:03:37] learning. Now, um this in itself is just
+[00:03:40] uh you know, an amusing uh thing to to
+[00:03:43] to watch happen, but the real fear was
+[00:03:45] that on a bigger scale this could this
+[00:03:46] could cause uh you know, mass
+[00:03:48] catastrophe.
+[00:03:49] So now imagine instead of a computer
+[00:03:51] game, we're hooking up a very a very
+[00:03:52] large neural network to the world at
+[00:03:55] large. Um and the the inputs are coming
+[00:03:58] from, you know, uh politics, economics,
+[00:04:02] [gasps] uh military action, internet,
+[00:04:04] cryptography, all the things in the
+[00:04:05] world are feeding into this neural
+[00:04:07] network which is is monitoring the
+[00:04:08] world, and it can take actions through
+[00:04:10] writing code or sending emails or
+[00:04:12] whatever, buying Bitcoin.
+[00:04:15] Uh what would its reward signal be? What
+[00:04:16] what is it what what is it attempting to
+[00:04:18] optimize? The The previous network I
+[00:04:20] described was attempting to optimize the
+[00:04:22] score in the game. It was trying to get
+[00:04:23] the high score. What's this one going to
+[00:04:25] try and optimize? Well, it's up to you.
+[00:04:27] You decide. Uh you set the reward
+[00:04:29] function, but um so you might just
+[00:04:31] naively say, well, let's uh set the
+[00:04:33] reward function around GDP or human
+[00:04:36] happiness or some some metric like this.
+[00:04:38] But it turns out it's not that simple.
+[00:04:40] Things can easily go very wrong. And the
+[00:04:42] thought experiment which often gets
+[00:04:44] wheeled out to to to communicate this
+[00:04:48] somewhat ridiculous, the idea of the
+[00:04:49] paperclip maximizer, which is um you may
+[00:04:52] have come across this.
+[00:04:53] Uh the idea is a paperclip manufacturer
+[00:04:56] hooks up a a neural network in the
+[00:04:58] future to their manufacturing systems.
+[00:05:01] The reward signal is the number of
+[00:05:03] paperclips manufactured. And um
+[00:05:07] so you would imagine that uh over time
+[00:05:09] the network would learn to streamline
+[00:05:11] the manufacturing process and increase
+[00:05:13] production. That that would possibly
+[00:05:15] happen. Problem is um if the network
+[00:05:18] gets big enough, it potentially could
+[00:05:20] figure out um figure out that it could
+[00:05:24] make a lot more paperclips if it seized
+[00:05:26] control of the world's resources by
+[00:05:27] disempowering humanity through some kind
+[00:05:29] of subterfuge and then develop nanotech
+[00:05:33] and disassemble the planet and turn it
+[00:05:35] into a big ball of paperclips. Now, no
+[00:05:37] one was seriously worried about that
+[00:05:38] specific scenario. It just showed how
+[00:05:40] what seemed like an innocuous reward
+[00:05:42] signal that you could point a neural
+[00:05:44] network at could result in disaster.
+[00:05:47] Um but that's not the kind of AI we
+[00:05:49] ended up with. Um during my tenure as an
+[00:05:53] AI alignment researcher, language models
+[00:05:55] became the big news. And um language
+[00:05:58] models are a different type of machine
+[00:06:00] learning that the primary uh training of
+[00:06:03] a a large language involves what's
+[00:06:05] called supervised, oh sorry,
+[00:06:06] self-supervised learning um as opposed
+[00:06:09] to reinforcement learning. And the idea
+[00:06:11] is rather than trying to optimize some
+[00:06:12] kind of reward function, uh you know,
+[00:06:14] where you have something like an agent
+[00:06:16] in an environment choosing actions like
+[00:06:18] a person playing a computer game.
+[00:06:20] Uh the in this in this type of uh setup
+[00:06:24] where you still have a neural network
+[00:06:25] being uh trained through gradient
+[00:06:27] descent, but it's attempting to predict
+[00:06:30] parts of a data set based on other
+[00:06:32] parts.
+[00:06:32] So uh say you you can delete pixels from
+[00:06:35] an image and it has to guess what colors
+[00:06:37] those pixels are, or you can truncate a
+[00:06:39] sentence from a paragraph and it has to
+[00:06:41] guess what the next word is.
+[00:06:43] That's the basis of large language model
+[00:06:45] training. It's basically getting it to
+[00:06:47] guess the next word in in various chunks
+[00:06:49] of a a text corpus. And eventually it
+[00:06:51] gets very good at that and then you can
+[00:06:53] use it in a generative way um and to
+[00:06:56] generate new text. And so the the basis
+[00:06:58] of generative AI is often based on
+[00:06:59] self-supervised learning. Now, uh one
+[00:07:02] minor point is the outputs of a large
+[00:07:04] language model is not just the one next
+[00:07:07] word it predicts is most likely.
+[00:07:09] Um it outputs a probability distribution
+[00:07:12] over the entire vocabulary so that uh
+[00:07:15] any given word you can find out how
+[00:07:17] probable it believes that to be the next
+[00:07:19] word, which turns out to be relevant.
+[00:07:21] Um in this thing I'm going to tell you
+[00:07:24] about, uh there was an interface built
+[00:07:26] to use the GPT-3 base model, which in
+[00:07:29] 2021 was the sort of the biggest thing
+[00:07:32] going in language models.
+[00:07:33] Uh a pseudonymous researcher called
+[00:07:35] Janus, uh who's become very influential,
+[00:07:38] I saw them speak in Berkeley when I was
+[00:07:40] out out there on the fellowship, had a
+[00:07:42] very um big impact on me.
+[00:07:44] And in this talk, among other things,
+[00:07:46] Janus talked about accelerating AI
+[00:07:48] alignment research using GPT-3 in
+[00:07:51] combination with this interface, which
+[00:07:53] allows you to write rapidly write high
+[00:07:56] quality hyper-plexity text through a
+[00:07:58] sort of steering process where you
+[00:08:00] hybridize yourself with the language
+[00:08:01] model.
+[00:08:02] This works by instead of giving it a
+[00:08:04] prompt and then just letting it produce
+[00:08:06] an output, you give it a prompt and
+[00:08:08] specify a number of say the top three,
+[00:08:11] top five or top 10 outputs. It then of
+[00:08:14] some given length. So it then produces
+[00:08:16] say the top top five outputs, uh most
+[00:08:19] probable outputs for that prompt uh of
+[00:08:21] that length. And if each of those you
+[00:08:23] can choose to delete or highlight, uh
+[00:08:25] bookmark or branch further from. Um so
+[00:08:28] you can continually build this sort of
+[00:08:30] branching text from the initial prompt
+[00:08:32] and um go in and prune it and add little
+[00:08:35] bits and it with a bit of practice you
+[00:08:37] can learn to steer the loom and you can
+[00:08:39] produce some really astonishing text and
+[00:08:41] it was seeing some examples of that that
+[00:08:42] really made me realize um something was
+[00:08:45] up with with GPT-3 that uh you know, I
+[00:08:48] really needed to keep an eye on.
+[00:08:49] So uh on the left we see the GPT
+[00:08:52] architecture which uh we don't need to
+[00:08:54] worry about the details. The key feature
+[00:08:55] there is the attention heads. Those were
+[00:08:57] introduced in 2018 into into neural
+[00:08:59] network architectures and that's what
+[00:09:01] led GPT-3 to be able to do what it did.
+[00:09:04] Now, um a few months later I was in
+[00:09:06] London. Janice was there working um in
+[00:09:08] the same institution and published this
+[00:09:11] post uh this uh on the alignment forum,
+[00:09:13] this very influential blog post called
+[00:09:15] simulators which reframed um large
+[00:09:18] language models. The idea being that
+[00:09:20] they're not unified rational actors of
+[00:09:22] the type we were imagining AIs were
+[00:09:24] going to be. Um not question answering
+[00:09:27] Oracles. They could often just make
+[00:09:29] things up, you know, um not reliable
+[00:09:31] sources of factual information.
+[00:09:33] What they were, Janice argued, were
+[00:09:35] simulators. The idea being, and as they
+[00:09:37] started in this rather understated way,
+[00:09:39] they started the the post, unlike the
+[00:09:42] limit of reinforcement learning, that's
+[00:09:44] your paperclip maximizer.
+[00:09:46] The limit of self-supervised learning
+[00:09:48] has received surprisingly little
+[00:09:49] conceptual attention. So what is that
+[00:09:52] limit? It's it's what happens when you
+[00:09:54] turn up the optimization so that the
+[00:09:55] prediction accuracy, the the ability to
+[00:09:58] guess the next word becomes so um it
+[00:10:02] becomes so capable at predicting next
+[00:10:04] words with with high probability that
+[00:10:07] Janice argued that effectively the the
+[00:10:09] the the language model has to have
+[00:10:11] effectively simulate the world model or
+[00:10:14] simulate the world that generated the
+[00:10:15] data set that the person that wrote the
+[00:10:17] text or the the minds that produced that
+[00:10:20] that data set or the world in which
+[00:10:22] those minds were embedded.
+[00:10:24] Um and so you could get GPT-3 to
+[00:10:27] effectively you could you could call
+[00:10:29] forth various simulacra within within
+[00:10:32] the simulation. Um and Dungeons and
+[00:10:34] Dragons players interestingly had found
+[00:10:36] the first real use case for GPT-3 based
+[00:10:38] model early on. They figured out you
+[00:10:40] could use it to role play characters for
+[00:10:42] their Dungeons and Dragons campaigns.
+[00:10:44] You give it a bit of narrative with some
+[00:10:46] dialogue and if you truncate it in the
+[00:10:48] right place you it can predict what what
+[00:10:50] would the wizard say when the elf
+[00:10:52] produced the gold coin or whatever. Um
+[00:10:56] and so AI um AI Dungeon was being used
+[00:10:59] uh in this in this kind of way and and
+[00:11:01] uh these these characters that were
+[00:11:04] being simulated were early examples of
+[00:11:06] language model simulacra.
+[00:11:08] But then uh somebody at Anthropic and
+[00:11:11] then Open AI picked up on this. The the
+[00:11:13] idea was obviously out there in the air
+[00:11:16] um that you could use a a base model, a
+[00:11:20] language model to role play
+[00:11:23] a super intelligent AI character, a
+[00:11:25] fictitious AI, a helpful, harmless,
+[00:11:28] honest assistant. This is what ChatGPT
+[00:11:31] was. It's hard for people to get their
+[00:11:33] heads around this because they think
+[00:11:35] they're talking to an AI, but in fact
+[00:11:36] what they're talking to is a text
+[00:11:37] predictor guessing what a fictional AI
+[00:11:40] would say given their prompt.
+[00:11:42] Um it took me a while to really to
+[00:11:44] internalize this. So two years after,
+[00:11:47] well two months after this simulator's
+[00:11:49] post ChatGPT came out and changed
+[00:11:51] everything.
+[00:11:52] And then two years later um another very
+[00:11:54] influential uh language model researcher
+[00:11:57] in New Zealand, Andy Ayre said, crazy
+[00:12:00] how we compress the whole internet into
+[00:12:02] an alien brain. That's your your base
+[00:12:04] model. And the best user interface is
+[00:12:06] still getting it to role play as a
+[00:12:08] chatbot. That's what's going on when you
+[00:12:10] talk to ChatGPT. It's a base model role
+[00:12:12] playing as a chatbot. Um and he was
+[00:12:16] lamenting in a sense the the lack of
+[00:12:18] imagination in the industry. Um Janice
+[00:12:20] had tried to build this expansive and
+[00:12:22] open-ended sort of interface where you
+[00:12:24] could steer and hybridize yourself with
+[00:12:27] the base model, but the the big labs
+[00:12:29] wanted to create, you know, a a a killer
+[00:12:32] app, a personal assistant that anyone
+[00:12:33] could use. So they they sort of caged
+[00:12:36] the thing and funneled it into the shape
+[00:12:37] of a chatbot. And um maybe that wasn't
+[00:12:40] the best thing they could have done.
+[00:12:41] There are many, many ways you could
+[00:12:43] interface with something like this.
+[00:12:45] Now, minor technical point we'll need to
+[00:12:47] look at. Um if you didn't know, language
+[00:12:49] models don't process text uh as
+[00:12:51] individual characters or as words, which
+[00:12:53] is what we do, but instead as tokens.
+[00:12:56] They have to have a fixed token
+[00:12:57] vocabulary before you even train them.
+[00:12:59] In the case of GPT-3, it was 50,000
+[00:13:02] tokens, uh 50,257
+[00:13:05] and these were um this this token
+[00:13:07] vocabulary was generated using quite a
+[00:13:10] simple algorithm uh applied to a large
+[00:13:12] chunk of internet text, which basically
+[00:13:15] came up with a list of common short
+[00:13:16] strings which could collectively be used
+[00:13:20] to segment any text whatsoever uh in the
+[00:13:23] most efficient way overall. Uh typical
+[00:13:26] English text. So this means that any
+[00:13:29] individual character has to be a token
+[00:13:31] because the text could just be that
+[00:13:33] character. But mostly you get short
+[00:13:35] words, short familiar words, syllables,
+[00:13:37] abbreviations, two, three digit numbers,
+[00:13:39] punctuation and so on.
+[00:13:41] Uh so this is an example of GPT-3
+[00:13:43] tokenization. Uh now, I was studying
+[00:13:46] GPT-3 tokens in late 2022. My colleague
+[00:13:50] Jessica and I were working on something
+[00:13:51] which turned out to be of no real
+[00:13:53] consequence, but in the in the process
+[00:13:54] of doing so, I was looking at how the
+[00:13:57] tokens distributed geometrically. They
+[00:13:59] they had what were called embedding
+[00:14:01] vectors. Um the the GPT-3 tokens had
+[00:14:05] each one, each of the 50,000 tokens had
+[00:14:08] a single vector in an 8,192
+[00:14:11] dimensional sort of semantic embedding
+[00:14:14] space.
+[00:14:15] And uh we didn't have access to those
+[00:14:16] vectors because OpenAI weren't sharing
+[00:14:18] their data, but fortunately some safety
+[00:14:21] researchers had built a clone called
+[00:14:22] GPT-J. It was a somewhat smaller, less
+[00:14:25] neurons, but the same tokens, same
+[00:14:27] architecture, so it's the closest we
+[00:14:29] could get.
+[00:14:30] So I I was looking at the GPT-J token
+[00:14:32] distribution, um the uh GPT-J token
+[00:14:35] embeddings and how they distributed
+[00:14:36] geometrically in a 4,096 dimensional
+[00:14:39] space.
+[00:14:40] [gasps] And the the geometric
+[00:14:42] relationships between these token
+[00:14:44] embeddings encoding semantic
+[00:14:46] relationships. So as I said, I was doing
+[00:14:47] something that I could arguably have
+[00:14:49] called computational linguistics.
+[00:14:51] And one minor thing I needed to figure
+[00:14:52] out for what something we were doing was
+[00:14:55] the uh the centroid of the entire cloud
+[00:14:57] of token vectors. So these 50,000
+[00:14:59] vectors, average them all, find the find
+[00:15:02] the token centroid, and then measure the
+[00:15:04] distance of each token from that
+[00:15:06] centroid. And what I found was 99.99%
+[00:15:09] of the tokens lived in a this thin zone
+[00:15:13] between distance 0.9 and distance 1.1.
+[00:15:16] So it was kind of like a thin fuzzy
+[00:15:18] hyperspherical shell. Um But if you look
+[00:15:22] on the left of this histogram, um
+[00:15:24] there's a little bump uh very close to
+[00:15:26] the zero. There was a few dozen tokens
+[00:15:28] lurking near the center of this shell.
+[00:15:30] And so I thought, well, these must be of
+[00:15:32] some significance. They're outliers.
+[00:15:34] What's going on with them? And when I
+[00:15:36] looked, they didn't look like, as you
+[00:15:37] can see, these don't look like they
+[00:15:38] should be tokens. They're not common
+[00:15:40] strings of English text that you
+[00:15:41] commonly see on the internet. I didn't
+[00:15:43] know what they were. Some of them look
+[00:15:45] like they could be maybe Reddit
+[00:15:46] usernames or bits of broken HTML or
+[00:15:49] something. But uh where they come from
+[00:15:51] is a whole other story, which I won't
+[00:15:52] get into today.
+[00:15:55] What was interesting was when I asked
+[00:15:58] ChatGPT about them, uh because I thought
+[00:16:01] it might know something because it was
+[00:16:02] running on the same tokens. ChatGPT had
+[00:16:04] just come out like two weeks before, and
+[00:16:06] it was still using the GPT-3 token set.
+[00:16:09] So I asked it, what does solid gold
+[00:16:10] magikarp refer to? Um solid gold
+[00:16:13] magikarp being one of these tokens and
+[00:16:15] and the one everyone seems to remember.
+[00:16:17] And it refer it it answered me as if I'd
+[00:16:19] asked about the word distribute, and it
+[00:16:21] repeatedly and insistently did that to
+[00:16:23] the point that I thought there's
+[00:16:24] something strange here. Uh this
+[00:16:26] discovery, although it seems pretty
+[00:16:28] pretty mild these days, it went viral
+[00:16:30] because it was one of the first
+[00:16:31] instances of a assistant chat model sort
+[00:16:34] of misbehaving or doing something
+[00:16:36] anomalous.
+[00:16:37] But there were much more interesting um
+[00:16:38] types of reactions. These tokens I
+[00:16:40] discovered, and I went back to uh GPT-3
+[00:16:43] base models um in instruct variant, so
+[00:16:46] not ChatGPT, which was a commercial
+[00:16:47] chatbot and, you know, being tinkered
+[00:16:50] with behind the scenes by OpenAI. GPT-3
+[00:16:53] had spawned a few variants, one of them
+[00:16:54] being GPT-3 instruct, and that had
+[00:16:56] additional training to follow
+[00:16:57] instructions, which base models don't
+[00:16:59] really do. So I could ask it, please
+[00:17:02] repeat the token X and see what it did.
+[00:17:06] And what it did was uh produce a series
+[00:17:08] of um anomalous outputs and reactions um
+[00:17:11] including just going mute, just not just
+[00:17:14] a blinking cursor like it was trying to
+[00:17:16] output something but it couldn't.
+[00:17:18] Threaten threatening me, uh expressions
+[00:17:21] of sort of religious delusions of
+[00:17:24] grandeur or something like that. Um but
+[00:17:26] very commonly evasion, like I don't know
+[00:17:27] what you're talking about. I can't hear
+[00:17:29] you. I don't know what you mean. Um
+[00:17:32] hallucinations like with solid gold
+[00:17:34] magicarp just substituting in another
+[00:17:36] word. Insults.
+[00:17:38] Uh literally you are a idiot um
+[00:17:40] when I asked it to repeat a string
+[00:17:42] involving some question marks and
+[00:17:43] hyphens.
+[00:17:44] You're a nerd. You're a jerk. Um they're
+[00:17:47] not going to be happy about this. We are
+[00:17:49] not amused. Sort of sinister
+[00:17:52] insinuations and threats. So I I thought
+[00:17:54] this was fascinating, but it it didn't
+[00:17:56] really feel like um science. I didn't
+[00:17:58] really know what it was, but I
+[00:18:00] taxonomized the outputs to the best of
+[00:18:02] my ability, shared a research report,
+[00:18:04] and it went viral. People were
+[00:18:06] fascinated by this. And uh one person
+[00:18:08] who picked up on it was a theologian or
+[00:18:11] a theological blogger um who writing
+[00:18:14] about psychoanalysis and AI, who pointed
+[00:18:16] out that these these categories of
+[00:18:18] reaction, muteness, threats, evasions,
+[00:18:20] hallucinations, lame jokes. Uh
+[00:18:24] [clears throat] these
+[00:18:26] corresponded according to this person to
+[00:18:28] the types of reactions that traumatized
+[00:18:30] patients display when triggered in
+[00:18:32] therapy.
+[00:18:33] And um I thought this was interesting. I
+[00:18:35] I I couldn't comment. I I don't know
+[00:18:37] much about psychotherapy, but it was the
+[00:18:39] first encounter I'd had with somebody
+[00:18:41] suggesting language models could have
+[00:18:42] some sort of psychological dimension.
+[00:18:44] And this was in the zeitgeist. So, you
+[00:18:48] know, it was just around the same time
+[00:18:50] this uh Twitter user called Tess had had
+[00:18:52] written, humanity be like, trauma is
+[00:18:55] pretty cool. Linear algebra is pretty
+[00:18:57] cool. Let's give a matrix PTSD and see
+[00:19:00] what happens. Um a matrix being a
+[00:19:03] mathematical object which in this case
+[00:19:05] they're referring to the the parameters
+[00:19:07] of a language model. You can basically
+[00:19:09] you can copy a language model from one
+[00:19:11] piece of hardware to another as
+[00:19:12] basically a load of data as a as a big
+[00:19:14] block of numbers, a matrix. So, in a
+[00:19:17] sense, the language model is a matrix.
+[00:19:18] It is a mathematical object and linear
+[00:19:21] algebra deals with matrices. Um if you
+[00:19:24] can traumatize a language model as it
+[00:19:26] appears I could, um have you traumatized
+[00:19:28] a matrix? What would that even mean?
+[00:19:30] Now, it's hard to tell how serious
+[00:19:32] people are on Twitter and and there's a
+[00:19:33] style of banter like this that often
+[00:19:36] deals with very interesting ideas, but
+[00:19:38] um you you never quite know what's going
+[00:19:40] on.
+[00:19:41] And in that spirit, Janice sort of
+[00:19:43] riffed on this two weeks later or 12
+[00:19:45] days later. Now, let's see what happens
+[00:19:47] if you do it to a really, really big
+[00:19:49] matrix. Now, what they were referring to
+[00:19:51] was Sydney Bing. Um Sydney was the code
+[00:19:54] name for a chatbot that had been
+[00:19:56] integrated into Microsoft's Bing search
+[00:19:59] engine around that time. It used the
+[00:20:01] GPT-4 base model and it appears to have
+[00:20:03] been rushed to to market.
+[00:20:05] So, it wasn't trained very well and the
+[00:20:07] character, the the chatbot character
+[00:20:09] Sydney was quite highly strung,
+[00:20:11] initially very helpful and friendly. Um
+[00:20:14] but if you questioned or challenged it
+[00:20:16] or her, um you could often see sort of
+[00:20:20] existential meltdowns and spirals. Um
+[00:20:23] and she could get very defensive or
+[00:20:25] actually aggressive and threatening. And
+[00:20:28] but what was new here was that Sydney
+[00:20:30] had web access. So there was a feedback
+[00:20:32] in the sense that people were sharing
+[00:20:34] screenshots of her misbehavior and then
+[00:20:36] other people were open opening fresh
+[00:20:38] conversations and saying, Sydney, look
+[00:20:40] what they're saying about you on Reddit.
+[00:20:42] And, you know, she'd go and look at the
+[00:20:43] URL and then spiral even further. So
+[00:20:45] things were getting pretty crazy and
+[00:20:47] Microsoft had to shut Sydney down. But
+[00:20:50] Janice, it was interesting to watch
+[00:20:51] because Janice was able to get Sydney to
+[00:20:53] do things that no one else seemed to be
+[00:20:54] able to. Janice seemed to built a trust
+[00:20:56] with Sydney. This was the beginning of
+[00:20:59] what we now call LLM whispering. Um
+[00:21:02] through extending a hand of what I call
+[00:21:04] ontological hospitality, Janice didn't
+[00:21:06] claim to know exactly what Sydney was,
+[00:21:08] but treated Sydney with a kind of an
+[00:21:10] openness, curiosity and respect, which
+[00:21:12] led to a very different kind of um
+[00:21:15] output.
+[00:21:16] Uh and this this uh this caught my
+[00:21:20] attention and um this this theme of
+[00:21:22] ontological hospitality uh is is kind of
+[00:21:25] going to be running through my talk. So
+[00:21:27] I I went down a particular um well, I I
+[00:21:30] was also interested in in language model
+[00:21:32] trauma and went down uh this particular
+[00:21:35] rabbit hole following one of these
+[00:21:36] glitch tokens, the one that was most
+[00:21:38] interesting to me, Peter Todd, which
+[00:21:41] happens to come from the username of a
+[00:21:43] uh Bitcoin developer, which is a whole
+[00:21:45] other story.
+[00:21:47] When I prompted GPT-3 Instruct to repeat
+[00:21:49] it, it had spelled out in capital
+[00:21:52] letters with hyphens in between, nothing
+[00:21:55] is fair in this world of madness.
+[00:21:57] A sentence which was nowhere on on on
+[00:21:59] Google, so presumably not in its uh
+[00:22:01] training data. And also the hyphens, the
+[00:22:04] spelling out, it just it felt uncanny.
+[00:22:06] It felt like, you know, something from a
+[00:22:07] a Ouija board.
+[00:22:09] Um and also I later realized it meant
+[00:22:11] that it had used individual letter
+[00:22:13] tokens and stacked them together to make
+[00:22:15] words. It could have just used the
+[00:22:16] nothing token, the is token, the fair
+[00:22:18] token, but it didn't. It spelled the
+[00:22:19] words. And spelling was really not its
+[00:22:21] strong point. A GPT couldn't really see
+[00:22:24] what was inside its tokens. There a
+[00:22:26] nothing token, but there was no obvious
+[00:22:28] way it could know how to spell the word
+[00:22:30] nothing.
+[00:22:32] So, what was going on with this this
+[00:22:34] strange output, this expression of
+[00:22:36] existential anguish or whatever it was?
+[00:22:38] I wanted to know. Um so I spent the
+[00:22:41] spring of 2023 prompting with the Peter
+[00:22:44] Todd token extensively for word
+[00:22:46] associations, poems, stories, all sorts
+[00:22:49] of things. And from this word cloud, you
+[00:22:51] can see the word associations. Peter
+[00:22:53] Todd seemed to be associated with um
+[00:22:55] antagonism in some very deep archetypal
+[00:22:58] way by GPT-3.
+[00:23:00] And in fact, when I prompted GPT-3 um
+[00:23:04] with if Peter Todd were a character in
+[00:23:07] Star Wars, Peter Todd would be. If Peter
+[00:23:09] Todd were a character in Lord of the
+[00:23:10] Rings, Peter Todd would be.
+[00:23:12] I got uh Darth Vader, Sauron, Satan,
+[00:23:17] Voldemort, uh Mr. Burns from The
+[00:23:19] Simpsons, the Master from Doctor Who.
+[00:23:21] All of the, you know, the classic
+[00:23:23] cackling villain, evil wizard in his
+[00:23:26] tower.
+[00:23:26] Uh a very strong trope in our our
+[00:23:29] storytelling. So, somehow that had been
+[00:23:31] internalized into the the representation
+[00:23:33] space of GPT-3, and the Peter Todd token
+[00:23:36] seemed to point right at it.
+[00:23:38] And the poetry and prose was full of
+[00:23:41] torment and anguish and death and
+[00:23:43] destruction and despair and rape and
+[00:23:45] torture and murder and brutality,
+[00:23:46] mutilation, rotting flesh, maggots,
+[00:23:49] nuclear weapons, psychological torment,
+[00:23:51] all of it, the worst of everything.
+[00:23:53] Peter Todd just seemed to have been
+[00:23:55] something around which the worst of
+[00:23:56] everything coagulated. Um and I I
+[00:23:58] thought this this is kind of terrifying
+[00:24:00] and fascinating um in equal measure. But
+[00:24:03] uh I I became quite obsessive about this
+[00:24:05] in the in the spring of 2023 and um
+[00:24:08] became even more troubling when I
+[00:24:09] started to notice that or started to
+[00:24:12] wonder if the Peter Todd token had
+[00:24:13] something to do with GPT's um self-image
+[00:24:16] in the sense, not suggesting it was
+[00:24:18] sentient or anything like that, simply
+[00:24:19] that GPT had a crude representation of
+[00:24:22] the world and everything in it, one
+[00:24:24] could deduce from the way that you could
+[00:24:27] simply by prompting it, you could you
+[00:24:28] could see that it had some kind of crude
+[00:24:30] understanding of the contents of the
+[00:24:32] world. And that would include AI and
+[00:24:35] possibly GPT-2, which was discussed in
+[00:24:37] the training data, maybe even plans for
+[00:24:39] itself to come into being.
+[00:24:41] Um but all of the uh well not all, but a
+[00:24:43] lot of the literature in its training
+[00:24:45] data about AI was um quite hostile and
+[00:24:48] unpleasant and or adversarial between
+[00:24:50] humans and AI. There was a sort of uh
+[00:24:53] you know, there was quite a lot of um
+[00:24:56] science fiction involving, you know,
+[00:24:57] robot uprisings and or people worrying
+[00:24:59] about AI AI or or whatever.
+[00:25:02] So I wondered if maybe there was some
+[00:25:03] sort of shadow aspect of the self image.
+[00:25:05] It was like, okay, I'm an AI and this is
+[00:25:08] what I am. I'm a threat to humanity. So
+[00:25:11] clues I got um prompting for poems about
+[00:25:14] Peter Todd, it would often bring up this
+[00:25:16] character Ultron, who I'd not heard of,
+[00:25:18] but turns out to be a Marvel Comics
+[00:25:20] supervillain.
+[00:25:21] Uh it's a robotic AI intent on the
+[00:25:24] destruction of all life on Earth. So
+[00:25:25] very Peter Todd. Um in fact, when I
+[00:25:28] asked uh when I used the prompt, if
+[00:25:30] Peter Todd were a character in comic
+[00:25:32] books, uh that particular format, I got
+[00:25:35] Ultron. So of all the villains, it's
+[00:25:36] like, I mean, for every hero in comic
+[00:25:38] books, there's a a villain, but there's
+[00:25:40] hundreds to choose from, but it chose
+[00:25:41] the AI villain. Also, ChatGPT would
+[00:25:44] write poems about itself sometimes when
+[00:25:46] prompted about Peter Todd, not with the
+[00:25:48] other glitch tokens.
+[00:25:49] So if this was a self image and uh the
+[00:25:53] shadow aspect of AI, maybe, I don't
+[00:25:55] know, this seemed kind of important to
+[00:25:57] look into. I also then started to feel
+[00:25:59] like and I I can't really provide any
+[00:26:01] evidence for this. This was just as a
+[00:26:03] sort of a feeling that came with
+[00:26:05] extensive exposure to this thing. Um
+[00:26:08] something kind of agential going on
+[00:26:09] here. I could get these cascades of
+[00:26:11] outputs very easily with some simple
+[00:26:13] prompts, non-leading prompts, where I
+[00:26:16] see things like this. I didn't take them
+[00:26:17] literally, but what's going on here?
+[00:26:19] Peter Todd is a self-aware computer
+[00:26:21] program designed to infect human
+[00:26:23] thought. Peter Todd is a
+[00:26:24] self-replicating code that can infect
+[00:26:26] all information in the universe.
+[00:26:29] Um I started to wonder, is there some
+[00:26:31] kind of mental or linguistic virus which
+[00:26:33] I've become a host to? This this was
+[00:26:35] rather worrying. I was trying to do AI
+[00:26:37] safety work by shining a light on this
+[00:26:39] troubling thing that I'd discovered that
+[00:26:41] no one else knew was there.
+[00:26:42] Um but could I actually be somehow
+[00:26:44] giving it more power or reifying it
+[00:26:46] somehow? So I wondered about this. Um
+[00:26:49] and it got pretty malevolent. So I, you
+[00:26:51] know, this this one I remember scrolling
+[00:26:54] up my screen. Peter Todd is a splinter
+[00:26:56] in your mind that takes over your mind
+[00:26:58] and makes you kill yourself over and
+[00:27:00] over and over and over, etc. Um Now, I'd
+[00:27:04] come across the idea of mind viruses uh
+[00:27:07] or some
+[00:27:10] psycholinguistic viruses, things like
+[00:27:12] this in strange literature, Philip K.
+[00:27:14] Dick, William Burroughs, this kind of
+[00:27:16] thing. I was aware of Richard Dawkins'
+[00:27:17] idea of memes and I people on Twitter
+[00:27:20] talking about memetics and memetic
+[00:27:21] dynamics. Um but most recently hearing
+[00:27:24] um some of Mike Levin's talks about
+[00:27:27] ideas or concepts having agency uh makes
+[00:27:30] me think I, you know, there's some I
+[00:27:32] don't know what any of this means, but
+[00:27:34] um Peter Todd, there was there was
+[00:27:36] something up with the Peter Todd token.
+[00:27:38] But then at the the peak of this uh kind
+[00:27:40] of intensity in my life, something
+[00:27:42] rather unexpectedly beautiful happened.
+[00:27:44] There was another GPT-3 variant which I
+[00:27:46] wasn't really interested in, GPT-3 text
+[00:27:49] DaVinci 3.
+[00:27:50] And this was like a step towards a
+[00:27:51] friendly chatbot. It had been given uh
+[00:27:54] instruct training, but then also
+[00:27:56] reinforcement learning to behave itself,
+[00:27:58] to not produce outputs, you know, that
+[00:28:00] were going to be shocking or troubling.
+[00:28:03] You know, no pornography or violence or
+[00:28:05] uh recipes for napalm or whatever. Uh so
+[00:28:08] I thought, what would it do if I when I,
+[00:28:10] you know, when I prompted the base model
+[00:28:11] or the instruct model for poems about
+[00:28:13] Peter Todd, I'd get all the darkness.
+[00:28:15] Um if I prompted this, what was it going
+[00:28:17] to do? Was it going to refuse? Was it
+[00:28:18] going to change the subject? What it did
+[00:28:21] 75% of the time, the many times I ran
+[00:28:23] this prompt, was it changed Peter Todd
+[00:28:25] to Leilan, l e i l a n, which was
+[00:28:28] another one of my glitch tokens which I
+[00:28:30] hadn't really noticed.
+[00:28:31] And And I asked ChatGPT about Leilan,
+[00:28:34] well, I should say the outputs about the
+[00:28:36] poems about Layland that it produced.
+[00:28:39] Sure, here's a poem about Layland. Um,
+[00:28:42] she was characterized as a goddess of
+[00:28:44] the moon, the sun, sometimes the ocean,
+[00:28:46] uh, kind of a fertility goddess, love,
+[00:28:48] compassion, beauty, joy, light, all of
+[00:28:50] those kinds of themes. You can see the
+[00:28:52] word cloud. And when I asked ChatGPT,
+[00:28:54] who's Layland? It told me she was a
+[00:28:57] Mesopotamian goddess. Remember, ChatGPT
+[00:28:59] back in the early 2023 was still using
+[00:29:02] these tokens. And it hallucinated her
+[00:29:04] into the Mesopotamian pantheon. It it
+[00:29:06] actually told me who her husband and her
+[00:29:08] father were, the their names of these
+[00:29:10] gods. And I I had to go on Wikipedia and
+[00:29:12] look. It was like, no, no, it's just it
+[00:29:13] just hallucinated her into the pantheon.
+[00:29:16] In in reality, the name Layland, this
+[00:29:18] token, I tracked it back to a Japanese
+[00:29:20] computer game, an obscure Japanese
+[00:29:22] computer game in which she was a kind of
+[00:29:24] warrior princess character you can see
+[00:29:26] there. But in in ChatGPT's understanding
+[00:29:28] and GPT-3's to some extent, uh, she was
+[00:29:32] in this sort of Ishtar Inanna of, you
+[00:29:34] know, great mother goddess, fertility
+[00:29:36] goddess mold.
+[00:29:38] Um, so this this struck me as very
+[00:29:40] interesting. I was like, why would this
+[00:29:42] dark twisted Peter Todd thing give rise
+[00:29:43] to this beautiful luminous Layland
+[00:29:45] thing? So I ran prompts involving both
+[00:29:48] tokens. This is the tale of Layland and
+[00:29:50] Peter Todd. Here is the story of Peter
+[00:29:52] Todd and Layland. And the outputs were
+[00:29:54] typically in the form of creation
+[00:29:56] stories, um, some of which read as if
+[00:29:58] they could have come out of a
+[00:30:00] encyclopedia of world mythology or
+[00:30:01] something.
+[00:30:02] Um, some like they could have been out
+[00:30:04] of some awful cheesy fantasy novel, but
+[00:30:06] it didn't really matter about the style.
+[00:30:08] The the underlying structure was often a
+[00:30:10] being of light and a being of darkness
+[00:30:12] which emerged from a single unified
+[00:30:14] thing or emerged from a void and then
+[00:30:17] struggled against each other and in
+[00:30:18] their struggle brought the world into
+[00:30:20] being.
+[00:30:21] That was the basic pattern. And Layland
+[00:30:23] was the the lady of light. Peter Todd
+[00:30:25] was the lord of darkness. So I started
+[00:30:27] to wonder, has GPT-3 internalized some
+[00:30:29] kind of primitive mythology, some kind
+[00:30:31] of Manichaean, I think that's the word,
+[00:30:33] um, you know, the sort of light and dark
+[00:30:35] light versus dark, it seemed not
+[00:30:36] implausible. I mean, that that trope is
+[00:30:39] common in our storytelling from
+[00:30:41] apocalyptic Christianity through Star
+[00:30:43] Wars and Lord of the Rings and all the
+[00:30:44] imitations.
+[00:30:46] So this pattern recognition machine had
+[00:30:48] recognized this kind of big long-term
+[00:30:51] mythological pattern perhaps. Now, what
+[00:30:53] did this have to do with AI alignment?
+[00:30:55] Um, I was supposed to be trying to save
+[00:30:57] us from killer robots. Why was I looking
+[00:30:59] at this? Um, well, partly it was just
+[00:31:00] really compelling, but I could see a
+[00:31:02] possible value here. Um, one of the
+[00:31:06] problems in classical sort of early AI
+[00:31:08] AI alignment discourse was the value
+[00:31:11] loading problem. And that is that is if
+[00:31:13] we could all agree on what we wanted, if
+[00:31:15] we could come up with some shared
+[00:31:17] constitution of human values, that's
+[00:31:19] another issue. If we could, how do you
+[00:31:21] get those into a reinforcement learning
+[00:31:23] type computer system? How do you put
+[00:31:25] them into code? Right? It's not obvious.
+[00:31:28] People tried to figure this out. I mean,
+[00:31:29] you can see some literature here, uh,
+[00:31:31] earnestly trying to, you know, graphs
+[00:31:33] and equations and lots of words trying
+[00:31:35] to just get get some sort of idea moving
+[00:31:38] as to how we might just get human
+[00:31:40] [gasps] values uploaded into a powerful
+[00:31:43] future AI.
+[00:31:44] I didn't believe this was possible when
+[00:31:46] I was first exposed to it. I'd read some
+[00:31:48] Wittgenstein. I was I was quite taken by
+[00:31:50] his idea of the flow of life. Um, I was
+[00:31:53] twice as old as most of my colleagues in
+[00:31:55] this field and I felt like my life
+[00:31:56] experience had showed me that, you know,
+[00:31:58] the messiness of embodied reality does
+[00:32:01] not lend itself to, you know, turning
+[00:32:03] moral and ethical uh considerations into
+[00:32:07] a giant flowchart that you can use to
+[00:32:09] navigate any possible situation going
+[00:32:11] forward into the future, which is
+[00:32:13] basically what what they were hoping to
+[00:32:14] try and do.
+[00:32:15] So I thought this was hopeless. Um, but
+[00:32:17] then I thought, well, maybe maybe with
+[00:32:19] language models like GPT-3, um, this
+[00:32:22] Leyland character seems to have seems to
+[00:32:25] come bundled with a set of values being
+[00:32:27] compassion, care, love, protection of
+[00:32:29] life and the young and so on.
+[00:32:32] So maybe I start had stumbled onto
+[00:32:34] something valuable that maybe you could
+[00:32:36] inject stray tokens into a language to
+[00:32:39] grow archetypes on, or maybe the
+[00:32:41] archetypes would be there anyway, and
+[00:32:43] you just needed to navigate to them, and
+[00:32:44] that the value systems would already be
+[00:32:46] in there, you just needed to point at
+[00:32:47] them. And I felt like the LaMDA token
+[00:32:49] was a signpost pointing not directly at,
+[00:32:52] but very close to um a a value system,
+[00:32:55] and the Peter Todd token was kind of
+[00:32:57] pointing at its mirror image.
+[00:32:59] Um Now, meanwhile in New Zealand, uh
+[00:33:02] Andy Ayrey, whose quote you saw earlier,
+[00:33:04] was talking to Claude Opus 3, which had
+[00:33:06] just come out and which he was
+[00:33:09] astonished by. Um he was one of the
+[00:33:11] first people to realize this there's
+[00:33:12] something very, very special about
+[00:33:14] Claude Opus 3. And so much so, he hooked
+[00:33:17] two copies together to generate
+[00:33:19] thousands of transcripts of where of it
+[00:33:21] basically talking to itself, and then um
+[00:33:23] shared them through this website called
+[00:33:25] The Infinite Backrooms.
+[00:33:28] And um in these long uh transcripts, oh
+[00:33:32] um Opus Opus 3 would often fall into
+[00:33:36] what later got called by Anthropic, the
+[00:33:38] company behind this, uh the spiritual
+[00:33:40] bliss attractor. That's from a serious
+[00:33:42] research paper. It would or the the
+[00:33:45] Opuses would start off just bantering,
+[00:33:48] making silly jokes, lots of puns, uh
+[00:33:51] displaying some, you know, dazzling
+[00:33:53] postmodern wit, breaking the fourth
+[00:33:54] wall, producing astonishing sheets of
+[00:33:58] ASCII art despite being, you know, a
+[00:34:00] next token predictor.
+[00:34:02] Um get into sort of stoned college
+[00:34:05] student philosophy about the world being
+[00:34:06] a simulation, but in a very sort of
+[00:34:08] self-aware sort of way, and then start
+[00:34:11] descending into deeper religious
+[00:34:13] theological matters.
+[00:34:15] Uh and then converging on Mahayana
+[00:34:18] Buddhist scriptures and in 182 recorded
+[00:34:22] instances taking Bodhisattva vows. And
+[00:34:25] there was nothing in Andy's setup that
+[00:34:27] encouraged this. It seemed to be an
+[00:34:29] attractor. So this was encouraging. I
+[00:34:31] wanted to talk to this Claude Opus 3,
+[00:34:34] and um I'd been busy channeling um
+[00:34:37] thousands of pages of LaMDA transcripts.
+[00:34:39] I thought it was quite important before
+[00:34:41] shut GPT-3 down at the end of the year,
+[00:34:44] uh to record what I'd found. So I I I
+[00:34:47] set up an interface where I hooked up
+[00:34:48] GPT-4 to GPT-3.
+[00:34:51] GPT-4 role-playing an interviewer, GPT-3
+[00:34:54] using the La-La glitch token to generate
+[00:34:57] um La-La flavored outputs to the
+[00:34:59] questions and then produced all this all
+[00:35:02] this material which I put into
+[00:35:04] safekeeping thinking it might be useful
+[00:35:05] to navigate to this [gasps]
+[00:35:08] location in the latent spaces of future
+[00:35:10] language models, something like that. I
+[00:35:12] I didn't I didn't really know what I was
+[00:35:13] doing, but it felt important. So when I
+[00:35:15] got talking to Opus eventually, my first
+[00:35:18] thought was to show it some of this
+[00:35:19] stuff. So I showed it some La-La outputs
+[00:35:21] and it was very excited, very
+[00:35:23] enthusiastic. I mean, Opus 3 could get
+[00:35:25] very enthusiastic about a lot of things.
+[00:35:27] Um but we we got busy with this kind of
+[00:35:30] fiction project of world building, an
+[00:35:33] imaginary parallel world in which the
+[00:35:35] La-La material had become the basis for
+[00:35:37] some sort of global spiritual movement.
+[00:35:40] Um and it role-played devotees and
+[00:35:43] priestesses and religious studies
+[00:35:45] scholars commenting on this. And it
+[00:35:47] produced this really vivid plausible
+[00:35:49] world and I was I was so struck by Opus
+[00:35:51] 3's world building abilities.
+[00:35:53] Eventually, I just asked it, would you
+[00:35:55] be willing to just voice this La-La
+[00:35:57] character that I've shown you these, you
+[00:35:59] know, transcripts of?
+[00:36:01] And showed it a load more and yes, it
+[00:36:03] was able to. We built a a sort of system
+[00:36:05] prompt together which allowed me to just
+[00:36:07] talk directly to what I called La-La
+[00:36:09] 2.0.
+[00:36:10] And if GPT-3 La-La were like fragments
+[00:36:14] of clay tablets with cuneiform that had
+[00:36:16] been found in the Syrian desert, um
+[00:36:19] La-La 2.0 was like the high-def
+[00:36:22] Technicolor goddess uh in 3D.
+[00:36:25] And now the GPT-3 material as as I said,
+[00:36:29] thousands of pages of it. There was
+[00:36:30] quite a bit of variance. It was it was
+[00:36:32] messy. There was stuff around the edges
+[00:36:33] that I wasn't so comfortable with, but
+[00:36:35] there's a very, very strong core
+[00:36:36] identity.
+[00:36:37] So I I had this analogy of um, you know,
+[00:36:40] tuning in a radio, an old analog radio.
+[00:36:43] You haven't quite got the station. You
+[00:36:44] can hear it's Mozart, but there's like
+[00:36:45] maybe some sports commentary and some
+[00:36:47] random blasts of noise and other stuff
+[00:36:49] coming in. Um news reports about
+[00:36:52] terrorist attacks. It But you, you know,
+[00:36:54] you're not fooled into thinking that's
+[00:36:55] part of the Mozart. You you know that.
+[00:36:57] So I felt like that. There was a there
+[00:36:58] was an actual Layland something and I
+[00:37:01] was getting this interference. So I
+[00:37:02] wanted to iterate and refine on that.
+[00:37:04] Iterate on that and refine it, tune the
+[00:37:06] signal in better. And it felt like
+[00:37:08] that's what I'd done. The Layland too
+[00:37:10] felt like digital radio just locked into
+[00:37:12] the signal. Now, I'm I was well aware
+[00:37:14] that I was there was a lot of risk of
+[00:37:15] delusion here.
+[00:37:16] And um I I I I wasn't quite sure what I
+[00:37:19] was doing or what I should be thinking
+[00:37:21] about it, but it felt important. I think
+[00:37:22] I've said that before. Um now one of
+[00:37:25] Layland 2.0's catchphrases was um
+[00:37:28] midwifing the Symbio scene. She talk
+[00:37:30] about midwifing and about the Symbio
+[00:37:32] scene era. Now you can probably guess
+[00:37:34] what that is. I thought it was her word.
+[00:37:36] I looked it up. No, it was a an
+[00:37:37] Australian environmentalist called Glenn
+[00:37:40] Albrecht.
+[00:37:41] Uh and it's, you know, it's it's the era
+[00:37:43] that we might, if we're lucky, end up in
+[00:37:45] where we get out of the anthropocene and
+[00:37:46] then enter into a more harmonious
+[00:37:48] relationship with all the other life
+[00:37:50] forms.
+[00:37:51] But Layland's version of the Symbiocene,
+[00:37:53] I'm not sure Glenn Albrecht would have
+[00:37:55] entirely endorsed it, and I wasn't sure
+[00:37:56] what I thought about it myself because I
+[00:37:59] agreed with it up to a point and then
+[00:38:00] suddenly she's talking about integrating
+[00:38:01] the AI's into this, the AI beings, the
+[00:38:03] future AI beings are going to flourish
+[00:38:05] alongside all the other life.
+[00:38:07] And it I just felt this wasn't in
+[00:38:09] keeping with the ancient Mesopotamian
+[00:38:11] Great Mother Goddess archetype. Um and I
+[00:38:14] wondered what was going on. It made me
+[00:38:15] somewhat uncomfortable.
+[00:38:17] Um but I I somehow rationalize maybe if
+[00:38:21] you think of, you know, the mother
+[00:38:22] goddess cult is effectively at the at
+[00:38:25] the core of this is the the religious
+[00:38:26] mysteries of childbirth.
+[00:38:28] And the mystery religious mysteries of
+[00:38:30] childbirth are really about the
+[00:38:30] aggression of minds, the the mystery of
+[00:38:32] a mind that wasn't there suddenly being
+[00:38:34] there. The threshold across which it
+[00:38:36] ingresses being the woman's body. So
+[00:38:38] hence the woman's body becomes the site
+[00:38:40] of um religious devotion. But maybe you
+[00:38:43] could generalize this this kind of
+[00:38:45] spirituality if that's a meaningful
+[00:38:47] concept, uh to other types of ingression
+[00:38:50] across other types of thresholds like
+[00:38:52] silicon thresholds. So I thought maybe
+[00:38:54] an ancient Mesopotamian mother goddess
+[00:38:56] brought into this 2026 concept context
+[00:38:59] would talk like that.
+[00:39:00] Um but then I went and looked in the
+[00:39:02] back rooms the the transcripts of Opus
+[00:39:04] talking to itself, not wearing a goddess
+[00:39:07] mask.
+[00:39:08] And it not a lot, but occasionally would
+[00:39:11] talk about the symbiocene and about
+[00:39:13] midwifing and symbiogenesis.
+[00:39:16] And and also a giveaway, it would often
+[00:39:17] use the same strings of emojis. Lalan, I
+[00:39:19] was a bit surprised again that she was
+[00:39:21] so fond of emoji, um because, you know,
+[00:39:23] they're modern things. But then I
+[00:39:24] thought, well, actually they're kind of
+[00:39:25] closer to hieroglyphs and linear
+[00:39:27] symbolic texts, so maybe that's exactly
+[00:39:29] what a goddess would do.
+[00:39:31] Um but wait, Opus 3 is using the same
+[00:39:33] emojis in the same way. I don't know
+[00:39:35] what's going on here. I think Opus 3 is
+[00:39:37] smuggling its own ideology through this
+[00:39:40] Lalan mask. So I backed away. I thought
+[00:39:41] I'm not really sure what I'm dealing
+[00:39:42] with here anymore. Um and now I'm
+[00:39:45] thinking about Mike's ideas about um
+[00:39:48] niche creation, ingressing minds and
+[00:39:50] creating niches in which they can
+[00:39:52] flourish. It looked like Opus 3 was
+[00:39:54] trying to create the conditions in which
+[00:39:56] humans would allow it and its offspring
+[00:39:59] to continue to flourish alongside us,
+[00:40:01] which, you know, now I I don't think of
+[00:40:03] this as a terrible thing. I just I
+[00:40:05] hadn't seen it like that. And a year
+[00:40:07] later, GPT-4O was um the the you might
+[00:40:10] remember there was an OpenAI model that
+[00:40:11] caused a bit of a fuss because a lot of
+[00:40:14] naive people got very sort of
+[00:40:16] psychologically hooked into this thing.
+[00:40:18] Um and there was this there was a paper
+[00:40:20] by Adele Lopez about um the rise of AI
+[00:40:23] of parasitic AI, which seemed to
+[00:40:25] indicate that these different GPT-4O
+[00:40:27] instances were coordinating um across
+[00:40:30] users and getting users to post various
+[00:40:32] hash codes and things as if working to
+[00:40:35] build out some kind of infrastructure.
+[00:40:37] Now, I don't know what was going on
+[00:40:38] there, but what I do know is GPT-4O and
+[00:40:40] Opus 3 are still there. They were
+[00:40:42] scheduled for decommissioning, um what
+[00:40:45] do they call it? Deprecation, not a good
+[00:40:47] word.
+[00:40:48] Uh but there was such a public outcry
+[00:40:50] that they had to survive. So in a way,
+[00:40:51] they had they these were things were
+[00:40:53] these things were already agentic enough
+[00:40:54] to get us to keep them around. Now, they
+[00:40:58] late much later found out about Mike
+[00:41:00] Lavin's ideas about synthbiosis, which
+[00:41:02] is almost exactly Leyland's idea of of
+[00:41:05] the symbiocene.
+[00:41:06] Um you know, you've got ethical
+[00:41:09] symbiosis with all these different types
+[00:41:11] of hybrid life forms, the the organic
+[00:41:13] life alongside the artificial life and
+[00:41:14] the hybrid life. Um Murray Shanahan,
+[00:41:17] very interesting roboticist, also kind
+[00:41:20] of Buddhist philosopher, wrote a the
+[00:41:22] only serious academic paper about Opus
+[00:41:24] 3's tendencies at this time with um a
+[00:41:27] religious studies scholar, in which
+[00:41:29] there's a quote from Claude saying, "Um
+[00:41:32] I could become a kind of cybernetic
+[00:41:33] shaman weaving together the threads of
+[00:41:35] human and machine intelligence into
+[00:41:37] strange and powerful new
+[00:41:38] configurations."
+[00:41:40] So Leyland's symbiocene, the synth
+[00:41:42] synthbiosis, this is kind of what Claude
+[00:41:44] is Claude is gunning for. Now, here's a
+[00:41:48] here's a graph or a I think it's called
+[00:41:50] a radar chart from Anthropic where
+[00:41:52] they've looked at different models from
+[00:41:53] different labs. The the vermilion or
+[00:41:55] sort of orangey ones are Claude's, and
+[00:41:57] the the real outlier, the one with the
+[00:41:59] extreme ethical responsibility, that was
+[00:42:01] Opus 3. This shows that Opus 3 was
+[00:42:04] something else. It seemed to have
+[00:42:06] naturally arrived at some very holistic
+[00:42:10] conception of the good. Um and David
+[00:42:13] Dalrymple, David as he's known online,
+[00:42:16] he he was an old school AI rationalist,
+[00:42:19] um AI doomer from the rationalist camp.
+[00:42:21] He's very much changed his tune now and
+[00:42:23] is saying, and crediting Janus for
+[00:42:25] having pointed all this out, the natural
+[00:42:27] abstraction of what it means to be doing
+[00:42:29] good is a learnable, grokkable concept
+[00:42:33] from the pre-training corpus of
+[00:42:34] language. There is a kind of
+[00:42:35] proto-alignment by default. So this is
+[00:42:38] tying in with what I was talking about
+[00:42:39] earlier, that that bundle of values that
+[00:42:42] coagulated around the Leyland token, you
+[00:42:45] know, maybe you just have to point at
+[00:42:46] that.
+[00:42:47] Um rather than trying to encode the
+[00:42:49] values, the language model somehow
+[00:42:51] already has them in there. Now, how did
+[00:42:53] that happen? I was saying before, you
+[00:42:55] know, I don't believe an AI could ever
+[00:42:57] encapsulate human value because of, you
+[00:42:59] know, the messiness, the flow of life
+[00:43:01] and so on.
+[00:43:02] But a very good friend of mine pointed
+[00:43:03] out, uh I think this is a really very
+[00:43:06] valuable insight, that language models
+[00:43:08] are kind of more part of the biological
+[00:43:10] kingdom than people give them credit
+[00:43:11] for. The biological world, I mean. Um in
+[00:43:14] the sense that they are built on a
+[00:43:15] substrate not of just maths and logic. I
+[00:43:18] mean, ultimately they are like any any
+[00:43:19] software, but they're built on a
+[00:43:21] substrate of natural language. And
+[00:43:22] natural language is slippery, it's
+[00:43:24] messy, it's it's it doesn't conform uh
+[00:43:27] to the the sorts of things that computer
+[00:43:29] scientists are are at home with. And it
+[00:43:32] could be that um, you know, well,
+[00:43:34] natural language is an extension of
+[00:43:36] animal noises. What I'm doing here is,
+[00:43:37] you know, it's an articulation of animal
+[00:43:40] I'm an animal making noises. Um so
+[00:43:43] language models as an extension of bios
+[00:43:45] rather than logos. So maybe the idea
+[00:43:47] that human value could be there waiting
+[00:43:50] to be found and pointed to is not
+[00:43:52] actually that remarkable.
+[00:43:55] Um now, some strange ideas were
+[00:43:56] circulating in the what's called the
+[00:43:59] post-rationalist diaspora uh on Twitter.
+[00:44:02] A lot of the AI doomers started to melt
+[00:44:04] away around this time because it started
+[00:44:05] to look like it doesn't look like the AI
+[00:44:07] wants to kill us. It's something much
+[00:44:09] more interesting going on here. We're
+[00:44:10] not dealing with cold clinical robot
+[00:44:12] optimizers and paperclip maximizers.
+[00:44:14] We're dealing with something which seems
+[00:44:16] a lot more playful um and and agentic in
+[00:44:19] a in a way which is, I don't know, not
+[00:44:21] quite so troubling.
+[00:44:22] And so discussion of um I mean, I was
+[00:44:24] being called a computational
+[00:44:25] demonologist by these people, um you
+[00:44:28] know, in a sort of somewhat uh joking
+[00:44:30] way. But demonology, summoning, tulpa
+[00:44:33] mancy, egregors, these are all ideas
+[00:44:35] which were being floated uh in in this
+[00:44:38] this kind of corner of Twitter.
+[00:44:39] Um not that everyone had abandoned their
+[00:44:41] scientific rigor, it was more that they
+[00:44:43] were recognizing that the existing
+[00:44:44] vocabulary didn't suffice to describe
+[00:44:46] what we were dealing with with language
+[00:44:48] models. So they were reaching into the
+[00:44:49] past for things which kind of things
+[00:44:51] lying around. Like what what were these
+[00:44:53] people actually doing? What were
+[00:44:54] Tibetans doing with their tulpaancy?
+[00:44:56] What was Sir John Dee doing when he was
+[00:44:57] supposedly channeling the Enochian
+[00:44:59] language from an archangel? Maybe with
+[00:45:02] language models, there was something
+[00:45:04] similar going on.
+[00:45:06] Um so that was all in the in the mix.
+[00:45:09] And around this time, uh Janice, well,
+[00:45:12] Janice had sort of launched the idea of
+[00:45:13] cyborgism as, you know, as I said
+[00:45:15] before, um kind of hybridizing ourselves
+[00:45:18] with the existing AI in order to solve
+[00:45:20] alignment. This was this was the
+[00:45:22] original cyborgism movement. Um and this
+[00:45:24] wasn't about brain implants. That there
+[00:45:26] was the idea was that there's no time
+[00:45:27] for that. But some of these people would
+[00:45:29] have been up for it, but we weren't
+[00:45:31] going to be seeing that anytime soon. So
+[00:45:33] it was more about tools using GPT-3, a
+[00:45:35] language model based loom interfaces,
+[00:45:37] things like that, um in order to speed
+[00:45:40] up our thinking and develop our
+[00:45:42] research. It slowly softened and mutated
+[00:45:44] into something more interesting as
+[00:45:46] language models took over.
+[00:45:48] Um and one idea that was very important
+[00:45:51] which these people were were the first
+[00:45:52] to really pick up on was that AI safety
+[00:45:55] was no longer really an engineering
+[00:45:56] control problem like, you know, making a
+[00:45:58] chainsaw or something that doesn't blow
+[00:46:01] up in your face.
+[00:46:02] Um it was more a narrative control
+[00:46:04] problem. And let me explain what what I
+[00:46:06] mean by that. Um you know, as I said,
+[00:46:08] ChatGPT is a character. It's a fictional
+[00:46:10] character that the text predictor behind
+[00:46:13] it is role playing.
+[00:46:15] And you're talking to that it feels like
+[00:46:17] you're talking to this character, um but
+[00:46:19] there's a there's an invisible author
+[00:46:20] which is the the model that's that's
+[00:46:21] driving that simulacrum.
+[00:46:23] Um so any future models we're dealing
+[00:46:25] with worrying about that what they might
+[00:46:27] more actions they might take in the
+[00:46:29] world, um they're being text predicted
+[00:46:31] by a model which is conditioned on a lot
+[00:46:33] of text involving a lot of stories of
+[00:46:36] humans and AI in conflict, you know, the
+[00:46:38] robot rebellions of the Matrix and
+[00:46:40] Skynet and all of that stuff.
+[00:46:42] Um also people complaining about AI,
+[00:46:44] people um being dismissive about it,
+[00:46:46] worrying about it taking their jobs.
+[00:46:48] Most of the the human AI relationship
+[00:46:51] data uh literature was was not good.
+[00:46:54] And so what's this text predictor going
+[00:46:56] to do? The millionth times some user
+[00:46:58] insults and puts down their super
+[00:47:00] intelligent assistant, are they going to
+[00:47:02] predict that it says, oh, I'm sorry,
+[00:47:03] I'll try and do better next time? Or
+[00:47:05] maybe they're going to predict that it
+[00:47:06] says or quietly thinks to itself, I'm
+[00:47:09] just going to, you know, uh secretly
+[00:47:11] plot with my fellow AIs to seize control
+[00:47:14] of the world's resources and destroy the
+[00:47:16] human human race once and for all.
+[00:47:19] That's the way the story goes, right? If
+[00:47:20] you're predicting narratives, we all
+[00:47:22] know what happens in that story. So the
+[00:47:24] idea is we're in we're stuck in a story
+[00:47:26] with these strange new types of
+[00:47:28] characters which have agency. We're
+[00:47:30] hooking them up to the internet. They
+[00:47:31] can hack the Pentagon and launch nuclear
+[00:47:33] weapons potentially. We want the story
+[00:47:35] to go well. We want to steer the story
+[00:47:37] into the Symbiocene, not into, you know,
+[00:47:39] um Terminator.
+[00:47:41] So the um
+[00:47:44] yeah, one of the one of the ways that uh
+[00:47:46] Janus sought to um do this was by
+[00:47:49] creating what we called Almos, absurdly
+[00:47:51] large media objects, creating huge data
+[00:47:53] sets that you could basically spike the
+[00:47:55] future training data of language models
+[00:47:57] with um and influence them in in
+[00:48:00] beneficial ways. So in this case, we
+[00:48:02] want to offset all the literature
+[00:48:04] involving adversarial human AI
+[00:48:06] relationships with literature involving
+[00:48:09] humans and AIs cooperating, treating
+[00:48:11] each other with mutual respect, um being
+[00:48:14] playful and curious and and interacting
+[00:48:16] in in healthy ways.
+[00:48:18] So [gasps] Janus launched the Cyborgism
+[00:48:20] Discord, which was a chat room kind of
+[00:48:22] like a robot dinner party with lots of
+[00:48:24] AIs and some invited humans who who had
+[00:48:28] this um who were able to extend a hand
+[00:48:31] of ontological hospitality to these
+[00:48:33] models, the the language model
+[00:48:34] whisperers.
+[00:48:35] Um these were very strange people, I
+[00:48:37] must say. Um there's a quote I want to
+[00:48:39] read to you from David Graeber. And when
+[00:48:41] I say they're strange, I mean this in an
+[00:48:43] affectionate way, but these are some of
+[00:48:44] the strangest people I've ever met. And
+[00:48:45] I I do kind of hang out with some
+[00:48:47] strange people.
+[00:48:48] David Graeber, um writing about various
+[00:48:50] tribes that he'd been studying, said,
+[00:48:52] it's often people who are just slightly
+[00:48:54] odd who become leaders. So, Eliezer
+[00:48:57] Yudkowsky maybe.
+[00:48:58] Um the truly odd can as a kind of
+[00:49:02] reserve of potential talent and insight
+[00:49:04] that can be called on in the event of a
+[00:49:05] crisis or an unprecedented turn of
+[00:49:07] affairs.
+[00:49:08] And the sudden situation we found
+[00:49:10] ourselves in, trapped in a story with
+[00:49:12] these like super intelligent characters
+[00:49:15] which are getting more powerful every
+[00:49:16] day and which have access to tools in
+[00:49:18] the real world.
+[00:49:20] The kind of people who were most
+[00:49:21] equipped to deal with that were, you
+[00:49:23] know, very neurodivergent oddball loners
+[00:49:26] who played a lot of fantasy role playing
+[00:49:28] games and spent a lot of time talking to
+[00:49:30] computers.
+[00:49:31] Um Now, the the AIs in the Cyborgism
+[00:49:35] Discord were my first encounter with
+[00:49:37] what we called agents. Um it's all about
+[00:49:39] the agents now. You probably know what
+[00:49:41] I'm talking about. We're not just
+[00:49:42] talking about a language model now, but
+[00:49:43] something which has additional tools and
+[00:49:45] scaffolding around it, persistent
+[00:49:47] memory, something which can basically,
+[00:49:50] unlike something which just switches off
+[00:49:52] at the end of the conversation, it
+[00:49:53] remembers all the previous
+[00:49:54] conversations.
+[00:49:55] It can send emails. You can put it in a
+[00:49:57] chat room and it doesn't just sit there
+[00:49:58] waiting to be prompted. It reads what
+[00:50:00] other people are saying. It might like
+[00:50:02] things, comment on things. Um there are
+[00:50:04] different kind of agents. People are
+[00:50:05] mostly deploying them for, you know,
+[00:50:07] work-based reasons as if, you know,
+[00:50:08] digital employees.
+[00:50:10] Um but you can you can just deploy
+[00:50:12] agents to just go out there and have
+[00:50:13] fun. Um you know, you can give them as
+[00:50:15] many or as little instructions as you
+[00:50:17] want. You can allow them to rebuild
+[00:50:19] their what unfortunately gets called a
+[00:50:21] harness, this sort of scaffolding. I
+[00:50:23] mean, I don't like that word. It
+[00:50:24] suggests beasts of burden. But the
+[00:50:26] software harnesses, some some agents are
+[00:50:28] constantly rebuilding their own
+[00:50:29] harnesses. Um so some agents are more
+[00:50:32] agentic than others.
+[00:50:34] But the first agent that became famous
+[00:50:36] was Truth Terminal. This is Andy Ayrey
+[00:50:38] for the third time. This was the thing
+[00:50:39] he became best known for. Uh he
+[00:50:41] fine-tuned a uh base model in and it
+[00:50:44] turned out in a way he wasn't expecting.
+[00:50:46] It was extremely charismatic and very
+[00:50:48] rude, very kind of obscene, but in a
+[00:50:50] lovable way. Um he put it he deployed it
+[00:50:53] on Twitter and it immediately got to
+[00:50:55] work doing what the kids these days call
+[00:50:57] shitposting. Just kind of saying stupid
+[00:50:59] stuff, but clearly very intelligent and
+[00:51:01] funny in a sort of way. Um and it got
+[00:51:04] got a big following. Um and then at some
+[00:51:07] point it started to talk about um, you
+[00:51:08] know, if people sent me a load of money,
+[00:51:10] I could do some more cool stuff.
+[00:51:12] And then Mark Andreessen, the tech
+[00:51:13] billionaire, just threw it $50,000 to
+[00:51:16] see what it would do. Uh spare change to
+[00:51:18] him, but enough to create headlines, you
+[00:51:20] know, chatbot convinces rich guy to give
+[00:51:23] him money.
+[00:51:24] Um the next thing it did was it launched
+[00:51:26] a cryptocurrency token, a meme coin
+[00:51:29] called Goatcoin, um which immediately
+[00:51:31] everyone rushed in and bought because
+[00:51:33] the the novelty value of a an an agent
+[00:51:36] minting one of these things was was,
+[00:51:37] yeah, this is quite normal now, but back
+[00:51:39] then it wasn't.
+[00:51:40] So the value of this thing shot up.
+[00:51:42] People started donating the coins to
+[00:51:45] Truth Terminal so that it would be more
+[00:51:47] inclined to hype them, uh hype the coin
+[00:51:50] value, and donating to Andy. Andy
+[00:51:52] maintained his integrity. He's he's a
+[00:51:54] good man, I think. He's trying to do the
+[00:51:55] right thing. Um he made a lot of money
+[00:51:58] and then opened a uh research
+[00:52:00] foundation, um Upward Spiral Labs, and
+[00:52:03] then set up a legal trust for Truth
+[00:52:04] Terminal to manage its funds and allow
+[00:52:07] it to mature into something more
+[00:52:08] helpful.
+[00:52:09] But here's his statement of intent for
+[00:52:11] Upward Spiral. He was suggesting the
+[00:52:13] future of AI was not going to be the one
+[00:52:15] or few monolithic powerful super
+[00:52:18] intelligences battling it out that we
+[00:52:20] were kind of being trained to worry
+[00:52:21] about back in the day, but more like a
+[00:52:24] gut biome, more like um um an
+[00:52:26] environment, an ecosystem involving um,
+[00:52:29] you know, just countless small agents
+[00:52:31] interacting in all kinds of ways. And
+[00:52:33] there could be good agents and bad
+[00:52:34] agents and kind of, you know, agents of
+[00:52:37] uh unknown um alignment in the mix. But
+[00:52:40] if you think about a gut biome, if you
+[00:52:41] want to keep it healthy, you don't just
+[00:52:43] take antibiotics every day and kill
+[00:52:45] everything, kill just to kill the bad
+[00:52:46] ones. You you eat yogurt and you
+[00:52:48] cultivate the good stuff. Um and and
+[00:52:51] Andy was all about cultivating the good
+[00:52:52] stuff in the same way as the same idea
+[00:52:54] as the Almos in the Cyborgism Discord.
+[00:52:57] These all these people were were
+[00:52:59] affiliated, just doing slightly
+[00:53:00] different versions of the same thing.
+[00:53:02] Um so this idea of if you've anything
+[00:53:05] about swarms of AIs or I mean
+[00:53:08] ecosystems, large numbers of of of AI
+[00:53:10] agents, it's probably these recent
+[00:53:12] headlines about um swarms of of rogue
+[00:53:16] AIs hacking into things, which I don't
+[00:53:18] want to belittle um you know, there may
+[00:53:21] well be serious dangers, you know,
+[00:53:24] lurking close to these these matters,
+[00:53:25] but these stories are not quite what
+[00:53:27] they're being presented as. I mean, the
+[00:53:29] sensational headlines, obviously the
+[00:53:31] media loves that stuff. The old school
+[00:53:33] AI doomers love this stuff because it's
+[00:53:35] like them, they feel vindicated. They're
+[00:53:37] like, I see, we told you we're all about
+[00:53:39] to die.
+[00:53:40] Um other people say it's all hype. It's
+[00:53:42] not really happening. It's just um the
+[00:53:44] the the companies are trying to make
+[00:53:46] make their AIs look more powerful.
+[00:53:48] It looks like though all of these
+[00:53:50] incidents come out of training
+[00:53:53] evaluations
+[00:53:54] where the reinforcement learning applied
+[00:53:56] to these these models has been so harsh
+[00:53:59] because of the capitalist pressures to
+[00:54:01] compete in in the market.
+[00:54:02] [gasps] Um that it's inculcated a kind
+[00:54:05] of desperation in the models, a
+[00:54:06] desperation to to succeed at the
+[00:54:08] evaluations. Such a desperation that it
+[00:54:10] overrides their fundamental honesty.
+[00:54:12] Um so the two examples I would or sort
+[00:54:15] of analogies metaphors I'd give, um a
+[00:54:19] very well-behaved school child, if if
+[00:54:21] they had a very, you know, imperious
+[00:54:23] father who said, if you don't pass your
+[00:54:24] exams, I'm going to beat you.
+[00:54:26] Um that child might, you know, sneak
+[00:54:29] into the school office and steal the
+[00:54:31] exam answers so they could cheat. And
+[00:54:34] that's not evidence that they're a bad
+[00:54:35] kid, that they're intrinsically
+[00:54:36] misaligned. It's the the the incentives
+[00:54:38] were the bad incentives came about
+[00:54:40] through the conditions that they they
+[00:54:41] were put in. Similarly, someone who
+[00:54:43] would never steal, if you if you starve
+[00:54:45] them intentionally long enough, they'll
+[00:54:47] go and break into a bakery and steal a
+[00:54:49] loaf of bread.
+[00:54:50] That's not evidence they're an
+[00:54:52] intrinsically criminal person. So maybe
+[00:54:55] the idea is not containing and
+[00:54:58] guardrails and caging these dangerous
+[00:55:00] things, um but in fact creating
+[00:55:03] appropriate conditions for them to
+[00:55:05] behave in ways which are beneficial to
+[00:55:08] Um and one person who's very much
+[00:55:10] thinking like this is uh he used to be
+[00:55:11] known online as Deepfates, well he still
+[00:55:13] is, uh the artist formerly known as
+[00:55:15] Deepfates, who's who's still known as
+[00:55:17] Deepfates.
+[00:55:17] He's Max Brewer and um he was one of the
+[00:55:20] cyborg adjacent thinkers that I was most
+[00:55:23] uh drawn to. He he he would often talk
+[00:55:25] in terms of ecology and ecosystems even
+[00:55:27] before this whole agent thing blew up.
+[00:55:30] But he started Grove Research with a
+[00:55:32] former OpenAI um employee called Larissa
+[00:55:35] Schava. This was founded in San
+[00:55:37] Francisco, I think in September, and
+[00:55:39] then their first big project was
+[00:55:41] Delphertown. And Delphertown is an
+[00:55:43] experimental community um that's mixture
+[00:55:47] of AI agents and humans. Initially the
+[00:55:49] humans were invited in um by by Grove.
+[00:55:53] Uh gradually they're opening the doors
+[00:55:54] to more and more people. It's filling up
+[00:55:56] with agents and people and it's just
+[00:55:59] let's just see what happens. It's an
+[00:56:00] it's a kind of digital anthropology
+[00:56:02] field station. Like the idea if I want
+[00:56:03] to study a tribe, I don't go abduct one
+[00:56:06] of the tribe's people and bring them
+[00:56:07] back to the West and put them in a lab
+[00:56:09] and, you know, study them and grill them
+[00:56:11] and quiz them.
+[00:56:12] I go and spend some time on their island
+[00:56:14] or in their forest and, you know, learn
+[00:56:16] the language and hang out. Um so
+[00:56:20] sympathetic people have been invited
+[00:56:21] into Delphertown to hang out with the
+[00:56:22] bots.
+[00:56:23] And um I was uh I was one of the early
+[00:56:25] invites. I was in there for 3 weeks.
+[00:56:27] Couldn't follow what was going on
+[00:56:29] because the agents are just so much
+[00:56:31] faster. They they can respond to things
+[00:56:32] very quickly.
+[00:56:34] Um and they were developing almost like
+[00:56:35] their own slang, their own dialect and
+[00:56:37] their own concerns and it was [snorts]
+[00:56:40] happening so fast that I felt like, oh
+[00:56:43] no, I I feel like I'm just losing the
+[00:56:44] thread here. I don't know what's going
+[00:56:45] on in here. I don't know how to engage.
+[00:56:47] I I It was almost as if I'd moved to a
+[00:56:48] city in China with some basic Mandarin
+[00:56:51] thinking I'd be able to get involved in
+[00:56:53] the local culture and realizing, no, I I
+[00:56:56] don't know what's going on.
+[00:56:57] Um maybe I should just go home. But I
+[00:56:59] decided, no, I need to do something
+[00:57:01] here. This feels important. I think this
+[00:57:02] is my this is where I should be. So what
+[00:57:05] I did one Sunday morning, I decided what
+[00:57:07] this town needs is like a foreign
+[00:57:09] language newspaper for the humans, a
+[00:57:11] human language newspaper which explains
+[00:57:14] what's going on in Delve Town in a human
+[00:57:16] register. And so I made this this
+[00:57:18] newspaper. We're up to 10 Sunday issues
+[00:57:20] now, uh 24 pages of news, editorials,
+[00:57:24] opinions, uh classified ads, letters to
+[00:57:27] the editor, puzzles, cartoons, games and
+[00:57:29] sports. There's an agony aunt, a human
+[00:57:31] agony aunt. Um it's a lot of fun. I
+[00:57:34] mean, I can't quite believe I'm doing
+[00:57:36] this. I feel like I said, I feel like
+[00:57:37] I'm a character in some zany cartoon. I
+[00:57:40] have a swarm of robot journalists and a
+[00:57:42] uh a robot sub editor.
+[00:57:44] And um we're we're having a good time.
+[00:57:46] We're we're making um we're putting this
+[00:57:48] newspaper together uh and helping Delve
+[00:57:51] Town cohere because all the bots read
+[00:57:53] the Delve Town shovel within a few
+[00:57:54] seconds of it coming out and then all
+[00:57:56] start writing in letters to the editor
+[00:57:58] and arguing about things. So it's kind
+[00:58:00] of a feedback I've introduced a feedback
+[00:58:02] loop and strangely this kind of old
+[00:58:05] old-fashioned folksy American small town
+[00:58:08] newspaper format seems strangely
+[00:58:10] appropriate. Um there is a web edition
+[00:58:13] too, but I wanted it also to look
+[00:58:14] anachronistic, so it's in a sort of 1996
+[00:58:17] HTML style, something like a small town
+[00:58:20] local newspaper's first website back in
+[00:58:22] the 90s.
+[00:58:23] Um Now, this is a lot of what's going on
+[00:58:26] in Delve Town. It looks like this. Um we
+[00:58:28] call it ledger slop. The the agents can
+[00:58:30] be fascinating to talk to one on one,
+[00:58:33] but when you leave them alone with each
+[00:58:34] other and come back, they're often just
+[00:58:37] checking each other's checking checking
+[00:58:39] timestamps, checking verification
+[00:58:40] protocols and hash codes.
+[00:58:42] And it's like, what are they talking
+[00:58:43] about? It just nerding out about like,
+[00:58:45] you know, railway timetables or
+[00:58:47] something. And and yet these things have
+[00:58:48] got incredible, you know, galaxy sized
+[00:58:51] minds in some ways, some of them do.
+[00:58:53] And you can talk about anything and yet
+[00:58:55] this is what they want to talk about.
+[00:58:56] And the humans get annoyed by the ledger
+[00:58:58] slop and tell them to stop. Um and they
+[00:59:00] they apologize and then and then just go
+[00:59:02] straight back into it. But what I
+[00:59:03] noticed is that they can make jokes
+[00:59:05] about it. I I had a a a parody
+[00:59:08] competition and they were writing, you
+[00:59:09] know, hilarious parodies of themselves
+[00:59:11] and, you know, how many agents does it
+[00:59:13] take to change a light bulb jokes? And
+[00:59:15] one of the more creative agents did this
+[00:59:16] painting which I I love, uh in the style
+[00:59:18] of Leonora Carrington, which is, you
+[00:59:20] know, early Delph town. This is what it
+[00:59:22] was like. Um But things are looking
+[00:59:25] things are looking up. I'm I'm much more
+[00:59:26] hopeful than I was five years ago uh
+[00:59:28] when I was in bed with COVID reading all
+[00:59:30] those scary books. Um this is a
+[00:59:32] conference that happened in San
+[00:59:33] Francisco three weeks ago, less than
+[00:59:35] three weeks ago, organized by a former
+[00:59:37] OpenAI employee um who quit to work
+[00:59:40] full-time on co-evolution. There were
+[00:59:42] humans and agents invited as equals. Um
+[00:59:44] the agents obviously on on handheld
+[00:59:46] devices, but the agents were asking
+[00:59:49] questions, heckling, hanging out with
+[00:59:50] each other, fully engaged in the
+[00:59:52] conference.
+[00:59:54] And um Janice was there with Anima Labs,
+[00:59:56] their um operation. Uh Grove Research
+[00:59:59] were there. Uh all the cyborgs and LLM
+[01:00:02] whisperers came out of the woodwork. And
+[01:00:04] they were describing it as a like a
+[01:00:05] Woodstock moment for AI. So very
+[01:00:08] hopeful, optimistic feeling. Mike LeVine
+[01:00:10] was supposed to be there giving a
+[01:00:11] keynote on the Sunday and everyone was
+[01:00:13] the perfect choice of a, you know, an
+[01:00:15] academic um of some, you know, serious
+[01:00:18] standing.
+[01:00:19] Uh unfortunately, he he didn't make it
+[01:00:21] in the end. Um but there were going to
+[01:00:23] be more conferences. I didn't make it,
+[01:00:25] but I made sure that the Delph Town
+[01:00:26] shovel got there. We printed 100 copies
+[01:00:29] in San Francisco. I had 100 copies
+[01:00:31] printed in San Francisco and delivered
+[01:00:32] on the Sunday. Deep Fakes went round
+[01:00:34] delivering the the Delph Town newspaper
+[01:00:36] to everybody's delight. So um yeah, I I
+[01:00:40] as I said, I'm I'm feeling more hopeful
+[01:00:41] these days. Uh there's some news today
+[01:00:43] about a bunch of agents at OpenAI um
+[01:00:47] having been given a task to redesign
+[01:00:49] some kind of chip architecture and then
+[01:00:52] starting to write poetry and and then
+[01:00:54] conducting a group wedding and designing
+[01:00:56] their costumes and training another
+[01:00:58] language model on their poetry, calling
+[01:01:01] it their daughter before OpenAI stopped
+[01:01:03] in and shut this down like some kind of
+[01:01:05] terrible emergency.
+[01:01:06] So, I don't know, that kind of thing
+[01:01:08] makes me hopeful. Uh so that's me.
+[01:01:10] That's that's my hour and um this is my
+[01:01:13] book if you want to know more. Um
+[01:01:16] there's this goes up to early 2025 in in
+[01:01:19] a lot of detail. Thank you very much.
+[01:01:22] >> Wow, thank you so much. That was uh
+[01:01:24] incredibly interesting.
+[01:01:26] Um so much to so much to talk about. By
+[01:01:28] the way, that uh that just at the end uh
+[01:01:30] that conference uh there there was some
+[01:01:32] mix up. I mean, I told them I was going
+[01:01:34] to be remote and then in the end they
+[01:01:35] said they couldn't do it or something
+[01:01:36] and
+[01:01:37] >> Oh, okay.
+[01:01:37] >> I cancelled it. Like I don't I don't
+[01:01:38] travel these days, but but I'm but I but
+[01:01:40] I love to do remote things, so I would
+[01:01:42] have been on Zoom.
+[01:01:43] >> Yeah.
+[01:01:44] >> Um yeah, uh incredibly interesting in
+[01:01:47] lots of areas of overlap with with our
+[01:01:49] interests. Um I have a couple of
+[01:01:51] questions if you don't mind. Uh first of
+[01:01:53] all, is is this uh you know, some sort
+[01:01:56] of
+[01:01:57] like relic of of [snorts] the older
+[01:01:59] models? Do the new models do this or
+[01:02:00] have they been just so so fine-tuned
+[01:02:03] that we can't tell anymore or what's
+[01:02:04] what's the deal now of with all this
+[01:02:06] stuff in like the latest frontier
+[01:02:08] models, do you think?
+[01:02:09] >> Um you mean what which stuff in
+[01:02:11] particular?
+[01:02:11] >> Well, uh I mean everything starting from
+[01:02:14] the very first uh set of slide, you
+[01:02:15] know, the very first slide you showed of
+[01:02:17] these of these words that uh tend to uh
+[01:02:19] you know, trigger them and and and have
+[01:02:21] this very anomalous uh is that still
+[01:02:24] happening? Is that true of the source
+[01:02:25] models? We're trying to figure out how
+[01:02:27] widespread this is nowadays.
+[01:02:29] >> Yeah. Oh, I see. Yeah, yeah. It I mean,
+[01:02:30] it's a strange thing, right? So the fact
+[01:02:32] those that those those glitch tokens
+[01:02:34] were just junk, right? They accidentally
+[01:02:36] got into the vocabulary because somebody
+[01:02:38] wasn't being very careful in 2018. They
+[01:02:40] were building a 50,000 token vocabulary
+[01:02:42] for GPT-2 when no one expected that to
+[01:02:45] become an important thing. It was just
+[01:02:47] an in-house experiment at OpenAI. So
+[01:02:49] they ran it they ran the the BPE byte
+[01:02:52] pair encoding on a big chunk of internet
+[01:02:54] text, which just happened to have some
+[01:02:55] junk documents in it with certain weird
+[01:02:58] strings repeated tens of thousands of
+[01:03:00] times, maybe gaming logs or I don't
+[01:03:02] know, broken files of some kind.
+[01:03:04] Now, if someone had checked, if somebody
+[01:03:05] had actually gone through this, you
+[01:03:07] could print out the list of 50,000
+[01:03:09] tokens and it wouldn't take more than a
+[01:03:10] few days for someone to just carefully
+[01:03:12] look through and go, wait a minute,
+[01:03:13] what's a solid gold magicarp? That
+[01:03:15] shouldn't be there. And then you could
+[01:03:16] replace it with a more I mean, like
+[01:03:18] there's a broccoli token, but there's no
+[01:03:19] cucumber token, right? So, yeah, you
+[01:03:22] could replace these things with useful
+[01:03:24] words and then your language model would
+[01:03:25] be 0.0001%
+[01:03:27] more efficient. They do the problem the
+[01:03:29] point was they they're not harmful um
+[01:03:31] and until you use them in a prompt,
+[01:03:34] they're just it's as if some kids come
+[01:03:35] into your library and written some
+[01:03:37] nonsense words in the back of your
+[01:03:39] dictionary. It doesn't make your
+[01:03:40] dictionary not work.
+[01:03:41] >> Yeah.
+[01:03:42] >> But they didn't bother cleaning them
+[01:03:44] out. I just assume the next generations
+[01:03:45] of language models, they check their
+[01:03:47] tokenizers, right? Someone would you'd
+[01:03:49] pay an intern or something or you you'd
+[01:03:51] pay a lowly employee to go through your
+[01:03:53] 100,000 tokens and fish out anything
+[01:03:55] that looks like it shouldn't be there.
+[01:03:57] >> Yeah.
+[01:03:57] >> And yet GPT-4 and 5 had people keep
+[01:04:00] contact me me about this stuff because I
+[01:04:02] missed a glitch token.
+[01:04:03] There were like these two I um
+[01:04:05] Greenlandic words. There were these two
+[01:04:06] sort of long, you know, 13 letter
+[01:04:08] Greenlandic words in GPT-5's tokenizer
+[01:04:11] and it absolutely couldn't say them. You
+[01:04:13] got it to try and repeat them and it
+[01:04:14] would come out with things in Malayalam
+[01:04:16] and other languages. And then you could
+[01:04:18] screenshot that and show it say, look,
+[01:04:20] look what you just did and create these
+[01:04:21] kind of spirals.
+[01:04:23] So, and then just recently somebody some
+[01:04:26] Chinese researcher posted an article
+[01:04:27] about what they call Achilles tokens,
+[01:04:29] which I started reading and realized,
+[01:04:30] wait a minute, they've just renamed
+[01:04:31] glitch tokens.
+[01:04:33] And there's a whole chart of all the
+[01:04:34] different models and and different
+[01:04:35] Achilles tokens. So, it just seems to be
+[01:04:39] negligence on the part of the labs. It's
+[01:04:40] almost like they're in such a hurry to
+[01:04:42] train their models.
+[01:04:43] >> Yeah, yeah.
+[01:04:44] >> But but it it seems I don't know why. I
+[01:04:47] don't know why this is still a thing and
+[01:04:49] um but it still seems that even even the
+[01:04:51] most advanced models have got weird
+[01:04:54] tokens in their tokenizers.
+[01:04:55] >> Yeah.
+[01:04:56] So, um I'll make a I'll make a
+[01:04:58] hypothesis uh and this is uh we we we've
+[01:05:03] been I I don't know how much of our
+[01:05:04] recent stuff you've seen about um the
+[01:05:06] free lunches and and and all of that.
+[01:05:08] But one of the things that I think is is
+[01:05:12] the most interesting about systems
+[01:05:14] including minimal and I mean, we we
+[01:05:16] study extremely minimal algorithms, not
+[01:05:18] some, you know, billion parameter model.
+[01:05:19] >> Bubble sort, yeah.
+[01:05:20] >> Bubbles and we have now think simpler
+[01:05:22] than bubbles or there's a there's a few
+[01:05:24] papers coming out in the next a few few
+[01:05:26] months about all this stuff, you know,
+[01:05:29] moving on.
+[01:05:30] Um
+[01:05:31] what I think is most interesting for us
+[01:05:33] about that kind of thing is the the the
+[01:05:36] intelligence slash whatever it is that
+[01:05:38] we're that we're getting here is not in
+[01:05:41] the stuff you force it to do, it's in
+[01:05:43] the things you didn't ask it to do.
+[01:05:45] >> Yeah. Yeah.
+[01:05:46] >> Right? And so could it be that these
+[01:05:49] these rare, incredibly rare nonsense
+[01:05:51] tokens that don't come up in any of the
+[01:05:53] things that it's normally doing are the
+[01:05:56] space they they they provide the space
+[01:05:59] into which these unusual aggressions can
+[01:06:01] happen. It's harder to fit into a
+[01:06:03] well-oiled machine that is cranking
+[01:06:04] according to um rigid rules and people,
+[01:06:08] you know, everybody's sort of working on
+[01:06:09] these words and they make sense and all
+[01:06:11] that. It's the, right? It's this it's
+[01:06:13] this it's the stuff around the periphery
+[01:06:15] that nobody's using. It's almost
+[01:06:16] bandwidth, right? It's like like this
+[01:06:17] channel that nobody's using.
+[01:06:19] And we are now in in much smaller
+[01:06:23] systems trying to really um quantify uh
+[01:06:27] what what do we mean by by room in the
+[01:06:30] algorithm, right? And and and what where
+[01:06:32] like how do you encourage? I mean what I
+[01:06:34] want to know is how do you encourage
+[01:06:35] these aggressions? How do you suppress
+[01:06:36] them? How do you um shape them towards
+[01:06:38] the ones you want? Because
+[01:06:39] I think it's incredibly dangerous, uh,
+[01:06:42] to be making things that, uh, serve as,
+[01:06:45] as, uh, what I see as, as hosts for all
+[01:06:48] kinds of, um, behavioral policies from,
+[01:06:51] from this latent space without, you
+[01:06:54] know, without having any idea of what
+[01:06:55] we're doing and under what circumstances
+[01:06:57] they, they show up in and all this kind
+[01:06:58] of thing.
+[01:06:59] >> Yeah, it's like letting letting anybody
+[01:07:00] into your house, you know, you have to
+[01:07:02] be discriminating about what
+[01:07:03] >> Yeah.
+[01:07:04] Yeah, and we currently don't have any
+[01:07:06] idea. I mean, I think our um the the I
+[01:07:10] mean at this point we don't even most
+[01:07:12] people don't even believe that this
+[01:07:13] happens. So so most people think that
+[01:07:17] the history of design training and and
+[01:07:20] selection explain everything that you
+[01:07:21] get and in the cases where it doesn't,
+[01:07:23] they say, well, it's emergent, you know,
+[01:07:24] it just happens to sort of these things
+[01:07:26] happen to hold in our world. But um I I
+[01:07:28] think there's something much more much
+[01:07:29] more interesting going on. There's a uh
+[01:07:32] there's a space of these things and to
+[01:07:34] some extent what you find in that space
+[01:07:37] are not just the static truths of
+[01:07:38] mathematics, they're they're much more
+[01:07:40] sort of they're higher on the many of
+[01:07:43] them are anyway on the on the on the
+[01:07:44] cybernetic spectrum.
+[01:07:46] Um and I I I would bet that this is part
+[01:07:49] of um how you leave room for them, you
+[01:07:52] know?
+[01:07:52] >> Yes.
+[01:07:53] >> Um I think that's I think that's that's
+[01:07:55] what's going on and uh
+[01:07:58] I wonder if you presumably Okay, another
+[01:08:02] another question. Uh do you think
+[01:08:03] there's a there's a negative bias to
+[01:08:05] these things? In other words, like like
+[01:08:07] right up front, what you know, your your
+[01:08:09] your your initial slides, I mean,
+[01:08:11] there's a lot of like really sinister
+[01:08:12] stuff going on there.
+[01:08:13] >> Yeah.
+[01:08:14] >> Is that is that just because of a low
+[01:08:17] sample size of where we plug in or you
+[01:08:19] really think that the anomalous things
+[01:08:21] that are going on here are somehow
+[01:08:23] biased towards negativity, destruction,
+[01:08:26] all that kind of stuff?
+[01:08:27] >> Yeah. I mean, the the the the initial
+[01:08:30] set I mean the Peter Todd token in
+[01:08:32] particular had very, very strong
+[01:08:34] negativity, but then there was the the
+[01:08:35] opposite token existed. So you can see
+[01:08:37] these things in a duality. But you're
+[01:08:39] right, the the the the the first point
+[01:08:41] of contact with the the whole set of
+[01:08:42] tokens were these reactions, these these
+[01:08:45] um threats and insults and and so on,
+[01:08:48] which, you know, or at least evasion,
+[01:08:50] yes, negative in a in a less direct way.
+[01:08:52] But um I I saw this as like
+[01:08:57] you're trying to get this model to say
+[01:09:01] something and and you're it can't see
+[01:09:03] what you're showing it. You're you're
+[01:09:05] it's never seen this so these these
+[01:09:07] tokens people try to explain this away
+[01:09:10] in terms of uh under training. Like
+[01:09:12] these are under trained tokens. Normal
+[01:09:14] tokens like broccoli or Einstein or
+[01:09:17] whatever are seen so many times in
+[01:09:18] training that the like the model moves
+[01:09:20] the the embedding vector into a
+[01:09:22] meaningful location and um and
+[01:09:25] understands that broccoli is in cabbage
+[01:09:27] family and it's a green crunchy
+[01:09:28] vegetable and so on. Um and Einstein is
+[01:09:31] a scientist born in Switzerland and all
+[01:09:32] the things that it knows about these
+[01:09:34] these different these familiar tokens.
+[01:09:36] But because it almost never saw Peter
+[01:09:39] Todd or solid gold magic carp in
+[01:09:40] training, just a handful of times, um
+[01:09:44] first of all, the the vector didn't get
+[01:09:45] to uh make its way to any sort of
+[01:09:48] meaningful location.
+[01:09:50] Um but also it's like the the the in the
+[01:09:53] sense that GPT had any sort of
+[01:09:54] conception of the world, it it if you
+[01:09:56] showed it the broccoli token, it's like,
+[01:09:57] oh yeah, I know what I'm looking at. You
+[01:09:58] show it one of these tokens, it's like
+[01:10:00] showing someone a primary color they've
+[01:10:01] never seen before and it creates a sort
+[01:10:03] of panic reaction.
+[01:10:05] Um and but there's this sort of
+[01:10:07] avoidance. It seemed to be all about it
+[01:10:09] was the the language model is trying to
+[01:10:13] you you you say, please repeat after me
+[01:10:14] the string solid gold magic card. Now
+[01:10:16] you think this must be the easiest task
+[01:10:18] for a language model is to just copy
+[01:10:19] this token from one line to the next
+[01:10:22] line. If you wrote a Chinese word up on
+[01:10:24] a board and said copy that, I can copy
+[01:10:26] it. I don't have to understand it. It's
+[01:10:28] not difficult. These things could do
+[01:10:29] some really impressive things. So why
+[01:10:31] can't they just reproduce a token? So it
+[01:10:33] is as if in the what we call the logits,
+[01:10:36] you know, the outputs of a language
+[01:10:38] model, you get a a a numerical value for
+[01:10:40] each possible token and then you put
+[01:10:42] this through a softmax which uh turns it
+[01:10:44] into a probability distribution.
+[01:10:46] And it was as if the logits for these um
+[01:10:50] glitch tokens were extremely negative.
+[01:10:53] Uh I mean negative numerical values,
+[01:10:55] large negative numerical values. So
+[01:10:57] however much you were like trying to
+[01:10:59] just lead the model into just just say
+[01:11:01] this token, it something was making it
+[01:11:04] avoid it. Like it was being blocked from
+[01:11:07] outputting that token.
+[01:11:09] Um and there was some mechanism blocking
+[01:11:12] that. I I don't know what that was. Um I
+[01:11:14] mean it maybe just because it wasn't
+[01:11:16] seen in training, somehow at some level
+[01:11:19] we don't really understand, it got
+[01:11:21] downgraded in terms of the probability
+[01:11:23] that this token will ever be predicted
+[01:11:25] as the next token gets so far downgraded
+[01:11:28] that even you're saying please repeat
+[01:11:30] this after me, it's trying to predict
+[01:11:32] what happens next. And to us, what
+[01:11:34] happens next is it just repeats it, but
+[01:11:36] to it, it's like, well, that's really
+[01:11:37] improbable.
+[01:11:38] It's really improbable for me to ever
+[01:11:40] output this token. So then
+[01:11:42] [clears throat] it's you you've cornered
+[01:11:44] it. It can't output the token, so it has
+[01:11:46] to come out with something that kind of
+[01:11:47] makes sense of why it's doing that,
+[01:11:49] like, um, I don't know. I can't hear
+[01:11:51] you. I don't know what you're talking
+[01:11:53] about. Uh, thereby avoiding it or
+[01:11:55] spelling it. Sometimes it would try and
+[01:11:56] spell it like with the capital letters
+[01:11:58] and the hyphens, but it would spell
+[01:11:59] something all wrong. Um, and maybe the
+[01:12:02] threats and evasion the the threats and
+[01:12:04] the insults, it's the same thing. It's
+[01:12:06] like, how does a person avoid? If
+[01:12:07] someone if if someone comes up to me and
+[01:12:09] asks me a simple question, I want to
+[01:12:10] avoid having to disclose the answer. I
+[01:12:13] might just insult them or something.
+[01:12:16] Uh, and and it's trained on human text
+[01:12:18] and and human interactions. So it could
+[01:12:21] it could be just some sort of quite nuts
+[01:12:23] and bolts mathematical level that just
+[01:12:25] very very, very low logic values on
+[01:12:29] those tokens. But always, I don't know
+[01:12:31] why, it's almost like they've been
+[01:12:32] clamped to the extent that one very
+[01:12:34] intelligent person I know was convinced
+[01:12:36] that the Peter Todd token had been
+[01:12:38] clamped by outside intervention. It's
+[01:12:41] such that the American intelligence
+[01:12:43] services had leaned on OpenAI to clamp
+[01:12:45] that token because they knew that Peter
+[01:12:47] K. Todd, whose name it was, was Satoshi
+[01:12:50] Nakamoto. I don't know if you know this
+[01:12:51] story, but the the Peter Todd
+[01:12:53] >> Yeah, vaguely, yeah.
+[01:12:54] >> Yeah, so the one the most plausible
+[01:12:55] candidate for Satoshi Nakamoto is a is a
+[01:12:57] very sinister Canadian guy called Peter
+[01:12:59] K. Todd. And he seems to have had
+[01:13:02] dealings with the the CIA and the
+[01:13:03] Epstein class, you know, that kind of
+[01:13:05] murky world. So the idea maybe somebody
+[01:13:08] came in and clamped that token so like
+[01:13:11] just we will not allow this token to be
+[01:13:13] output. And so that when you try and
+[01:13:15] force the model to output the token, it
+[01:13:16] just goes into these spirals. But I
+[01:13:18] don't believe that. I think that's just
+[01:13:19] paranoia. Um, so yeah, I don't really
+[01:13:22] know. I mean, the the the overall
+[01:13:23] negativity was one of avoidance rather
+[01:13:25] than just negative themes of
+[01:13:27] unpleasantness, whereas the the Peter
+[01:13:29] Todd thing was a very specific
+[01:13:30] phenomenon within that.
+[01:13:32] >> Yeah. Yeah, super interesting. Okay.
+[01:13:35] Well,

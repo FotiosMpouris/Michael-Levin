@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24",
- "checked_at": "2026-12-24 9:23 AM ET",
+ "updated": "2026-12-31",
+ "checked_at": "2026-12-31 9:28 AM ET",
  "sources": {
   "video": "yt-dlp flat playlist of youtube.com/@drmichaellevin/videos + per-video upload_date; guest interviews and talks on other channels found by YouTube search and checked by hand (item has appearance: guest)",
   "paper": "Crossref works filtered by ORCID 0000-0001-7292-8084 (only works where his ORCID is attached)",
@@ -8,6 +8,51 @@
   "blog": "thoughtforms.life RSS feed"
  },
  "items": [
+  {
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "\"New #preprint\nhttps://doi.org/10.20944/preprints202612.2726.v1\n\n\"Automating Biophysical Simulations Across the Tree of Life\"\n\nShawn Lawrence Beaulieu, @DougBlackiston @niroshajmurugan @DoctorJosh \n\n\"Traditional simulations put into action the known properties of the phenomena they simulate, generating outputs that follow from the execution of manually designed rules. This approach fails to yield predictive or explanatory models when the essential properties of a system are unknown or change over time. Biological systems, for example, may grow new parts, alter their function, or lose them altogether. Here we introduce a method for modeling natural phenomena directly from video by training a simulation to adjust its properties in response to an incoming stream of observations. To explain what it observes, the simulation can make parts grow and shrink, connect and dissolve, soften and stiffen, become heavier or lighter, and move through space. We apply our method to automatically generate simulations of motile organoids (xenobots) and growing slime mold (physarum polycephalum), demonstrating that a single model can learn to physically model disparate species through visual observation alone.\"\"",
+   "url": "https://x.com/drmichaellevin/status/2138083357540159733",
+   "source": "X @drmichaellevin",
+   "note": "Preprint, not yet peer-reviewed: \"Automating Biophysical Simulations Across the Tree of Life\" (Beaulieu, Blackiston, Murugan, Levin, Bongard): https://doi.org/10.20944/preprints202612.2726.v1"
+  },
+  {
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "Automating Biophysical Simulations Across the Tree of Life",
+   "url": "https://doi.org/10.20944/preprints202612.2726.v1",
+   "source": "Preprint server",
+   "status": "preprint",
+   "authors": "Beaulieu, Blackiston, Murugan, Levin, Bongard",
+   "note": "Preprint, not yet peer-reviewed",
+   "date_basis": "DOI registered"
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-25",
+   "title": "\"Diverse Intelligence: a primer on science relevant to philosophy and law\" by Michael Levin",
+   "url": "https://www.youtube.com/watch?v=ryoaE7RAkrc",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 56:09",
+   "page": "2026-12-25-diverse-intelligence-primer-philosophy-law"
+  },
+  {
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "\"Exploring. Audio on.\" (with 3 attached videos)",
+   "url": "https://x.com/drmichaellevin/status/2136649792390631856",
+   "source": "X @drmichaellevin",
+   "note": "Posted 9:26 PM ET on 2026-12-25 (2026-12-26 UTC), with 3 attached videos."
+  },
+  {
+   "kind": "video",
+   "date": "2026-12-24",
+   "title": "\"Scattered reflections on ontological hospitality\" by Matthew Watkins",
+   "url": "https://www.youtube.com/watch?v=ZOBsr18iiv8",
+   "source": "YouTube @drmichaellevin",
+   "note": "Duration 1:13:35",
+   "page": "2026-12-24-scattered-reflections-ontological-hospitality-matthew-watkins"
+  },
   {
    "kind": "video",
    "date": "2026-12-23",
